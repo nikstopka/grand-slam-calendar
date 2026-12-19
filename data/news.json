@@ -1,221 +1,113 @@
 {
-  "updated_at": "2026-12-19T01:30:36.890817+00:00",
+  "updated_at": "2026-12-19T07:31:03.854019+00:00",
   "items": [
     {
-      "id": "news_1797643822_0",
-      "source": "WTA",
-      "title_orig": "Tournaments",
-      "title_ru": "Турниры",
-      "image": null,
-      "url": "https://www.wtatennis.com/news/tournaments",
-      "published_at": "2026-12-19T01:30:20.837383+00:00"
-    },
-    {
-      "id": "news_1797643824_1",
-      "source": "WTA",
-      "title_orig": "Maddison Inglis, Elena Micic get Australian Open wild cards",
-      "title_ru": "Мэддисон Инглис и Елена Мичич получили wild card на Открытом чемпионате Австралии по теннису",
-      "image": null,
-      "url": "https://www.wtatennis.com/news/4625837/maddison-inglis-elena-micic-get-australian-open-wild-cards",
-      "published_at": "2026-12-19T01:30:20.837557+00:00"
-    },
-    {
-      "id": "news_1797643824_2",
-      "source": "WTA",
-      "title_orig": "Thanks for the memories: WTA players who called it a career in 2026",
-      "title_ru": "Спасибо за воспоминания: игроки WTA, которые назвали карьеру в 2026 году",
-      "image": null,
-      "url": "https://www.wtatennis.com/news/4625476/thanks-for-the-memories-wta-players-who-called-it-a-career-in-2026",
-      "published_at": "2026-12-19T01:30:20.837604+00:00"
-    },
-    {
-      "id": "news_1797643825_3",
-      "source": "WTA",
-      "title_orig": "WTA Tour sets new records in 2026, sets ambitious growth strategy for 2027",
-      "title_ru": "WTA Tour устанавливает новые рекорды в 2026 году и устанавливает амбициозную стратегию роста на 2027 год",
-      "image": null,
-      "url": "https://www.wtatennis.com/news/4625414/wta-tour-sets-new-records-in-2026-sets-ambitious-growth-strategy-for-2027",
-      "published_at": "2026-12-19T01:30:20.837649+00:00"
-    },
-    {
-      "id": "news_1797643826_4",
-      "source": "WTA",
-      "title_orig": "Social Buzz",
-      "title_ru": "Социальный бред",
-      "image": null,
-      "url": "https://www.wtatennis.com/news/social-buzz",
-      "published_at": "2026-12-19T01:30:20.837688+00:00"
-    },
-    {
-      "id": "news_1797643827_5",
-      "source": "WTA",
-      "title_orig": "Karolina Muchova shows off elite musical ability",
-      "title_ru": "Каролина Мучова демонстрирует элитные музыкальные способности",
-      "image": null,
-      "url": "https://www.wtatennis.com/news/4624938/karolina-muchova-shows-off-elite-musical-ability",
-      "published_at": "2026-12-19T01:30:20.837726+00:00"
-    },
-    {
-      "id": "news_1797643828_6",
-      "source": "WTA",
-      "title_orig": "Match Reaction",
-      "title_ru": "Реакция матча",
-      "image": null,
-      "url": "https://www.wtatennis.com/news/match-reaction",
-      "published_at": "2026-12-19T01:30:20.838026+00:00"
-    },
-    {
-      "id": "news_1797643828_7",
-      "source": "WTA",
-      "title_orig": "View all View all player features",
-      "title_ru": "Посмотреть все Посмотреть все возможности плеера",
-      "image": null,
-      "url": "https://www.wtatennis.com/news/player-feature",
-      "published_at": "2026-12-19T01:30:20.838231+00:00"
-    },
-    {
-      "id": "news_1797643829_8",
-      "source": "WTA",
-      "title_orig": "View all View all hot shots",
-      "title_ru": "Посмотреть все Посмотреть все горячие снимки",
-      "image": null,
-      "url": "https://www.wtatennis.com/news/hot-shots",
-      "published_at": "2026-12-19T01:30:20.839008+00:00"
-    },
-    {
-      "id": "news_1797643829_9",
-      "source": "WTA",
-      "title_orig": "View all View all stats corner",
-      "title_ru": "Посмотреть все Посмотреть всю статистику",
-      "image": null,
-      "url": "https://www.wtatennis.com/news/stats-corner",
-      "published_at": "2026-12-19T01:30:20.839072+00:00"
-    },
-    {
-      "id": "news_1797643830_10",
-      "source": "WTA",
-      "title_orig": "All Doubles News All Doubles News",
-      "title_ru": "Все новости парного спорта Все новости парного спорта",
-      "image": null,
-      "url": "https://www.wtatennis.com/news/doubles",
-      "published_at": "2026-12-19T01:30:20.839315+00:00"
-    },
-    {
-      "id": "news_1797643830_11",
-      "source": "WTA",
-      "title_orig": "View all View all previews",
-      "title_ru": "Посмотреть все Посмотреть все превью",
-      "image": null,
-      "url": "https://www.wtatennis.com/news/previews",
-      "published_at": "2026-12-19T01:30:20.839762+00:00"
-    },
-    {
-      "id": "news_1797643831_12",
+      "id": "news_1797665458_0",
       "source": "Tennis.com",
       "title_orig": "Felix Auger-Aliassime rises to new career-high ranking of No. 4 after best run at Roland Garros",
-      "title_ru": "Феликс Оже-Альяссим поднялся на новое четвертое место в карьере после лучшего выступления на Ролан Гаррос",
+      "title_ru": "Феликс Оже-Альяссим поднялся на новое четвертое место в карьере после лучшего результата на Ролан Гаррос",
       "image": "https://tennis.com/images/articles/0bcab86a-6d0c-4833-8adf-1bfe17949798/web.jpg",
       "url": "https://www.tennis.com/news/articles/felix-auger-aliassime-rises-to-new-career-high-ranking-of-number-4-after-roland-garros-raonic-andreescu",
-      "published_at": "2026-12-19T01:30:22.241816+00:00"
+      "published_at": "2026-12-19T07:30:58.282583+00:00"
     },
     {
-      "id": "news_1797643831_13",
+      "id": "news_1797665458_1",
       "source": "Tennis.com",
       "title_orig": "Emilio Nava leaves \"one of the most enjoyable weeks\" in Bad Rappenau with trophy",
       "title_ru": "Эмилио Нава покидает «одну из самых приятных недель» в Бад-Раппенау с трофеем",
       "image": "https://tennis.com/images/articles/8741a1e2-1aaf-4400-8fb2-e9746e0b5634/web.jpg",
       "url": "https://www.tennis.com/news/articles/emilio-nava-leaves-one-of-the-most-enjoyable-weeks-in-bad-rappenau-with-trophy",
-      "published_at": "2026-12-19T01:30:22.241894+00:00"
+      "published_at": "2026-12-19T07:30:58.282719+00:00"
     },
     {
-      "id": "news_1797643832_14",
+      "id": "news_1797665459_2",
       "source": "Tennis.com",
       "title_orig": "Flavio Cobolli breaks into Top 10 after reaching first Grand Slam final at Roland Garros",
-      "title_ru": "Флавио Коболли вошел в десятку лучших после первого выхода в финал турнира Большого шлема на Ролан Гаррос",
+      "title_ru": "Флавио Коболли вошел в десятку лучших после выхода в первый финал турнира Большого шлема на Ролан Гаррос",
       "image": "https://tennis.com/images/articles/4dbcece2-708a-429a-b93c-4c0df4911cad/web.jpg",
       "url": "https://www.tennis.com/news/articles/flavio-cobolli-breaks-into-top-10-after-reaching-first-grand-slam-final-at-roland-garros",
-      "published_at": "2026-12-19T01:30:22.241949+00:00"
+      "published_at": "2026-12-19T07:30:58.282807+00:00"
     },
     {
-      "id": "news_1797643832_15",
+      "id": "news_1797665459_3",
       "source": "Tennis.com",
       "title_orig": "Maja Chwalinska soars from No. 114 to No. 21 following dream run to Roland Garros final",
       "title_ru": "Майя Хвалинска взлетела со 114-го на 21-е место благодаря своей мечте о выходе в финал Ролан Гаррос",
       "image": "https://tennis.com/images/articles/ad095ead-3dbb-4fcf-80c0-498cb75fd196/web.jpg",
       "url": "https://www.tennis.com/news/articles/maja-chwalinska-soars-from-114-to-21-on-wta-rankings-after-dream-run-to-roland-garros-final-andreeva-kostyuk-shnaider",
-      "published_at": "2026-12-19T01:30:22.242003+00:00"
+      "published_at": "2026-12-19T07:30:58.282897+00:00"
     },
     {
-      "id": "news_1797643833_16",
+      "id": "news_1797665460_4",
       "source": "Tennis.com",
       "title_orig": "Alexander Zverev won his first Grand Slam title. Choose your own reaction",
       "title_ru": "Александр Зверев выиграл свой первый титул Большого шлема. Выбери свою реакцию",
       "image": "https://tennis.com/images/articles/31dc544b-2a08-428f-a727-86d5c7066901/web.jpg",
       "url": "https://www.tennis.com/news/articles/alexander-zverev-won-his-first-grand-slam-title-choose-your-own-reaction",
-      "published_at": "2026-12-19T01:30:22.242056+00:00"
+      "published_at": "2026-12-19T07:30:58.282970+00:00"
     },
     {
-      "id": "news_1797643833_17",
+      "id": "news_1797665460_5",
       "source": "Tennis.com",
       "title_orig": "Alexander Zverev battles past Flavio Cobolli for first Grand Slam title of career at Roland Garros",
       "title_ru": "Александр Зверев обыграл Флавио Коболли за первый в карьере титул Большого шлема на Ролан Гаррос",
       "image": "https://tennis.com/images/articles/e7cd544f-29b5-4a48-91d2-698ffa0f270e/web.jpg",
       "url": "https://www.tennis.com/news/articles/alexander-zverev-battles-past-flavio-cobolli-for-first-grand-slam-title-of-career-at-roland-garros",
-      "published_at": "2026-12-19T01:30:22.242110+00:00"
+      "published_at": "2026-12-19T07:30:58.283059+00:00"
     },
     {
-      "id": "news_1797643834_18",
+      "id": "news_1797665461_6",
       "source": "Tennis.com",
       "title_orig": "Katerina Siniakova, Taylor Townsend eye team Career Grand Slam after Roland Garros title",
       "title_ru": "Катерина Синякова и Тейлор Таунсенд видят команду карьерного Большого шлема после титула Ролан Гаррос",
       "image": "https://tennis.com/images/articles/a083760f-ce1b-45c8-be82-69d786d39894/web.jpg",
       "url": "https://www.tennis.com/news/articles/katerina-siniakova-taylor-townsend-eye-team-career-grand-slam-roland-garros-title",
-      "published_at": "2026-12-19T01:30:22.242160+00:00"
+      "published_at": "2026-12-19T07:30:58.283128+00:00"
     },
     {
-      "id": "news_1797643834_19",
+      "id": "news_1797665461_7",
       "source": "Tennis.com",
       "title_orig": "Mirra Andreeva \"kept my focus, kept my composure” to win first Grand Slam title",
       "title_ru": "Мирра Андреева «сохраняла концентрацию и самообладание», чтобы выиграть первый титул Большого шлема.",
       "image": "https://tennis.com/images/articles/50fcebf0-5b31-484b-ba1e-d252d0796713/web.jpg",
       "url": "https://www.tennis.com/news/articles/mirra-andreeva-kept-my-focus-kept-my-composure-to-win-first-grand-slam-title-roland-garros-champion",
-      "published_at": "2026-12-19T01:30:22.242217+00:00"
+      "published_at": "2026-12-19T07:30:58.283206+00:00"
     },
     {
-      "id": "news_1797643835_20",
+      "id": "news_1797665462_8",
       "source": "Tennis.com",
       "title_orig": "Luis Guto Miguel adds another Roland Garros chapter for Brazil with historic boys' singles title",
-      "title_ru": "Луис Гуто Мигель открывает еще одну главу Ролан Гаррос для Бразилии, завоевав исторический титул среди мальчиков в одиночном разряде.",
+      "title_ru": "Луис Гуто Мигель открывает для Бразилии еще одну главу Ролан Гаррос, завоевав исторический титул среди мальчиков в одиночном разряде.",
       "image": "https://tennis.com/images/articles/345ef268-095a-4ec9-8194-03ba6b57688d/web.jpg",
       "url": "https://www.tennis.com/news/articles/luis-guto-miguel-roland-garros-chapter-brazil-with-historic-boys-singles-title",
-      "published_at": "2026-12-19T01:30:22.242272+00:00"
+      "published_at": "2026-12-19T07:30:58.283279+00:00"
     },
     {
-      "id": "news_1797643835_21",
+      "id": "news_1797665462_9",
       "source": "Tennis.com",
       "title_orig": "Mirra Andreeva ends dream run of Maja Chwalinska to capture first Grand Slam title at Roland Garros",
       "title_ru": "Мирра Андреева прервала забег мечты Майи Хвалинской и завоевала первый титул Большого шлема на Ролан Гаррос",
       "image": "https://tennis.com/images/articles/14918e7f-7a40-482e-bf9d-3803e32999e5/web.jpg",
       "url": "https://www.tennis.com/news/articles/mirra-andreeva-ends-dream-run-of-maja-chwalinska-to-capture-first-grand-slam-title-at-roland-garros",
-      "published_at": "2026-12-19T01:30:22.242333+00:00"
+      "published_at": "2026-12-19T07:30:58.283349+00:00"
     },
     {
-      "id": "news_1797643835_22",
+      "id": "news_1797665463_10",
       "source": "Tennis.com",
       "title_orig": "Roland Garros men’s final preview: Can Alexander Zverev finally cross the Grand Slam finish line against Flavio Cobolli?",
-      "title_ru": "Финальный обзор мужского Ролан Гаррос: сможет ли Александр Зверев наконец пересечь финишную черту турнира Большого шлема против Флавио Коболли?",
+      "title_ru": "Финальный превью мужского Ролан Гаррос: сможет ли Александр Зверев наконец пересечь финишную черту турнира Большого шлема против Флавио Коболли?",
       "image": "https://tennis.com/images/articles/00bc7773-7952-4394-9e0e-ed2212245cb0/web.jpg",
       "url": "https://www.tennis.com/news/articles/roland-garros-men-s-final-preview-can-alexander-zverev-finally-cross-the-grand-slam-finish-line-against-flavio-cobolli",
-      "published_at": "2026-12-19T01:30:22.242384+00:00"
+      "published_at": "2026-12-19T07:30:58.283418+00:00"
     },
     {
-      "id": "news_1797643836_23",
+      "id": "news_1797665463_11",
       "source": "Tennis.com",
       "title_orig": "Flavio Cobolli advances to Roland Garros final after Matteo Arnaldi pulls out with viral illness",
-      "title_ru": "Флавио Коболли вышел в финал Ролан Гаррос после того, как Маттео Арнальди выбыл из-за вирусного заболевания",
+      "title_ru": "Флавио Коболли выходит в финал Ролан Гаррос после того, как Маттео Арнальди выбыл из-за вирусного заболевания",
       "image": "https://tennis.com/images/articles/2df29b5c-16a6-4fa7-92e5-e6962fdca5c9/web.jpg",
       "url": "https://www.tennis.com/news/articles/flavio-cobolli-advances-to-roland-garros-final-after-matteo-arnaldi-pulls-out-with-viral-illness",
-      "published_at": "2026-12-19T01:30:22.242434+00:00"
+      "published_at": "2026-12-19T07:30:58.283485+00:00"
     }
   ]
 }
