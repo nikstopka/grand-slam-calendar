@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT30M
 X-PUBLISHED-TTL:PT30M
 BEGIN:VEVENT
 UID:tml:atp:2026-416:89@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260513T120000Z
 DTEND:20260513T150000Z
 SUMMARY:Internazionali di Roma 2026 — Четвертьфинал: Ruud\, Casper vs Khachanov\, Karen
@@ -18,16 +18,16 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:90@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20260514T120000Z
-DTEND:20260514T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20260513T120000Z
+DTEND:20260513T150000Z
 SUMMARY:Internazionali di Roma 2026 — Четвертьфинал: Darderi\, Luciano vs Jodar\, Rafael
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: Четвертьфинал\nМатч: Darderi\, Luciano vs Jodar\, Rafael\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:91@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260514T120000Z
 DTEND:20260514T150000Z
 SUMMARY:Internazionali di Roma 2026 — Четвертьфинал: Sinner\, Jannik vs Rublev\, Andrey
@@ -36,7 +36,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:92@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260514T120000Z
 DTEND:20260514T150000Z
 SUMMARY:Internazionali di Roma 2026 — Четвертьфинал: Medvedev\, Daniil vs Landaluce\, Martin
@@ -45,7 +45,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:93@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260515T120000Z
 DTEND:20260515T150000Z
 SUMMARY:Internazionali di Roma 2026 — Полуфинал: Ruud\, Casper vs Darderi\, Luciano
@@ -54,7 +54,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:94@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260516T120000Z
 DTEND:20260516T150000Z
 SUMMARY:Internazionali di Roma 2026 — Полуфинал: Sinner\, Jannik vs Medvedev\, Daniil
@@ -63,7 +63,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:95@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260517T120000Z
 DTEND:20260517T150000Z
 SUMMARY:Internazionali di Roma 2026 — Финал: Sinner\, Jannik vs Ruud\, Casper
@@ -72,7 +72,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:1@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260506T120000Z
 DTEND:20260506T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Zandschulp\, Botic van de vs Muller\, Alexandre
@@ -81,7 +81,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:2@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260506T120000Z
 DTEND:20260506T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Altmaier\, Daniel vs Zhang\, Zhizhen
@@ -90,7 +90,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:3@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260506T120000Z
 DTEND:20260506T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Baez\, Sebastian vs Brooksby\, Jenson
@@ -99,7 +99,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:4@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260506T120000Z
 DTEND:20260506T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Dzumhur\, Damir vs Mannarino\, Adrian
@@ -108,7 +108,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:5@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260506T120000Z
 DTEND:20260506T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Kopriva\, Vit vs Marozsan\, Fabian
@@ -117,7 +117,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:6@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260506T120000Z
 DTEND:20260506T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Svajda\, Zachary vs Trungelliti\, Marco
@@ -126,7 +126,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:7@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260506T120000Z
 DTEND:20260506T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Hanfmann\, Yannick vs Hurkacz\, Hubert
@@ -135,7 +135,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:8@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260506T120000Z
 DTEND:20260506T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Tabilo\, Alejandro vs Busta\, Pablo Carreno
@@ -144,7 +144,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:9@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260506T120000Z
 DTEND:20260506T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Arnaldi\, Matteo vs Munar\, Jaume
@@ -153,7 +153,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:10@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260506T120000Z
 DTEND:20260506T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Borges\, Nuno vs Jong\, Jesper de
@@ -162,16 +162,16 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:11@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260506T120000Z
 DTEND:20260506T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Shevchenko\, Aleksandr vs Carabelli\, Camilo Ugo
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Shevchenko\, Aleksandr vs Carabelli\, Camilo Ugo\nКатегория: ATP
+SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Shevchenko\, Alexander vs Carabelli\, Camilo Ugo
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Shevchenko\, Alexander vs Carabelli\, Camilo Ugo\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:12@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260506T120000Z
 DTEND:20260506T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Struff\, Jan-Lennard vs Comesana\, Francisco
@@ -180,7 +180,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:13@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260506T120000Z
 DTEND:20260506T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Vukic\, Aleksandar vs Kypson\, Patrick
@@ -189,7 +189,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:14@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260507T120000Z
 DTEND:20260507T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Garin\, Cristian vs Cerundolo\, Juan Manuel
@@ -198,7 +198,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:15@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260507T120000Z
 DTEND:20260507T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Atmane\, Terence vs Bergs\, Zizou
@@ -207,7 +207,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:16@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260507T120000Z
 DTEND:20260507T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Basilashvili\, Nikoloz vs Merida\, Daniel
@@ -216,7 +216,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:17@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260507T120000Z
 DTEND:20260507T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Agut\, Roberto Bautista vs Maestrelli\, Francesco
@@ -225,7 +225,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:18@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260507T120000Z
 DTEND:20260507T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Bellucci\, Mattia vs Burruchaga\, Roman Andres
@@ -234,7 +234,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:19@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260507T120000Z
 DTEND:20260507T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Blockx\, Alexander vs Cina\, Federico
@@ -243,7 +243,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:20@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260507T120000Z
 DTEND:20260507T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Cilic\, Marin vs Giron\, Marcos
@@ -252,7 +252,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:21@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260507T120000Z
 DTEND:20260507T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Kecmanovic\, Miomir vs Svrcina\, Dalibor
@@ -261,7 +261,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:22@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260507T120000Z
 DTEND:20260507T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Ruiz\, Pablo Llamas vs Quinn\, Ethan
@@ -270,7 +270,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:23@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260507T120000Z
 DTEND:20260507T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Machac\, Tomas vs Tsitsipas\, Stefanos
@@ -279,7 +279,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:24@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260507T120000Z
 DTEND:20260507T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Popyrin\, Alexei vs Berrettini\, Matteo
@@ -288,7 +288,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:25@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260507T120000Z
 DTEND:20260507T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Perricard\, Giovanni Mpetshi vs Fearnley\, Jacob
@@ -297,7 +297,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:26@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260507T120000Z
 DTEND:20260507T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Prizmic\, Dino vs Fucsovics\, Marton
@@ -306,7 +306,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:27@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260507T120000Z
 DTEND:20260507T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Navone\, Mariano vs Shapovalov\, Denis
@@ -315,7 +315,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:28@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260507T120000Z
 DTEND:20260507T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Buse\, Ignacio vs Sonego\, Lorenzo
@@ -324,7 +324,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:29@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260507T120000Z
 DTEND:20260507T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Medjedovic\, Hamad vs Royer\, Valentin
@@ -333,7 +333,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:30@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260507T120000Z
 DTEND:20260507T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Ofner\, Sebastian vs Michelsen\, Alex
@@ -342,7 +342,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:31@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260507T120000Z
 DTEND:20260507T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Tirante\, Thiago Agustin vs Cadenasso\, Gianluca
@@ -351,7 +351,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:32@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260507T120000Z
 DTEND:20260507T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Pellegrino\, Andrea vs Nardi\, Luca
@@ -360,7 +360,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:33@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260508T120000Z
 DTEND:20260508T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Arnaldi\, Matteo vs Minaur\, Alex de
@@ -369,16 +369,16 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:34@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260508T120000Z
 DTEND:20260508T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Khachanov\, Karen vs Shevchenko\, Aleksandr
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Khachanov\, Karen vs Shevchenko\, Aleksandr\nКатегория: ATP
+SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Khachanov\, Karen vs Shevchenko\, Alexander
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Khachanov\, Karen vs Shevchenko\, Alexander\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:35@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260508T120000Z
 DTEND:20260508T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Jodar\, Rafael vs Borges\, Nuno
@@ -387,7 +387,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:36@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260508T120000Z
 DTEND:20260508T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Tien\, Learner vs Dzumhur\, Damir
@@ -396,7 +396,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:37@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260508T120000Z
 DTEND:20260508T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Zverev\, Alexander vs Altmaier\, Daniel
@@ -405,7 +405,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:38@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260508T120000Z
 DTEND:20260508T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Lehecka\, Jiri vs Struff\, Jan-Lennard
@@ -414,7 +414,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:39@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260508T120000Z
 DTEND:20260508T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Ruud\, Casper vs Svajda\, Zachary
@@ -423,7 +423,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:40@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260508T120000Z
 DTEND:20260508T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Cerundolo\, Francisco vs Tabilo\, Alejandro
@@ -432,7 +432,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:41@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260508T120000Z
 DTEND:20260508T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Zandschulp\, Botic van de vs Kovacevic\, Aleksandar
@@ -441,7 +441,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:42@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260508T120000Z
 DTEND:20260508T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Bublik\, Alexander vs Baez\, Sebastian
@@ -450,7 +450,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:43@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260508T120000Z
 DTEND:20260508T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Prizmic\, Dino vs Djokovic\, Novak
@@ -459,7 +459,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:44@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260508T120000Z
 DTEND:20260508T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Paul\, Tommy vs Vukic\, Aleksandar
@@ -468,7 +468,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:45@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260508T120000Z
 DTEND:20260508T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Blockx\, Alexander vs Griekspoor\, Tallon
@@ -477,7 +477,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:46@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260508T120000Z
 DTEND:20260508T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Humbert\, Ugo vs Kopriva\, Vit
@@ -486,25 +486,25 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:47@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20260509T120000Z
-DTEND:20260509T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20260508T120000Z
+DTEND:20260508T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Darderi\, Luciano vs Hanfmann\, Yannick
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Darderi\, Luciano vs Hanfmann\, Yannick\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:48@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20260509T120000Z
-DTEND:20260509T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20260508T120000Z
+DTEND:20260508T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Musetti\, Lorenzo vs Perricard\, Giovanni Mpetshi
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Musetti\, Lorenzo vs Perricard\, Giovanni Mpetshi\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:49@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260509T120000Z
 DTEND:20260509T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Navone\, Mariano vs Auger-Aliassime\, Felix
@@ -513,7 +513,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:50@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260509T120000Z
 DTEND:20260509T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Medvedev\, Daniil vs Machac\, Tomas
@@ -522,7 +522,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:51@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260509T120000Z
 DTEND:20260509T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Rublev\, Andrey vs Kecmanovic\, Miomir
@@ -531,7 +531,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:52@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260509T120000Z
 DTEND:20260509T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Fokina\, Alejandro Davidovich vs Garin\, Cristian
@@ -540,7 +540,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:53@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260509T120000Z
 DTEND:20260509T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Landaluce\, Martin vs Cilic\, Marin
@@ -549,7 +549,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:54@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260509T120000Z
 DTEND:20260509T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Nakashima\, Brandon vs Agut\, Roberto Bautista
@@ -558,7 +558,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:55@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260509T120000Z
 DTEND:20260509T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Tirante\, Thiago Agustin vs Norrie\, Cameron
@@ -567,7 +567,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:56@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260509T120000Z
 DTEND:20260509T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Bellucci\, Mattia vs Etcheverry\, Tomas Martin
@@ -576,7 +576,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:57@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260509T120000Z
 DTEND:20260509T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Ruiz\, Pablo Llamas vs Moutet\, Corentin
@@ -585,7 +585,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:58@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260509T120000Z
 DTEND:20260509T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Cobolli\, Flavio vs Atmane\, Terence
@@ -594,7 +594,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:59@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260509T120000Z
 DTEND:20260509T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Medjedovic\, Hamad vs Fonseca\, Joao
@@ -603,7 +603,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:60@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260509T120000Z
 DTEND:20260509T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Sinner\, Jannik vs Ofner\, Sebastian
@@ -612,7 +612,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:61@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260509T120000Z
 DTEND:20260509T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Basilashvili\, Nikoloz vs Shelton\, Ben
@@ -621,7 +621,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:62@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260509T120000Z
 DTEND:20260509T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Pellegrino\, Andrea vs Fils\, Arthur
@@ -630,7 +630,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:63@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260509T120000Z
 DTEND:20260509T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Tiafoe\, Frances vs Buse\, Ignacio
@@ -639,16 +639,16 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:64@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20260510T120000Z
-DTEND:20260510T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20260509T120000Z
+DTEND:20260509T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Popyrin\, Alexei vs Mensik\, Jakub
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Popyrin\, Alexei vs Mensik\, Jakub\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:65@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260510T120000Z
 DTEND:20260510T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Ruud\, Casper vs Lehecka\, Jiri
@@ -657,7 +657,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:66@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260510T120000Z
 DTEND:20260510T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Zverev\, Alexander vs Blockx\, Alexander
@@ -666,7 +666,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:67@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260510T120000Z
 DTEND:20260510T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Prizmic\, Dino vs Humbert\, Ugo
@@ -675,7 +675,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:68@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260510T120000Z
 DTEND:20260510T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Khachanov\, Karen vs Zandschulp\, Botic van de
@@ -684,7 +684,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:69@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260510T120000Z
 DTEND:20260510T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Musetti\, Lorenzo vs Cerundolo\, Francisco
@@ -693,7 +693,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:70@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260510T120000Z
 DTEND:20260510T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Jodar\, Rafael vs Arnaldi\, Matteo
@@ -702,7 +702,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:71@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260510T120000Z
 DTEND:20260510T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Tien\, Learner vs Bublik\, Alexander
@@ -711,7 +711,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:72@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260510T120000Z
 DTEND:20260510T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Darderi\, Luciano vs Paul\, Tommy
@@ -720,7 +720,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:73@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260511T120000Z
 DTEND:20260511T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Basilashvili\, Nikoloz vs Nakashima\, Brandon
@@ -729,7 +729,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:74@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260511T120000Z
 DTEND:20260511T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Rublev\, Andrey vs Fokina\, Alejandro Davidovich
@@ -738,7 +738,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:75@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260511T120000Z
 DTEND:20260511T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Landaluce\, Martin vs Bellucci\, Mattia
@@ -747,7 +747,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:76@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260511T120000Z
 DTEND:20260511T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Pellegrino\, Andrea vs Tiafoe\, Frances
@@ -756,7 +756,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:77@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260511T120000Z
 DTEND:20260511T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Sinner\, Jannik vs Popyrin\, Alexei
@@ -765,7 +765,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:78@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260511T120000Z
 DTEND:20260511T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Medvedev\, Daniil vs Ruiz\, Pablo Llamas
@@ -774,7 +774,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:79@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260511T120000Z
 DTEND:20260511T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Tirante\, Thiago Agustin vs Cobolli\, Flavio
@@ -783,7 +783,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:80@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260511T120000Z
 DTEND:20260511T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Medjedovic\, Hamad vs Navone\, Mariano
@@ -792,7 +792,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:81@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260512T120000Z
 DTEND:20260512T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/8 финала: Ruud\, Casper vs Musetti\, Lorenzo
@@ -801,7 +801,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:82@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260512T120000Z
 DTEND:20260512T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/8 финала: Khachanov\, Karen vs Prizmic\, Dino
@@ -810,7 +810,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:83@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260512T120000Z
 DTEND:20260512T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/8 финала: Jodar\, Rafael vs Tien\, Learner
@@ -819,7 +819,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:84@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260512T120000Z
 DTEND:20260512T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/8 финала: Sinner\, Jannik vs Pellegrino\, Andrea
@@ -828,7 +828,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:85@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260512T120000Z
 DTEND:20260512T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/8 финала: Darderi\, Luciano vs Zverev\, Alexander
@@ -837,7 +837,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:86@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260512T120000Z
 DTEND:20260512T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/8 финала: Rublev\, Andrey vs Basilashvili\, Nikoloz
@@ -846,7 +846,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:87@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260512T120000Z
 DTEND:20260512T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/8 финала: Landaluce\, Martin vs Medjedovic\, Hamad
@@ -855,7 +855,7 @@ URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2026-416:88@grand-slam-calendar
-DTSTAMP:20261225T024406Z
+DTSTAMP:20261225T095730Z
 DTSTART:20260512T120000Z
 DTEND:20260512T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/8 финала: Medvedev\, Daniil vs Tirante\, Thiago Agustin
@@ -863,1711 +863,1711 @@ DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/8 фина�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-416:89@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
-SUMMARY:Internazionali di Roma 2026 — Четвертьфинал: Sinner\, Jannik vs Ruud\, Casper
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: Четвертьфинал\nМатч: Sinner\, Jannik vs Ruud\, Casper\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
-UID:tml:atp:2025-416:90@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
-SUMMARY:Internazionali di Roma 2026 — Четвертьфинал: Paul\, Tommy vs Hurkacz\, Hubert
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: Четвертьфинал\nМатч: Paul\, Tommy vs Hurkacz\, Hubert\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
 UID:tml:atp:2025-416:91@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20250514T120000Z
+DTEND:20250514T150000Z
 SUMMARY:Internazionali di Roma 2026 — Четвертьфинал: Musetti\, Lorenzo vs Zverev\, Alexander
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: Четвертьфинал\nМатч: Musetti\, Lorenzo vs Zverev\, Alexander\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2025-416:92@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20250514T120000Z
+DTEND:20250514T150000Z
 SUMMARY:Internazionali di Roma 2026 — Четвертьфинал: Alcaraz\, Carlos vs Draper\, Jack
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: Четвертьфинал\nМатч: Alcaraz\, Carlos vs Draper\, Jack\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
+UID:tml:atp:2025-416:89@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20250515T120000Z
+DTEND:20250515T150000Z
+SUMMARY:Internazionali di Roma 2026 — Четвертьфинал: Sinner\, Jannik vs Ruud\, Casper
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: Четвертьфинал\nМатч: Sinner\, Jannik vs Ruud\, Casper\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
+UID:tml:atp:2025-416:90@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20250515T120000Z
+DTEND:20250515T150000Z
+SUMMARY:Internazionali di Roma 2026 — Четвертьфинал: Paul\, Tommy vs Hurkacz\, Hubert
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: Четвертьфинал\nМатч: Paul\, Tommy vs Hurkacz\, Hubert\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
 UID:tml:atp:2025-416:93@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20250516T120000Z
+DTEND:20250516T150000Z
 SUMMARY:Internazionali di Roma 2026 — Полуфинал: Sinner\, Jannik vs Paul\, Tommy
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: Полуфинал\nМатч: Sinner\, Jannik vs Paul\, Tommy\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2025-416:94@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20250516T120000Z
+DTEND:20250516T150000Z
 SUMMARY:Internazionali di Roma 2026 — Полуфинал: Alcaraz\, Carlos vs Musetti\, Lorenzo
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: Полуфинал\nМатч: Alcaraz\, Carlos vs Musetti\, Lorenzo\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2025-416:95@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20250518T120000Z
+DTEND:20250518T150000Z
 SUMMARY:Internazionali di Roma 2026 — Финал: Alcaraz\, Carlos vs Sinner\, Jannik
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: Финал\nМатч: Alcaraz\, Carlos vs Sinner\, Jannik\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-416:1@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Agut\, Roberto Bautista vs Arnaldi\, Matteo
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Agut\, Roberto Bautista vs Arnaldi\, Matteo\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
-UID:tml:atp:2025-416:2@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Bublik\, Alexander vs Safiullin\, Roman
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Bublik\, Alexander vs Safiullin\, Roman\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
-UID:tml:atp:2025-416:3@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Jong\, Jesper de vs Shevchenko\, Aleksandr
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Jong\, Jesper de vs Shevchenko\, Aleksandr\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
-UID:tml:atp:2025-416:4@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Fearnley\, Jacob vs Fognini\, Fabio
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Fearnley\, Jacob vs Fognini\, Fabio\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
-UID:tml:atp:2025-416:5@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Gigante\, Matteo vs Rinderknech\, Arthur
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Gigante\, Matteo vs Rinderknech\, Arthur\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
-UID:tml:atp:2025-416:6@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Giron\, Marcos vs Diallo\, Gabriel
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Giron\, Marcos vs Diallo\, Gabriel\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
-UID:tml:atp:2025-416:7@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Jarry\, Nicolas vs Gaston\, Hugo
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Jarry\, Nicolas vs Gaston\, Hugo\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
-UID:tml:atp:2025-416:8@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Marozsan\, Fabian vs Fonseca\, Joao
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Marozsan\, Fabian vs Fonseca\, Joao\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
-UID:tml:atp:2025-416:9@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Martinez\, Pedro vs Bellucci\, Mattia
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Martinez\, Pedro vs Bellucci\, Mattia\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
-UID:tml:atp:2025-416:10@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Munar\, Jaume vs Vera\, Tomas Barrios
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Munar\, Jaume vs Vera\, Tomas Barrios\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
-UID:tml:atp:2025-416:11@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Nardi\, Luca vs Cobolli\, Flavio
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Nardi\, Luca vs Cobolli\, Flavio\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
-UID:tml:atp:2025-416:12@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Navone\, Mariano vs Cina\, Federico
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Navone\, Mariano vs Cina\, Federico\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
-UID:tml:atp:2025-416:13@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Ofner\, Sebastian vs Baena\, Roberto Carballes
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Ofner\, Sebastian vs Baena\, Roberto Carballes\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
-UID:tml:atp:2025-416:14@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Wild\, Thiago Seyboth vs Borges\, Nuno
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Wild\, Thiago Seyboth vs Borges\, Nuno\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
-UID:tml:atp:2025-416:15@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Tien\, Learner vs Opelka\, Reilly
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Tien\, Learner vs Opelka\, Reilly\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
-UID:tml:atp:2025-416:16@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Vukic\, Aleksandar vs Alboran\, Nicolas Moreno De
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Vukic\, Aleksandar vs Alboran\, Nicolas Moreno De\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
 UID:tml:atp:2025-416:17@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20250507T120000Z
+DTEND:20250507T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Burruchaga\, Roman Andres vs Sonego\, Lorenzo
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Burruchaga\, Roman Andres vs Sonego\, Lorenzo\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2025-416:18@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20250507T120000Z
+DTEND:20250507T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Comesana\, Francisco vs Altmaier\, Daniel
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Comesana\, Francisco vs Altmaier\, Daniel\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2025-416:19@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20250507T120000Z
+DTEND:20250507T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Darderi\, Luciano vs Bu\, Yunchaokete
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Darderi\, Luciano vs Bu\, Yunchaokete\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2025-416:20@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20250507T120000Z
+DTEND:20250507T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Djere\, Laslo vs Etcheverry\, Tomas Martin
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Djere\, Laslo vs Etcheverry\, Tomas Martin\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2025-416:21@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20250507T120000Z
+DTEND:20250507T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Gaubas\, Vilius vs Dzumhur\, Damir
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Gaubas\, Vilius vs Dzumhur\, Damir\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2025-416:22@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20250507T120000Z
+DTEND:20250507T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Griekspoor\, Tallon vs Kecmanovic\, Miomir
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Griekspoor\, Tallon vs Kecmanovic\, Miomir\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2025-416:23@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20250507T120000Z
+DTEND:20250507T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Kopriva\, Vit vs Halys\, Quentin
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Kopriva\, Vit vs Halys\, Quentin\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2025-416:24@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20250507T120000Z
+DTEND:20250507T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Lajovic\, Dusan vs Nishioka\, Yoshihito
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Lajovic\, Dusan vs Nishioka\, Yoshihito\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2025-416:25@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20250507T120000Z
+DTEND:20250507T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Moutet\, Corentin vs Hijikata\, Rinky
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Moutet\, Corentin vs Hijikata\, Rinky\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2025-416:26@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20250507T120000Z
+DTEND:20250507T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Muller\, Alexandre vs Lehecka\, Jiri
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Muller\, Alexandre vs Lehecka\, Jiri\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2025-416:27@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20250507T120000Z
+DTEND:20250507T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Norrie\, Cameron vs O'Connell\, Christopher
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Norrie\, Cameron vs O'Connell\, Christopher\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2025-416:28@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20250507T120000Z
+DTEND:20250507T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Passaro\, Francesco vs Tseng\, Chun-Hsin
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Passaro\, Francesco vs Tseng\, Chun-Hsin\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2025-416:29@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20250507T120000Z
+DTEND:20250507T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Taberner\, Carlos vs Kovacevic\, Aleksandar
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Taberner\, Carlos vs Kovacevic\, Aleksandar\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2025-416:30@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20250507T120000Z
+DTEND:20250507T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Thompson\, Jordan vs Perricard\, Giovanni Mpetshi
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Thompson\, Jordan vs Perricard\, Giovanni Mpetshi\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2025-416:31@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20250507T120000Z
+DTEND:20250507T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Carabelli\, Camilo Ugo vs Busta\, Pablo Carreno
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Carabelli\, Camilo Ugo vs Busta\, Pablo Carreno\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2025-416:32@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20250507T120000Z
+DTEND:20250507T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Virtanen\, Otto vs Medjedovic\, Hamad
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Virtanen\, Otto vs Medjedovic\, Hamad\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-416:33@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Sinner\, Jannik vs Navone\, Mariano
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Sinner\, Jannik vs Navone\, Mariano\nКатегория: ATP
+UID:tml:atp:2025-416:1@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20250508T120000Z
+DTEND:20250508T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Agut\, Roberto Bautista vs Arnaldi\, Matteo
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Agut\, Roberto Bautista vs Arnaldi\, Matteo\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-416:34@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Giron\, Marcos vs Fritz\, Taylor
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Giron\, Marcos vs Fritz\, Taylor\nКатегория: ATP
+UID:tml:atp:2025-416:2@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20250508T120000Z
+DTEND:20250508T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Bublik\, Alexander vs Safiullin\, Roman
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Bublik\, Alexander vs Safiullin\, Roman\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-416:35@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Ruud\, Casper vs Bublik\, Alexander
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Ruud\, Casper vs Bublik\, Alexander\nКатегория: ATP
+UID:tml:atp:2025-416:3@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20250508T120000Z
+DTEND:20250508T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Jong\, Jesper de vs Shevchenko\, Alexander
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Jong\, Jesper de vs Shevchenko\, Alexander\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-416:36@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Minaur\, Alex de vs Nardi\, Luca
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Minaur\, Alex de vs Nardi\, Luca\nКатегория: ATP
+UID:tml:atp:2025-416:4@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20250508T120000Z
+DTEND:20250508T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Fearnley\, Jacob vs Fognini\, Fabio
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Fearnley\, Jacob vs Fognini\, Fabio\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-416:37@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Paul\, Tommy vs Agut\, Roberto Bautista
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Paul\, Tommy vs Agut\, Roberto Bautista\nКатегория: ATP
+UID:tml:atp:2025-416:5@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20250508T120000Z
+DTEND:20250508T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Gigante\, Matteo vs Rinderknech\, Arthur
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Gigante\, Matteo vs Rinderknech\, Arthur\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-416:38@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Munar\, Jaume vs Shelton\, Ben
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Munar\, Jaume vs Shelton\, Ben\nКатегория: ATP
+UID:tml:atp:2025-416:6@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20250508T120000Z
+DTEND:20250508T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Giron\, Marcos vs Diallo\, Gabriel
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Giron\, Marcos vs Diallo\, Gabriel\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-416:39@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Ofner\, Sebastian vs Tiafoe\, Frances
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Ofner\, Sebastian vs Tiafoe\, Frances\nКатегория: ATP
+UID:tml:atp:2025-416:7@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20250508T120000Z
+DTEND:20250508T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Jarry\, Nicolas vs Gaston\, Hugo
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Jarry\, Nicolas vs Gaston\, Hugo\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-416:40@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Marozsan\, Fabian vs Rublev\, Andrey
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Marozsan\, Fabian vs Rublev\, Andrey\nКатегория: ATP
+UID:tml:atp:2025-416:8@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20250508T120000Z
+DTEND:20250508T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Marozsan\, Fabian vs Fonseca\, Joao
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Marozsan\, Fabian vs Fonseca\, Joao\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-416:41@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Cerundolo\, Francisco vs Jarry\, Nicolas
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Cerundolo\, Francisco vs Jarry\, Nicolas\nКатегория: ATP
+UID:tml:atp:2025-416:9@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20250508T120000Z
+DTEND:20250508T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Martinez\, Pedro vs Bellucci\, Mattia
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Martinez\, Pedro vs Bellucci\, Mattia\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-416:42@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Machac\, Tomas vs Tien\, Learner
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Machac\, Tomas vs Tien\, Learner\nКатегория: ATP
+UID:tml:atp:2025-416:10@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20250508T120000Z
+DTEND:20250508T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Munar\, Jaume vs Vera\, Tomas Barrios
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Munar\, Jaume vs Vera\, Tomas Barrios\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-416:43@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Mensik\, Jakub vs Gigante\, Matteo
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Mensik\, Jakub vs Gigante\, Matteo\nКатегория: ATP
+UID:tml:atp:2025-416:11@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20250508T120000Z
+DTEND:20250508T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Nardi\, Luca vs Cobolli\, Flavio
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Nardi\, Luca vs Cobolli\, Flavio\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-416:44@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Korda\, Sebastian vs Vukic\, Aleksandar
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Korda\, Sebastian vs Vukic\, Aleksandar\nКатегория: ATP
+UID:tml:atp:2025-416:12@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20250508T120000Z
+DTEND:20250508T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Navone\, Mariano vs Cina\, Federico
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Navone\, Mariano vs Cina\, Federico\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-416:45@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Jong\, Jesper de vs Fokina\, Alejandro Davidovich
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Jong\, Jesper de vs Fokina\, Alejandro Davidovich\nКатегория: ATP
+UID:tml:atp:2025-416:13@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20250508T120000Z
+DTEND:20250508T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Ofner\, Sebastian vs Baena\, Roberto Carballes
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Ofner\, Sebastian vs Baena\, Roberto Carballes\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-416:46@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Berrettini\, Matteo vs Fearnley\, Jacob
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Berrettini\, Matteo vs Fearnley\, Jacob\nКатегория: ATP
+UID:tml:atp:2025-416:14@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20250508T120000Z
+DTEND:20250508T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Wild\, Thiago Seyboth vs Borges\, Nuno
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Wild\, Thiago Seyboth vs Borges\, Nuno\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-416:47@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Hurkacz\, Hubert vs Martinez\, Pedro
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Hurkacz\, Hubert vs Martinez\, Pedro\nКатегория: ATP
+UID:tml:atp:2025-416:15@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20250508T120000Z
+DTEND:20250508T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Tien\, Learner vs Opelka\, Reilly
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Tien\, Learner vs Opelka\, Reilly\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-416:48@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Dellien\, Hugo vs Wild\, Thiago Seyboth
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Dellien\, Hugo vs Wild\, Thiago Seyboth\nКатегория: ATP
+UID:tml:atp:2025-416:16@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20250508T120000Z
+DTEND:20250508T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Vukic\, Aleksandar vs Alboran\, Nicolas Moreno De
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Vukic\, Aleksandar vs Alboran\, Nicolas Moreno De\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2025-416:49@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20250509T120000Z
+DTEND:20250509T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Zverev\, Alexander vs Carabelli\, Camilo Ugo
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Zverev\, Alexander vs Carabelli\, Camilo Ugo\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2025-416:50@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20250509T120000Z
+DTEND:20250509T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Alcaraz\, Carlos vs Lajovic\, Dusan
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Alcaraz\, Carlos vs Lajovic\, Dusan\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2025-416:51@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20250509T120000Z
+DTEND:20250509T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Draper\, Jack vs Darderi\, Luciano
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Draper\, Jack vs Darderi\, Luciano\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2025-416:52@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20250509T120000Z
+DTEND:20250509T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Musetti\, Lorenzo vs Virtanen\, Otto
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Musetti\, Lorenzo vs Virtanen\, Otto\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2025-416:53@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20250509T120000Z
+DTEND:20250509T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Rune\, Holger vs Comesana\, Francisco
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Rune\, Holger vs Comesana\, Francisco\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2025-416:54@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20250509T120000Z
+DTEND:20250509T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Medvedev\, Daniil vs Norrie\, Cameron
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Medvedev\, Daniil vs Norrie\, Cameron\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2025-416:55@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20250509T120000Z
+DTEND:20250509T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Fils\, Arthur vs Griekspoor\, Tallon
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Fils\, Arthur vs Griekspoor\, Tallon\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2025-416:56@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20250509T120000Z
+DTEND:20250509T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Passaro\, Francesco vs Dimitrov\, Grigor
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Passaro\, Francesco vs Dimitrov\, Grigor\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2025-416:57@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20250509T120000Z
+DTEND:20250509T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Tsitsipas\, Stefanos vs Muller\, Alexandre
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Tsitsipas\, Stefanos vs Muller\, Alexandre\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2025-416:58@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20250509T120000Z
+DTEND:20250509T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Moutet\, Corentin vs Humbert\, Ugo
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Moutet\, Corentin vs Humbert\, Ugo\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2025-416:59@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20250509T120000Z
+DTEND:20250509T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Khachanov\, Karen vs Burruchaga\, Roman Andres
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Khachanov\, Karen vs Burruchaga\, Roman Andres\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2025-416:60@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20250509T120000Z
+DTEND:20250509T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Popyrin\, Alexei vs Taberner\, Carlos
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Popyrin\, Alexei vs Taberner\, Carlos\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2025-416:61@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20250509T120000Z
+DTEND:20250509T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Gaubas\, Vilius vs Shapovalov\, Denis
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Gaubas\, Vilius vs Shapovalov\, Denis\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2025-416:62@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20250509T120000Z
+DTEND:20250509T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Nakashima\, Brandon vs Thompson\, Jordan
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Nakashima\, Brandon vs Thompson\, Jordan\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2025-416:63@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20250509T120000Z
+DTEND:20250509T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Djere\, Laslo vs Michelsen\, Alex
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Djere\, Laslo vs Michelsen\, Alex\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2025-416:64@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20250509T120000Z
+DTEND:20250509T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Kopriva\, Vit vs Baez\, Sebastian
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Kopriva\, Vit vs Baez\, Sebastian\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-416:65@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Sinner\, Jannik vs Jong\, Jesper de
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/16 финала\nМатч: Sinner\, Jannik vs Jong\, Jesper de\nКатегория: ATP
+UID:tml:atp:2025-416:33@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20250510T120000Z
+DTEND:20250510T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Sinner\, Jannik vs Navone\, Mariano
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Sinner\, Jannik vs Navone\, Mariano\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-416:66@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Ruud\, Casper vs Berrettini\, Matteo
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/16 финала\nМатч: Ruud\, Casper vs Berrettini\, Matteo\nКатегория: ATP
+UID:tml:atp:2025-416:34@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20250510T120000Z
+DTEND:20250510T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Giron\, Marcos vs Fritz\, Taylor
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Giron\, Marcos vs Fritz\, Taylor\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-416:67@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Minaur\, Alex de vs Dellien\, Hugo
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/16 финала\nМатч: Minaur\, Alex de vs Dellien\, Hugo\nКатегория: ATP
+UID:tml:atp:2025-416:35@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20250510T120000Z
+DTEND:20250510T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Ruud\, Casper vs Bublik\, Alexander
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Ruud\, Casper vs Bublik\, Alexander\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-416:68@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Paul\, Tommy vs Machac\, Tomas
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/16 финала\nМатч: Paul\, Tommy vs Machac\, Tomas\nКатегория: ATP
+UID:tml:atp:2025-416:36@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20250510T120000Z
+DTEND:20250510T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Minaur\, Alex de vs Nardi\, Luca
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Minaur\, Alex de vs Nardi\, Luca\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-416:69@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Cerundolo\, Francisco vs Ofner\, Sebastian
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/16 финала\nМатч: Cerundolo\, Francisco vs Ofner\, Sebastian\nКатегория: ATP
+UID:tml:atp:2025-416:37@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20250510T120000Z
+DTEND:20250510T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Paul\, Tommy vs Agut\, Roberto Bautista
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Paul\, Tommy vs Agut\, Roberto Bautista\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-416:70@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Mensik\, Jakub vs Marozsan\, Fabian
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/16 финала\nМатч: Mensik\, Jakub vs Marozsan\, Fabian\nКатегория: ATP
+UID:tml:atp:2025-416:38@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20250510T120000Z
+DTEND:20250510T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Munar\, Jaume vs Shelton\, Ben
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Munar\, Jaume vs Shelton\, Ben\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-416:71@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Munar\, Jaume vs Korda\, Sebastian
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/16 финала\nМатч: Munar\, Jaume vs Korda\, Sebastian\nКатегория: ATP
+UID:tml:atp:2025-416:39@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20250510T120000Z
+DTEND:20250510T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Ofner\, Sebastian vs Tiafoe\, Frances
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Ofner\, Sebastian vs Tiafoe\, Frances\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-416:72@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Hurkacz\, Hubert vs Giron\, Marcos
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/16 финала\nМатч: Hurkacz\, Hubert vs Giron\, Marcos\nКатегория: ATP
+UID:tml:atp:2025-416:40@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20250510T120000Z
+DTEND:20250510T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Marozsan\, Fabian vs Rublev\, Andrey
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Marozsan\, Fabian vs Rublev\, Andrey\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
+UID:tml:atp:2025-416:41@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20250510T120000Z
+DTEND:20250510T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Cerundolo\, Francisco vs Jarry\, Nicolas
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Cerundolo\, Francisco vs Jarry\, Nicolas\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
+UID:tml:atp:2025-416:42@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20250510T120000Z
+DTEND:20250510T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Machac\, Tomas vs Tien\, Learner
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Machac\, Tomas vs Tien\, Learner\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
+UID:tml:atp:2025-416:43@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20250510T120000Z
+DTEND:20250510T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Mensik\, Jakub vs Gigante\, Matteo
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Mensik\, Jakub vs Gigante\, Matteo\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
+UID:tml:atp:2025-416:44@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20250510T120000Z
+DTEND:20250510T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Korda\, Sebastian vs Vukic\, Aleksandar
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Korda\, Sebastian vs Vukic\, Aleksandar\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
+UID:tml:atp:2025-416:45@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20250510T120000Z
+DTEND:20250510T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Jong\, Jesper de vs Fokina\, Alejandro Davidovich
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Jong\, Jesper de vs Fokina\, Alejandro Davidovich\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
+UID:tml:atp:2025-416:46@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20250510T120000Z
+DTEND:20250510T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Berrettini\, Matteo vs Fearnley\, Jacob
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Berrettini\, Matteo vs Fearnley\, Jacob\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
+UID:tml:atp:2025-416:47@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20250510T120000Z
+DTEND:20250510T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Hurkacz\, Hubert vs Martinez\, Pedro
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Hurkacz\, Hubert vs Martinez\, Pedro\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
+UID:tml:atp:2025-416:48@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20250510T120000Z
+DTEND:20250510T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Dellien\, Hugo vs Wild\, Thiago Seyboth
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Dellien\, Hugo vs Wild\, Thiago Seyboth\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2025-416:73@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20250511T120000Z
+DTEND:20250511T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Zverev\, Alexander vs Gaubas\, Vilius
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/16 финала\nМатч: Zverev\, Alexander vs Gaubas\, Vilius\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2025-416:74@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20250511T120000Z
+DTEND:20250511T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Alcaraz\, Carlos vs Djere\, Laslo
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/16 финала\nМатч: Alcaraz\, Carlos vs Djere\, Laslo\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2025-416:75@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20250511T120000Z
+DTEND:20250511T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Draper\, Jack vs Kopriva\, Vit
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/16 финала\nМатч: Draper\, Jack vs Kopriva\, Vit\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2025-416:76@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20250511T120000Z
+DTEND:20250511T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Musetti\, Lorenzo vs Nakashima\, Brandon
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/16 финала\nМатч: Musetti\, Lorenzo vs Nakashima\, Brandon\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2025-416:77@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20250511T120000Z
+DTEND:20250511T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Moutet\, Corentin vs Rune\, Holger
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/16 финала\nМатч: Moutet\, Corentin vs Rune\, Holger\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2025-416:78@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20250511T120000Z
+DTEND:20250511T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Medvedev\, Daniil vs Popyrin\, Alexei
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/16 финала\nМатч: Medvedev\, Daniil vs Popyrin\, Alexei\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2025-416:79@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20250511T120000Z
+DTEND:20250511T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Fils\, Arthur vs Tsitsipas\, Stefanos
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/16 финала\nМатч: Fils\, Arthur vs Tsitsipas\, Stefanos\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2025-416:80@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20250511T120000Z
+DTEND:20250511T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Khachanov\, Karen vs Passaro\, Francesco
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/16 финала\nМатч: Khachanov\, Karen vs Passaro\, Francesco\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-416:81@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/8 финала: Ruud\, Casper vs Munar\, Jaume
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/8 финала\nМатч: Ruud\, Casper vs Munar\, Jaume\nКатегория: ATP
+UID:tml:atp:2025-416:65@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20250512T120000Z
+DTEND:20250512T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Sinner\, Jannik vs Jong\, Jesper de
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/16 финала\nМатч: Sinner\, Jannik vs Jong\, Jesper de\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
+UID:tml:atp:2025-416:66@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20250512T120000Z
+DTEND:20250512T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Ruud\, Casper vs Berrettini\, Matteo
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/16 финала\nМатч: Ruud\, Casper vs Berrettini\, Matteo\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
+UID:tml:atp:2025-416:67@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20250512T120000Z
+DTEND:20250512T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Minaur\, Alex de vs Dellien\, Hugo
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/16 финала\nМатч: Minaur\, Alex de vs Dellien\, Hugo\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
+UID:tml:atp:2025-416:68@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20250512T120000Z
+DTEND:20250512T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Paul\, Tommy vs Machac\, Tomas
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/16 финала\nМатч: Paul\, Tommy vs Machac\, Tomas\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
+UID:tml:atp:2025-416:69@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20250512T120000Z
+DTEND:20250512T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Cerundolo\, Francisco vs Ofner\, Sebastian
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/16 финала\nМатч: Cerundolo\, Francisco vs Ofner\, Sebastian\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
+UID:tml:atp:2025-416:70@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20250512T120000Z
+DTEND:20250512T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Mensik\, Jakub vs Marozsan\, Fabian
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/16 финала\nМатч: Mensik\, Jakub vs Marozsan\, Fabian\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
+UID:tml:atp:2025-416:71@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20250512T120000Z
+DTEND:20250512T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Munar\, Jaume vs Korda\, Sebastian
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/16 финала\nМатч: Munar\, Jaume vs Korda\, Sebastian\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
+UID:tml:atp:2025-416:72@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20250512T120000Z
+DTEND:20250512T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Hurkacz\, Hubert vs Giron\, Marcos
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/16 финала\nМатч: Hurkacz\, Hubert vs Giron\, Marcos\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2025-416:82@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20250513T120000Z
+DTEND:20250513T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/8 финала: Sinner\, Jannik vs Cerundolo\, Francisco
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/8 финала\nМатч: Sinner\, Jannik vs Cerundolo\, Francisco\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2025-416:83@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20250513T120000Z
+DTEND:20250513T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/8 финала: Zverev\, Alexander vs Fils\, Arthur
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/8 финала\nМатч: Zverev\, Alexander vs Fils\, Arthur\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2025-416:84@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20250513T120000Z
+DTEND:20250513T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/8 финала: Alcaraz\, Carlos vs Khachanov\, Karen
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/8 финала\nМатч: Alcaraz\, Carlos vs Khachanov\, Karen\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2025-416:85@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20250513T120000Z
+DTEND:20250513T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/8 финала: Draper\, Jack vs Moutet\, Corentin
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/8 финала\nМатч: Draper\, Jack vs Moutet\, Corentin\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2025-416:86@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20250513T120000Z
+DTEND:20250513T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/8 финала: Paul\, Tommy vs Minaur\, Alex de
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/8 финала\nМатч: Paul\, Tommy vs Minaur\, Alex de\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2025-416:87@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20250513T120000Z
+DTEND:20250513T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/8 финала: Musetti\, Lorenzo vs Medvedev\, Daniil
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/8 финала\nМатч: Musetti\, Lorenzo vs Medvedev\, Daniil\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2025-416:88@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20250505T120000Z
-DTEND:20250505T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20250513T120000Z
+DTEND:20250513T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/8 финала: Hurkacz\, Hubert vs Mensik\, Jakub
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/8 финала\nМатч: Hurkacz\, Hubert vs Mensik\, Jakub\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-416:89@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
-SUMMARY:Internazionali di Roma 2026 — Четвертьфинал: Paul\, Tommy vs Hurkacz\, Hubert
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: Четвертьфинал\nМатч: Paul\, Tommy vs Hurkacz\, Hubert\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
-UID:tml:atp:2024-416:90@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
-SUMMARY:Internazionali di Roma 2026 — Четвертьфинал: Jarry\, Nicolas vs Tsitsipas\, Stefanos
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: Четвертьфинал\nМатч: Jarry\, Nicolas vs Tsitsipas\, Stefanos\nКатегория: ATP
+UID:tml:atp:2025-416:81@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20250514T120000Z
+DTEND:20250514T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/8 финала: Ruud\, Casper vs Munar\, Jaume
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/8 финала\nМатч: Ruud\, Casper vs Munar\, Jaume\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2024-416:91@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20240515T120000Z
+DTEND:20240515T150000Z
 SUMMARY:Internazionali di Roma 2026 — Четвертьфинал: Zverev\, Alexander vs Fritz\, Taylor
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: Четвертьфинал\nМатч: Zverev\, Alexander vs Fritz\, Taylor\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2024-416:92@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20240515T120000Z
+DTEND:20240515T150000Z
 SUMMARY:Internazionali di Roma 2026 — Четвертьфинал: Tabilo\, Alejandro vs Zhang\, Zhizhen
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: Четвертьфинал\nМатч: Tabilo\, Alejandro vs Zhang\, Zhizhen\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
+UID:tml:atp:2024-416:89@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20240516T120000Z
+DTEND:20240516T150000Z
+SUMMARY:Internazionali di Roma 2026 — Четвертьфинал: Paul\, Tommy vs Hurkacz\, Hubert
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: Четвертьфинал\nМатч: Paul\, Tommy vs Hurkacz\, Hubert\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
+UID:tml:atp:2024-416:90@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20240516T120000Z
+DTEND:20240516T150000Z
+SUMMARY:Internazionali di Roma 2026 — Четвертьфинал: Jarry\, Nicolas vs Tsitsipas\, Stefanos
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: Четвертьфинал\nМатч: Jarry\, Nicolas vs Tsitsipas\, Stefanos\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
 UID:tml:atp:2024-416:93@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20240517T120000Z
+DTEND:20240517T150000Z
 SUMMARY:Internazionali di Roma 2026 — Полуфинал: Jarry\, Nicolas vs Paul\, Tommy
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: Полуфинал\nМатч: Jarry\, Nicolas vs Paul\, Tommy\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2024-416:94@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20240517T120000Z
+DTEND:20240517T150000Z
 SUMMARY:Internazionali di Roma 2026 — Полуфинал: Zverev\, Alexander vs Tabilo\, Alejandro
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: Полуфинал\nМатч: Zverev\, Alexander vs Tabilo\, Alejandro\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2024-416:95@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20240519T120000Z
+DTEND:20240519T150000Z
 SUMMARY:Internazionali di Roma 2026 — Финал: Zverev\, Alexander vs Jarry\, Nicolas
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: Финал\nМатч: Zverev\, Alexander vs Jarry\, Nicolas\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-416:1@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Draper\, Jack vs Coric\, Borna
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Draper\, Jack vs Coric\, Borna\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
-UID:tml:atp:2024-416:2@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Medjedovic\, Hamad vs Popyrin\, Alexei
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Medjedovic\, Hamad vs Popyrin\, Alexei\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
-UID:tml:atp:2024-416:3@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Koepfer\, Dominik vs Vavassori\, Andrea
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Koepfer\, Dominik vs Vavassori\, Andrea\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
-UID:tml:atp:2024-416:4@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Karatsev\, Aslan vs McDonald\, Mackenzie
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Karatsev\, Aslan vs McDonald\, Mackenzie\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
-UID:tml:atp:2024-416:5@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Nardi\, Luca vs Altmaier\, Daniel
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Nardi\, Luca vs Altmaier\, Daniel\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
-UID:tml:atp:2024-416:6@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Lajovic\, Dusan vs Sonego\, Lorenzo
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Lajovic\, Dusan vs Sonego\, Lorenzo\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
-UID:tml:atp:2024-416:7@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Wild\, Thiago Seyboth vs Barrere\, Gregoire
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Wild\, Thiago Seyboth vs Barrere\, Gregoire\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
-UID:tml:atp:2024-416:8@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Nadal\, Rafael vs Bergs\, Zizou
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Nadal\, Rafael vs Bergs\, Zizou\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
-UID:tml:atp:2024-416:9@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Giron\, Marcos vs Ruusuvuori\, Emil
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Giron\, Marcos vs Ruusuvuori\, Emil\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
-UID:tml:atp:2024-416:10@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Muller\, Alexandre vs Fucsovics\, Marton
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Muller\, Alexandre vs Fucsovics\, Marton\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
-UID:tml:atp:2024-416:11@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Arnaldi\, Matteo vs Mayot\, Harold
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Arnaldi\, Matteo vs Mayot\, Harold\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
-UID:tml:atp:2024-416:12@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Napolitano\, Stefano vs Wolf\, J.J.
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Napolitano\, Stefano vs Wolf\, J.J.\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
-UID:tml:atp:2024-416:13@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Baena\, Roberto Carballes vs O'Connell\, Christopher
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Baena\, Roberto Carballes vs O'Connell\, Christopher\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
-UID:tml:atp:2024-416:14@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Zandschulp\, Botic van de vs Alboran\, Nicolas Moreno De
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Zandschulp\, Botic van de vs Alboran\, Nicolas Moreno De\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
-UID:tml:atp:2024-416:15@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Munar\, Jaume vs Hijikata\, Rinky
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Munar\, Jaume vs Hijikata\, Rinky\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
-UID:tml:atp:2024-416:16@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Struff\, Jan-Lennard vs Cachin\, Pedro
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Struff\, Jan-Lennard vs Cachin\, Pedro\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
 UID:tml:atp:2024-416:17@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20240508T120000Z
+DTEND:20240508T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Nishioka\, Yoshihito vs Ofner\, Sebastian
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Nishioka\, Yoshihito vs Ofner\, Sebastian\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2024-416:18@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20240508T120000Z
+DTEND:20240508T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Atmane\, Terence vs Eubanks\, Christopher
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Atmane\, Terence vs Eubanks\, Christopher\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2024-416:19@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20240508T120000Z
+DTEND:20240508T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Cobolli\, Flavio vs Marterer\, Maximilian
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Cobolli\, Flavio vs Marterer\, Maximilian\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-416:20@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Fognini\, Fabio vs Evans\, Daniel
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Fognini\, Fabio vs Evans\, Daniel\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
 UID:tml:atp:2024-416:21@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20240508T120000Z
+DTEND:20240508T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Borges\, Nuno vs Martinez\, Pedro
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Borges\, Nuno vs Martinez\, Pedro\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-416:22@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Passaro\, Francesco vs Rinderknech\, Arthur
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Passaro\, Francesco vs Rinderknech\, Arthur\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
 UID:tml:atp:2024-416:23@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20240508T120000Z
+DTEND:20240508T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Darderi\, Luciano vs Shapovalov\, Denis
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Darderi\, Luciano vs Shapovalov\, Denis\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2024-416:24@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20240508T120000Z
+DTEND:20240508T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Vukic\, Aleksandar vs Schwartzman\, Diego
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Vukic\, Aleksandar vs Schwartzman\, Diego\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-416:25@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Kecmanovic\, Miomir vs Nakashima\, Brandon
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Kecmanovic\, Miomir vs Nakashima\, Brandon\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
 UID:tml:atp:2024-416:26@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20240508T120000Z
+DTEND:20240508T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Monteiro\, Thiago vs Monfils\, Gael
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Monteiro\, Thiago vs Monfils\, Gael\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2024-416:27@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20240508T120000Z
+DTEND:20240508T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Zhang\, Zhizhen vs Galan\, Daniel Elahi
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Zhang\, Zhizhen vs Galan\, Daniel Elahi\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2024-416:28@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20240508T120000Z
+DTEND:20240508T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Kotov\, Pavel vs Michelsen\, Alex
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Kotov\, Pavel vs Michelsen\, Alex\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2024-416:29@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20240508T120000Z
+DTEND:20240508T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Shevchenko\, Alexander vs Marozsan\, Fabian
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Shevchenko\, Alexander vs Marozsan\, Fabian\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-416:30@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Gigante\, Matteo vs Zeppieri\, Giulio
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Gigante\, Matteo vs Zeppieri\, Giulio\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
 UID:tml:atp:2024-416:31@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20240508T120000Z
+DTEND:20240508T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Hanfmann\, Yannick vs Mensik\, Jakub
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Hanfmann\, Yannick vs Mensik\, Jakub\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
+UID:tml:atp:2024-416:1@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20240509T120000Z
+DTEND:20240509T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Draper\, Jack vs Coric\, Borna
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Draper\, Jack vs Coric\, Borna\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
+UID:tml:atp:2024-416:2@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20240509T120000Z
+DTEND:20240509T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Medjedovic\, Hamad vs Popyrin\, Alexei
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Medjedovic\, Hamad vs Popyrin\, Alexei\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
+UID:tml:atp:2024-416:3@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20240509T120000Z
+DTEND:20240509T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Koepfer\, Dominik vs Vavassori\, Andrea
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Koepfer\, Dominik vs Vavassori\, Andrea\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
+UID:tml:atp:2024-416:4@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20240509T120000Z
+DTEND:20240509T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Karatsev\, Aslan vs McDonald\, Mackenzie
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Karatsev\, Aslan vs McDonald\, Mackenzie\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
+UID:tml:atp:2024-416:5@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20240509T120000Z
+DTEND:20240509T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Nardi\, Luca vs Altmaier\, Daniel
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Nardi\, Luca vs Altmaier\, Daniel\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
+UID:tml:atp:2024-416:6@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20240509T120000Z
+DTEND:20240509T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Lajovic\, Dusan vs Sonego\, Lorenzo
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Lajovic\, Dusan vs Sonego\, Lorenzo\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
+UID:tml:atp:2024-416:7@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20240509T120000Z
+DTEND:20240509T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Wild\, Thiago Seyboth vs Barrere\, Gregoire
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Wild\, Thiago Seyboth vs Barrere\, Gregoire\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
+UID:tml:atp:2024-416:8@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20240509T120000Z
+DTEND:20240509T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Nadal\, Rafael vs Bergs\, Zizou
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Nadal\, Rafael vs Bergs\, Zizou\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
+UID:tml:atp:2024-416:9@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20240509T120000Z
+DTEND:20240509T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Giron\, Marcos vs Ruusuvuori\, Emil
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Giron\, Marcos vs Ruusuvuori\, Emil\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
+UID:tml:atp:2024-416:10@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20240509T120000Z
+DTEND:20240509T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Muller\, Alexandre vs Fucsovics\, Marton
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Muller\, Alexandre vs Fucsovics\, Marton\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
+UID:tml:atp:2024-416:11@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20240509T120000Z
+DTEND:20240509T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Arnaldi\, Matteo vs Mayot\, Harold
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Arnaldi\, Matteo vs Mayot\, Harold\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
+UID:tml:atp:2024-416:12@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20240509T120000Z
+DTEND:20240509T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Napolitano\, Stefano vs Wolf\, J.J.
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Napolitano\, Stefano vs Wolf\, J.J.\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
+UID:tml:atp:2024-416:13@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20240509T120000Z
+DTEND:20240509T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Baena\, Roberto Carballes vs O'Connell\, Christopher
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Baena\, Roberto Carballes vs O'Connell\, Christopher\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
+UID:tml:atp:2024-416:14@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20240509T120000Z
+DTEND:20240509T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Zandschulp\, Botic van de vs Alboran\, Nicolas Moreno De
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Zandschulp\, Botic van de vs Alboran\, Nicolas Moreno De\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
+UID:tml:atp:2024-416:15@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20240509T120000Z
+DTEND:20240509T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Munar\, Jaume vs Hijikata\, Rinky
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Munar\, Jaume vs Hijikata\, Rinky\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
+UID:tml:atp:2024-416:16@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20240509T120000Z
+DTEND:20240509T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Struff\, Jan-Lennard vs Cachin\, Pedro
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Struff\, Jan-Lennard vs Cachin\, Pedro\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
+UID:tml:atp:2024-416:20@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20240509T120000Z
+DTEND:20240509T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Fognini\, Fabio vs Evans\, Daniel
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Fognini\, Fabio vs Evans\, Daniel\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
+UID:tml:atp:2024-416:22@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20240509T120000Z
+DTEND:20240509T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Passaro\, Francesco vs Rinderknech\, Arthur
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Passaro\, Francesco vs Rinderknech\, Arthur\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
+UID:tml:atp:2024-416:25@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20240509T120000Z
+DTEND:20240509T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Kecmanovic\, Miomir vs Nakashima\, Brandon
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Kecmanovic\, Miomir vs Nakashima\, Brandon\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
+UID:tml:atp:2024-416:30@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20240509T120000Z
+DTEND:20240509T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Gigante\, Matteo vs Zeppieri\, Giulio
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Gigante\, Matteo vs Zeppieri\, Giulio\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
 UID:tml:atp:2024-416:32@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20240509T120000Z
+DTEND:20240509T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/64 финала: Moutet\, Corentin vs Safiullin\, Roman
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/64 финала\nМатч: Moutet\, Corentin vs Safiullin\, Roman\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-416:33@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Medvedev\, Daniil vs Draper\, Jack
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Medvedev\, Daniil vs Draper\, Jack\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
-UID:tml:atp:2024-416:34@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Medjedovic\, Hamad vs Fokina\, Alejandro Davidovich
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Medjedovic\, Hamad vs Fokina\, Alejandro Davidovich\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
-UID:tml:atp:2024-416:35@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Koepfer\, Dominik vs Tiafoe\, Frances
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Koepfer\, Dominik vs Tiafoe\, Frances\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
-UID:tml:atp:2024-416:36@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Paul\, Tommy vs Karatsev\, Aslan
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Paul\, Tommy vs Karatsev\, Aslan\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
-UID:tml:atp:2024-416:37@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Rune\, Holger vs Nardi\, Luca
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Rune\, Holger vs Nardi\, Luca\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
-UID:tml:atp:2024-416:38@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Baez\, Sebastian vs Lajovic\, Dusan
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Baez\, Sebastian vs Lajovic\, Dusan\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
-UID:tml:atp:2024-416:39@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Etcheverry\, Tomas Martin vs Wild\, Thiago Seyboth
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Etcheverry\, Tomas Martin vs Wild\, Thiago Seyboth\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
-UID:tml:atp:2024-416:40@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Hurkacz\, Hubert vs Nadal\, Rafael
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Hurkacz\, Hubert vs Nadal\, Rafael\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
-UID:tml:atp:2024-416:41@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Rublev\, Andrey vs Giron\, Marcos
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Rublev\, Andrey vs Giron\, Marcos\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
-UID:tml:atp:2024-416:42@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Muller\, Alexandre vs Fils\, Arthur
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Muller\, Alexandre vs Fils\, Arthur\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
-UID:tml:atp:2024-416:43@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Jarry\, Nicolas vs Arnaldi\, Matteo
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Jarry\, Nicolas vs Arnaldi\, Matteo\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
-UID:tml:atp:2024-416:44@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Napolitano\, Stefano vs Shang\, Juncheng
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Napolitano\, Stefano vs Shang\, Juncheng\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
-UID:tml:atp:2024-416:45@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Minaur\, Alex de vs Baena\, Roberto Carballes
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Minaur\, Alex de vs Baena\, Roberto Carballes\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
-UID:tml:atp:2024-416:46@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Auger-Aliassime\, Felix vs Zandschulp\, Botic van de
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Auger-Aliassime\, Felix vs Zandschulp\, Botic van de\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
-UID:tml:atp:2024-416:47@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Norrie\, Cameron vs Munar\, Jaume
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Norrie\, Cameron vs Munar\, Jaume\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
-UID:tml:atp:2024-416:48@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Tsitsipas\, Stefanos vs Struff\, Jan-Lennard
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Tsitsipas\, Stefanos vs Struff\, Jan-Lennard\nКатегория: ATP
-URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
-END:VEVENT
-BEGIN:VEVENT
 UID:tml:atp:2024-416:49@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20240510T120000Z
+DTEND:20240510T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Dimitrov\, Grigor vs Nishioka\, Yoshihito
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Dimitrov\, Grigor vs Nishioka\, Yoshihito\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2024-416:50@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20240510T120000Z
+DTEND:20240510T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Atmane\, Terence vs Musetti\, Lorenzo
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Atmane\, Terence vs Musetti\, Lorenzo\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2024-416:51@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20240510T120000Z
+DTEND:20240510T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Korda\, Sebastian vs Cobolli\, Flavio
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Korda\, Sebastian vs Cobolli\, Flavio\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2024-416:52@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20240510T120000Z
+DTEND:20240510T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Fritz\, Taylor vs Fognini\, Fabio
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Fritz\, Taylor vs Fognini\, Fabio\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2024-416:53@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20240510T120000Z
+DTEND:20240510T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Borges\, Nuno vs Bublik\, Alexander
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Borges\, Nuno vs Bublik\, Alexander\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2024-416:54@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20240510T120000Z
+DTEND:20240510T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Passaro\, Francesco vs Griekspoor\, Tallon
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Passaro\, Francesco vs Griekspoor\, Tallon\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2024-416:55@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20240510T120000Z
+DTEND:20240510T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Darderi\, Luciano vs Navone\, Mariano
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Darderi\, Luciano vs Navone\, Mariano\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2024-416:56@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20240510T120000Z
+DTEND:20240510T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Zverev\, Alexander vs Vukic\, Aleksandar
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Zverev\, Alexander vs Vukic\, Aleksandar\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2024-416:57@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20240510T120000Z
+DTEND:20240510T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Kecmanovic\, Miomir vs Ruud\, Casper
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Kecmanovic\, Miomir vs Ruud\, Casper\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2024-416:58@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20240510T120000Z
+DTEND:20240510T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Monteiro\, Thiago vs Thompson\, Jordan
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Monteiro\, Thiago vs Thompson\, Jordan\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2024-416:59@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20240510T120000Z
+DTEND:20240510T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Zhang\, Zhizhen vs Mannarino\, Adrian
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Zhang\, Zhizhen vs Mannarino\, Adrian\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2024-416:60@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20240510T120000Z
+DTEND:20240510T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Shelton\, Ben vs Kotov\, Pavel
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Shelton\, Ben vs Kotov\, Pavel\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2024-416:61@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20240510T120000Z
+DTEND:20240510T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Khachanov\, Karen vs Shevchenko\, Alexander
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Khachanov\, Karen vs Shevchenko\, Alexander\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2024-416:62@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20240510T120000Z
+DTEND:20240510T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Cerundolo\, Francisco vs Gigante\, Matteo
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Cerundolo\, Francisco vs Gigante\, Matteo\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2024-416:63@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20240510T120000Z
+DTEND:20240510T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Tabilo\, Alejandro vs Hanfmann\, Yannick
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Tabilo\, Alejandro vs Hanfmann\, Yannick\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2024-416:64@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20240510T120000Z
+DTEND:20240510T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Djokovic\, Novak vs Moutet\, Corentin
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Djokovic\, Novak vs Moutet\, Corentin\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-416:65@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Medvedev\, Daniil vs Medjedovic\, Hamad
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/16 финала\nМатч: Medvedev\, Daniil vs Medjedovic\, Hamad\nКатегория: ATP
+UID:tml:atp:2024-416:33@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20240511T120000Z
+DTEND:20240511T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Medvedev\, Daniil vs Draper\, Jack
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Medvedev\, Daniil vs Draper\, Jack\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-416:66@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Paul\, Tommy vs Koepfer\, Dominik
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/16 финала\nМатч: Paul\, Tommy vs Koepfer\, Dominik\nКатегория: ATP
+UID:tml:atp:2024-416:34@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20240511T120000Z
+DTEND:20240511T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Medjedovic\, Hamad vs Fokina\, Alejandro Davidovich
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Medjedovic\, Hamad vs Fokina\, Alejandro Davidovich\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-416:67@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Baez\, Sebastian vs Rune\, Holger
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/16 финала\nМатч: Baez\, Sebastian vs Rune\, Holger\nКатегория: ATP
+UID:tml:atp:2024-416:35@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20240511T120000Z
+DTEND:20240511T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Koepfer\, Dominik vs Tiafoe\, Frances
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Koepfer\, Dominik vs Tiafoe\, Frances\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-416:68@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Hurkacz\, Hubert vs Etcheverry\, Tomas Martin
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/16 финала\nМатч: Hurkacz\, Hubert vs Etcheverry\, Tomas Martin\nКатегория: ATP
+UID:tml:atp:2024-416:36@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20240511T120000Z
+DTEND:20240511T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Paul\, Tommy vs Karatsev\, Aslan
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Paul\, Tommy vs Karatsev\, Aslan\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-416:69@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Muller\, Alexandre vs Rublev\, Andrey
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/16 финала\nМатч: Muller\, Alexandre vs Rublev\, Andrey\nКатегория: ATP
+UID:tml:atp:2024-416:37@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20240511T120000Z
+DTEND:20240511T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Rune\, Holger vs Nardi\, Luca
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Rune\, Holger vs Nardi\, Luca\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-416:70@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Jarry\, Nicolas vs Napolitano\, Stefano
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/16 финала\nМатч: Jarry\, Nicolas vs Napolitano\, Stefano\nКатегория: ATP
+UID:tml:atp:2024-416:38@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20240511T120000Z
+DTEND:20240511T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Baez\, Sebastian vs Lajovic\, Dusan
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Baez\, Sebastian vs Lajovic\, Dusan\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-416:71@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Minaur\, Alex de vs Auger-Aliassime\, Felix
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/16 финала\nМатч: Minaur\, Alex de vs Auger-Aliassime\, Felix\nКатегория: ATP
+UID:tml:atp:2024-416:39@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20240511T120000Z
+DTEND:20240511T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Etcheverry\, Tomas Martin vs Wild\, Thiago Seyboth
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Etcheverry\, Tomas Martin vs Wild\, Thiago Seyboth\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-416:72@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
-SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Tsitsipas\, Stefanos vs Norrie\, Cameron
-DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/16 финала\nМатч: Tsitsipas\, Stefanos vs Norrie\, Cameron\nКатегория: ATP
+UID:tml:atp:2024-416:40@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20240511T120000Z
+DTEND:20240511T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Hurkacz\, Hubert vs Nadal\, Rafael
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Hurkacz\, Hubert vs Nadal\, Rafael\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
+UID:tml:atp:2024-416:41@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20240511T120000Z
+DTEND:20240511T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Rublev\, Andrey vs Giron\, Marcos
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Rublev\, Andrey vs Giron\, Marcos\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
+UID:tml:atp:2024-416:42@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20240511T120000Z
+DTEND:20240511T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Muller\, Alexandre vs Fils\, Arthur
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Muller\, Alexandre vs Fils\, Arthur\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
+UID:tml:atp:2024-416:43@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20240511T120000Z
+DTEND:20240511T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Jarry\, Nicolas vs Arnaldi\, Matteo
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Jarry\, Nicolas vs Arnaldi\, Matteo\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
+UID:tml:atp:2024-416:44@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20240511T120000Z
+DTEND:20240511T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Napolitano\, Stefano vs Shang\, Juncheng
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Napolitano\, Stefano vs Shang\, Juncheng\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
+UID:tml:atp:2024-416:45@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20240511T120000Z
+DTEND:20240511T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Minaur\, Alex de vs Baena\, Roberto Carballes
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Minaur\, Alex de vs Baena\, Roberto Carballes\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
+UID:tml:atp:2024-416:46@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20240511T120000Z
+DTEND:20240511T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Auger-Aliassime\, Felix vs Zandschulp\, Botic van de
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Auger-Aliassime\, Felix vs Zandschulp\, Botic van de\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
+UID:tml:atp:2024-416:47@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20240511T120000Z
+DTEND:20240511T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Norrie\, Cameron vs Munar\, Jaume
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Norrie\, Cameron vs Munar\, Jaume\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
+UID:tml:atp:2024-416:48@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20240511T120000Z
+DTEND:20240511T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/32 финала: Tsitsipas\, Stefanos vs Struff\, Jan-Lennard
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/32 финала\nМатч: Tsitsipas\, Stefanos vs Struff\, Jan-Lennard\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2024-416:73@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20240512T120000Z
+DTEND:20240512T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Dimitrov\, Grigor vs Atmane\, Terence
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/16 финала\nМатч: Dimitrov\, Grigor vs Atmane\, Terence\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2024-416:74@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20240512T120000Z
+DTEND:20240512T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Fritz\, Taylor vs Korda\, Sebastian
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/16 финала\nМатч: Fritz\, Taylor vs Korda\, Sebastian\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2024-416:75@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20240512T120000Z
+DTEND:20240512T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Borges\, Nuno vs Passaro\, Francesco
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/16 финала\nМатч: Borges\, Nuno vs Passaro\, Francesco\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2024-416:76@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20240512T120000Z
+DTEND:20240512T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Zverev\, Alexander vs Darderi\, Luciano
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/16 финала\nМатч: Zverev\, Alexander vs Darderi\, Luciano\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2024-416:77@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20240512T120000Z
+DTEND:20240512T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Monteiro\, Thiago vs Kecmanovic\, Miomir
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/16 финала\nМатч: Monteiro\, Thiago vs Kecmanovic\, Miomir\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2024-416:78@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20240512T120000Z
+DTEND:20240512T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Zhang\, Zhizhen vs Shelton\, Ben
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/16 финала\nМатч: Zhang\, Zhizhen vs Shelton\, Ben\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2024-416:79@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20240512T120000Z
+DTEND:20240512T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Khachanov\, Karen vs Cerundolo\, Francisco
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/16 финала\nМатч: Khachanov\, Karen vs Cerundolo\, Francisco\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2024-416:80@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20240512T120000Z
+DTEND:20240512T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Tabilo\, Alejandro vs Djokovic\, Novak
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/16 финала\nМатч: Tabilo\, Alejandro vs Djokovic\, Novak\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
+UID:tml:atp:2024-416:65@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20240513T120000Z
+DTEND:20240513T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Medvedev\, Daniil vs Medjedovic\, Hamad
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/16 финала\nМатч: Medvedev\, Daniil vs Medjedovic\, Hamad\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
+UID:tml:atp:2024-416:66@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20240513T120000Z
+DTEND:20240513T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Paul\, Tommy vs Koepfer\, Dominik
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/16 финала\nМатч: Paul\, Tommy vs Koepfer\, Dominik\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
+UID:tml:atp:2024-416:67@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20240513T120000Z
+DTEND:20240513T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Baez\, Sebastian vs Rune\, Holger
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/16 финала\nМатч: Baez\, Sebastian vs Rune\, Holger\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
+UID:tml:atp:2024-416:68@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20240513T120000Z
+DTEND:20240513T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Hurkacz\, Hubert vs Etcheverry\, Tomas Martin
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/16 финала\nМатч: Hurkacz\, Hubert vs Etcheverry\, Tomas Martin\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
+UID:tml:atp:2024-416:69@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20240513T120000Z
+DTEND:20240513T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Muller\, Alexandre vs Rublev\, Andrey
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/16 финала\nМатч: Muller\, Alexandre vs Rublev\, Andrey\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
+UID:tml:atp:2024-416:70@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20240513T120000Z
+DTEND:20240513T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Jarry\, Nicolas vs Napolitano\, Stefano
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/16 финала\nМатч: Jarry\, Nicolas vs Napolitano\, Stefano\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
+UID:tml:atp:2024-416:71@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20240513T120000Z
+DTEND:20240513T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Minaur\, Alex de vs Auger-Aliassime\, Felix
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/16 финала\nМатч: Minaur\, Alex de vs Auger-Aliassime\, Felix\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
+UID:tml:atp:2024-416:72@grand-slam-calendar
+DTSTAMP:20261225T095730Z
+DTSTART:20240513T120000Z
+DTEND:20240513T150000Z
+SUMMARY:Internazionali di Roma 2026 — 1/16 финала: Tsitsipas\, Stefanos vs Norrie\, Cameron
+DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/16 финала\nМатч: Tsitsipas\, Stefanos vs Norrie\, Cameron\nКатегория: ATP
+URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
+END:VEVENT
+BEGIN:VEVENT
 UID:tml:atp:2024-416:81@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20240514T120000Z
+DTEND:20240514T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/8 финала: Paul\, Tommy vs Medvedev\, Daniil
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/8 финала\nМатч: Paul\, Tommy vs Medvedev\, Daniil\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2024-416:82@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20240514T120000Z
+DTEND:20240514T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/8 финала: Hurkacz\, Hubert vs Baez\, Sebastian
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/8 финала\nМатч: Hurkacz\, Hubert vs Baez\, Sebastian\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2024-416:83@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20240514T120000Z
+DTEND:20240514T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/8 финала: Jarry\, Nicolas vs Muller\, Alexandre
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/8 финала\nМатч: Jarry\, Nicolas vs Muller\, Alexandre\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2024-416:84@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20240514T120000Z
+DTEND:20240514T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/8 финала: Tsitsipas\, Stefanos vs Minaur\, Alex de
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/8 финала\nМатч: Tsitsipas\, Stefanos vs Minaur\, Alex de\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2024-416:85@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20240514T120000Z
+DTEND:20240514T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/8 финала: Fritz\, Taylor vs Dimitrov\, Grigor
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/8 финала\nМатч: Fritz\, Taylor vs Dimitrov\, Grigor\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2024-416:86@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20240514T120000Z
+DTEND:20240514T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/8 финала: Zverev\, Alexander vs Borges\, Nuno
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/8 финала\nМатч: Zverev\, Alexander vs Borges\, Nuno\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2024-416:87@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20240514T120000Z
+DTEND:20240514T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/8 финала: Zhang\, Zhizhen vs Monteiro\, Thiago
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/8 финала\nМатч: Zhang\, Zhizhen vs Monteiro\, Thiago\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
 END:VEVENT
 BEGIN:VEVENT
 UID:tml:atp:2024-416:88@grand-slam-calendar
-DTSTAMP:20261225T024406Z
-DTSTART:20240506T120000Z
-DTEND:20240506T150000Z
+DTSTAMP:20261225T095730Z
+DTSTART:20240514T120000Z
+DTEND:20240514T150000Z
 SUMMARY:Internazionali di Roma 2026 — 1/8 финала: Tabilo\, Alejandro vs Khachanov\, Karen
 DESCRIPTION:Турнир: Internazionali di Roma (2026)\nЭтап: 1/8 финала\nМатч: Tabilo\, Alejandro vs Khachanov\, Karen\nКатегория: ATP
 URL:https://nikstopka.github.io/grand-slam-calendar/#/internazionali-di-roma
