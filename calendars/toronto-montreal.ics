@@ -8,8 +8,8 @@ X-WR-TIMEZONE:UTC
 REFRESH-INTERVAL;VALUE=DURATION:PT30M
 X-PUBLISHED-TTL:PT30M
 BEGIN:VEVENT
-UID:tml:atp:2026-421:89@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:89@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260811T120000Z
 DTEND:20260811T150000Z
 SUMMARY:Toronto / Montreal 2026 — Четвертьфинал: Nakashima\, Brandon vs Darderi\, Luciano
@@ -17,8 +17,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: Четверть�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:90@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:90@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260811T120000Z
 DTEND:20260811T150000Z
 SUMMARY:Toronto / Montreal 2026 — Четвертьфинал: Jodar\, Rafael vs Fils\, Arthur
@@ -26,8 +26,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: Четверть�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:91@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:91@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260811T120000Z
 DTEND:20260811T150000Z
 SUMMARY:Toronto / Montreal 2026 — Четвертьфинал: Shelton\, Ben vs Mensik\, Jakub
@@ -35,8 +35,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: Четверть�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:92@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:92@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260811T120000Z
 DTEND:20260811T150000Z
 SUMMARY:Toronto / Montreal 2026 — Четвертьфинал: Tien\, Learner vs Merida\, Daniel
@@ -44,8 +44,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: Четверть�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:93@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:93@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260812T120000Z
 DTEND:20260812T150000Z
 SUMMARY:Toronto / Montreal 2026 — Полуфинал: Nakashima\, Brandon vs Jodar\, Rafael
@@ -53,8 +53,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: Полуфина�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:94@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:94@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260813T120000Z
 DTEND:20260813T150000Z
 SUMMARY:Toronto / Montreal 2026 — Полуфинал: Shelton\, Ben vs Tien\, Learner
@@ -62,8 +62,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: Полуфина�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:95@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:95@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260814T120000Z
 DTEND:20260814T150000Z
 SUMMARY:Toronto / Montreal 2026 — Финал: Shelton\, Ben vs Nakashima\, Brandon
@@ -71,8 +71,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: Финал\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:1@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:1@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260802T120000Z
 DTEND:20260802T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Munar\, Jaume vs Hijikata\, Rinky
@@ -80,8 +80,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:2@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:2@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260802T120000Z
 DTEND:20260802T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Shang\, Juncheng vs Vallejo\, Adolfo Daniel
@@ -89,8 +89,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:3@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:3@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260803T120000Z
 DTEND:20260803T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Kopriva\, Vit vs Galarneau\, Alexis
@@ -98,8 +98,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:4@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:4@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260803T120000Z
 DTEND:20260803T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Duckworth\, James vs O'Connell\, Christopher
@@ -107,8 +107,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:5@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:5@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260803T120000Z
 DTEND:20260803T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Droguet\, Titouan vs Assche\, Luca Van
@@ -116,8 +116,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:6@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:6@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260803T120000Z
 DTEND:20260803T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Mejia\, Nicolas vs Landaluce\, Martin
@@ -125,8 +125,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:7@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:7@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260803T120000Z
 DTEND:20260803T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Navone\, Mariano vs Berrettini\, Matteo
@@ -134,8 +134,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:8@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:8@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260803T120000Z
 DTEND:20260803T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Borges\, Nuno vs Kovacevic\, Aleksandar
@@ -143,8 +143,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:9@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:9@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260803T120000Z
 DTEND:20260803T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Hanfmann\, Yannick vs Bonzi\, Benjamin
@@ -152,8 +152,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:13@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:13@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260803T120000Z
 DTEND:20260803T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Diallo\, Gabriel vs Jacquet\, Kyrian
@@ -161,8 +161,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:10@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:10@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260804T120000Z
 DTEND:20260804T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Kecmanovic\, Miomir vs Zheng\, Michael
@@ -170,8 +170,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:11@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:11@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260804T120000Z
 DTEND:20260804T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Michelsen\, Alex vs Struff\, Jan-Lennard
@@ -179,8 +179,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:12@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:12@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260804T120000Z
 DTEND:20260804T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Cilic\, Marin vs Shimabukuro\, Sho
@@ -188,8 +188,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:14@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:14@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260804T120000Z
 DTEND:20260804T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Moutet\, Corentin vs Fucsovics\, Marton
@@ -197,8 +197,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:15@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:15@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260804T120000Z
 DTEND:20260804T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Norrie\, Cameron vs Carabelli\, Camilo Ugo
@@ -206,8 +206,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:16@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:16@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260804T120000Z
 DTEND:20260804T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Altmaier\, Daniel vs Vukic\, Aleksandar
@@ -215,8 +215,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:17@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:17@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260804T120000Z
 DTEND:20260804T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Monfils\, Gael vs Majchrzak\, Kamil
@@ -224,8 +224,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:18@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:18@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260804T120000Z
 DTEND:20260804T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Tirante\, Thiago Agustin vs Chan\, Duncan
@@ -233,8 +233,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:19@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:19@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260804T120000Z
 DTEND:20260804T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Baez\, Sebastian vs Bellucci\, Mattia
@@ -242,8 +242,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:20@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:20@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260804T120000Z
 DTEND:20260804T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Brooksby\, Jenson vs Walton\, Adam
@@ -251,8 +251,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:21@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:21@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260804T120000Z
 DTEND:20260804T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Hurkacz\, Hubert vs Giron\, Marcos
@@ -260,8 +260,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:22@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:22@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260804T120000Z
 DTEND:20260804T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Tsitsipas\, Stefanos vs Damm\, Martin
@@ -269,8 +269,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:23@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:23@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260804T120000Z
 DTEND:20260804T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Blockx\, Alexander vs Munar\, Jaume
@@ -278,8 +278,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:24@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:24@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260804T120000Z
 DTEND:20260804T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Merida\, Daniel vs Draxl\, Liam
@@ -287,8 +287,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:25@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:25@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260804T120000Z
 DTEND:20260804T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Fearnley\, Jacob vs Mannarino\, Adrian
@@ -296,8 +296,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:26@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:26@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260804T120000Z
 DTEND:20260804T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Popyrin\, Alexei vs Burruchaga\, Roman Andres
@@ -305,8 +305,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:27@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:27@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260804T120000Z
 DTEND:20260804T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Royer\, Valentin vs Busta\, Pablo Carreno
@@ -314,8 +314,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:28@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:28@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260804T120000Z
 DTEND:20260804T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Svajda\, Zachary vs Shapovalov\, Denis
@@ -323,8 +323,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:29@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:29@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260804T120000Z
 DTEND:20260804T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Nakashima\, Brandon vs Altmaier\, Daniel
@@ -332,8 +332,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:30@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:30@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260804T120000Z
 DTEND:20260804T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Lehecka\, Jiri vs Kopriva\, Vit
@@ -341,8 +341,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:31@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:31@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260804T120000Z
 DTEND:20260804T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Shang\, Juncheng vs Rublev\, Andrey
@@ -350,8 +350,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:32@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:32@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260804T120000Z
 DTEND:20260804T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Atmane\, Terence vs Draper\, Jack
@@ -359,8 +359,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:33@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:33@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260804T120000Z
 DTEND:20260804T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Cerundolo\, Juan Manuel vs Medjedovic\, Hamad
@@ -368,8 +368,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:34@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:34@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260804T120000Z
 DTEND:20260804T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Griekspoor\, Tallon vs Sonego\, Lorenzo
@@ -377,8 +377,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:35@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:35@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260804T120000Z
 DTEND:20260804T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Marozsan\, Fabian vs Mochizuki\, Shintaro
@@ -386,8 +386,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:36@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:36@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260804T120000Z
 DTEND:20260804T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Zandschulp\, Botic van de vs Perricard\, Giovanni Mpetshi
@@ -395,8 +395,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:38@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:38@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260804T120000Z
 DTEND:20260804T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Minaur\, Alex de vs Duckworth\, James
@@ -404,8 +404,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:39@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:39@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260804T120000Z
 DTEND:20260804T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Tiafoe\, Frances vs Cilic\, Marin
@@ -413,8 +413,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:37@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:37@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260805T120000Z
 DTEND:20260805T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Darderi\, Luciano vs Diallo\, Gabriel
@@ -422,8 +422,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:40@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:40@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260805T120000Z
 DTEND:20260805T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Hanfmann\, Yannick vs Cobolli\, Flavio
@@ -431,8 +431,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:41@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:41@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260805T120000Z
 DTEND:20260805T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Musetti\, Lorenzo vs Mejia\, Nicolas
@@ -440,8 +440,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:42@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:42@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260805T120000Z
 DTEND:20260805T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Navone\, Mariano vs Vacherot\, Valentin
@@ -449,8 +449,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:43@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:43@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260805T120000Z
 DTEND:20260805T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Fonseca\, Joao vs Tsitsipas\, Stefanos
@@ -458,8 +458,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:44@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:44@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260805T120000Z
 DTEND:20260805T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Borges\, Nuno vs Etcheverry\, Tomas Martin
@@ -467,8 +467,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:45@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:45@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260805T120000Z
 DTEND:20260805T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Bergs\, Zizou vs Baez\, Sebastian
@@ -476,8 +476,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:46@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:46@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260805T120000Z
 DTEND:20260805T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Shelton\, Ben vs Brooksby\, Jenson
@@ -485,8 +485,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:47@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:47@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260805T120000Z
 DTEND:20260805T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Ruud\, Casper vs Cerundolo\, Juan Manuel
@@ -494,8 +494,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:48@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:48@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260805T120000Z
 DTEND:20260805T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Norrie\, Cameron vs Buse\, Ignacio
@@ -503,8 +503,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:49@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:49@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260805T120000Z
 DTEND:20260805T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Hurkacz\, Hubert vs Tabilo\, Alejandro
@@ -512,8 +512,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:50@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:50@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260805T120000Z
 DTEND:20260805T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Tirante\, Thiago Agustin vs Fritz\, Taylor
@@ -521,8 +521,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:51@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:51@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260805T120000Z
 DTEND:20260805T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Fils\, Arthur vs Svajda\, Zachary
@@ -530,8 +530,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:52@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:52@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260805T120000Z
 DTEND:20260805T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Rinderknech\, Arthur vs Kecmanovic\, Miomir
@@ -539,8 +539,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:53@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:53@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260805T120000Z
 DTEND:20260805T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Merida\, Daniel vs Humbert\, Ugo
@@ -548,8 +548,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:54@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:54@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260805T120000Z
 DTEND:20260805T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Griekspoor\, Tallon vs Zverev\, Alexander
@@ -557,8 +557,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:55@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:55@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260805T120000Z
 DTEND:20260805T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Mensik\, Jakub vs Fearnley\, Jacob
@@ -566,8 +566,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:56@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:56@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260805T120000Z
 DTEND:20260805T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Michelsen\, Alex vs Cerundolo\, Francisco
@@ -575,8 +575,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:57@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:57@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260805T120000Z
 DTEND:20260805T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Jodar\, Rafael vs Moutet\, Corentin
@@ -584,8 +584,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:58@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:58@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260805T120000Z
 DTEND:20260805T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Atmane\, Terence vs Khachanov\, Karen
@@ -593,8 +593,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:59@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:59@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260805T120000Z
 DTEND:20260805T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Arnaldi\, Matteo vs Marozsan\, Fabian
@@ -602,8 +602,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:60@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:60@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260805T120000Z
 DTEND:20260805T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Popyrin\, Alexei vs Collignon\, Raphael
@@ -611,8 +611,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:61@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:61@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260805T120000Z
 DTEND:20260805T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Zandschulp\, Botic van de vs Medvedev\, Daniil
@@ -620,8 +620,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:62@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:62@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260806T120000Z
 DTEND:20260806T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Tien\, Learner vs Monfils\, Gael
@@ -629,8 +629,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:63@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:63@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260806T120000Z
 DTEND:20260806T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Paul\, Tommy vs Royer\, Valentin
@@ -638,8 +638,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:64@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:64@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260806T120000Z
 DTEND:20260806T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Droguet\, Titouan vs Faria\, Jaime
@@ -647,8 +647,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:65@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:65@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260806T120000Z
 DTEND:20260806T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/16 финала: Fils\, Arthur vs Navone\, Mariano
@@ -656,8 +656,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/16 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:66@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:66@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260806T120000Z
 DTEND:20260806T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/16 финала: Norrie\, Cameron vs Minaur\, Alex de
@@ -665,8 +665,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/16 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:67@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:67@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260806T120000Z
 DTEND:20260806T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/16 финала: Lehecka\, Jiri vs Blockx\, Alexander
@@ -674,8 +674,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/16 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:68@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:68@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260806T120000Z
 DTEND:20260806T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/16 финала: Darderi\, Luciano vs Shang\, Juncheng
@@ -683,8 +683,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/16 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:69@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:69@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260806T120000Z
 DTEND:20260806T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/16 финала: Borges\, Nuno vs Hanfmann\, Yannick
@@ -692,8 +692,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/16 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:70@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:70@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260806T120000Z
 DTEND:20260806T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/16 финала: Jodar\, Rafael vs Musetti\, Lorenzo
@@ -701,8 +701,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/16 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:71@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:71@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260807T120000Z
 DTEND:20260807T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/16 финала: Nakashima\, Brandon vs Droguet\, Titouan
@@ -710,8 +710,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/16 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:72@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:72@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260807T120000Z
 DTEND:20260807T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/16 финала: Rinderknech\, Arthur vs Tiafoe\, Frances
@@ -719,8 +719,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/16 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:73@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:73@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260807T120000Z
 DTEND:20260807T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/16 финала: Griekspoor\, Tallon vs Arnaldi\, Matteo
@@ -728,8 +728,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/16 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:74@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:74@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260807T120000Z
 DTEND:20260807T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/16 финала: Merida\, Daniel vs Michelsen\, Alex
@@ -737,8 +737,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/16 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:76@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:76@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260807T120000Z
 DTEND:20260807T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/16 финала: Shelton\, Ben vs Bergs\, Zizou
@@ -746,8 +746,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/16 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:77@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:77@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260807T120000Z
 DTEND:20260807T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/16 финала: Fonseca\, Joao vs Ruud\, Casper
@@ -755,8 +755,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/16 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:78@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:78@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260807T120000Z
 DTEND:20260807T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/16 финала: Mensik\, Jakub vs Atmane\, Terence
@@ -764,8 +764,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/16 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:79@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:79@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260807T120000Z
 DTEND:20260807T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/16 финала: Zandschulp\, Botic van de vs Hurkacz\, Hubert
@@ -773,8 +773,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/16 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:75@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:75@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260808T120000Z
 DTEND:20260808T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/16 финала: Tirante\, Thiago Agustin vs Popyrin\, Alexei
@@ -782,8 +782,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/16 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:80@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:80@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260808T120000Z
 DTEND:20260808T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/8 финала: Darderi\, Luciano vs Borges\, Nuno
@@ -791,8 +791,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/8 финала\
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:81@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:81@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260808T120000Z
 DTEND:20260808T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/16 финала: Tien\, Learner vs Paul\, Tommy
@@ -800,8 +800,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/16 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:82@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:82@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260808T120000Z
 DTEND:20260808T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/8 финала: Nakashima\, Brandon vs Rinderknech\, Arthur
@@ -809,8 +809,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/8 финала\
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:83@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:83@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260809T120000Z
 DTEND:20260809T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/8 финала: Jodar\, Rafael vs Lehecka\, Jiri
@@ -818,8 +818,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/8 финала\
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:84@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:84@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260809T120000Z
 DTEND:20260809T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/8 финала: Fils\, Arthur vs Norrie\, Cameron
@@ -827,8 +827,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/8 финала\
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:85@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:85@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260809T120000Z
 DTEND:20260809T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/8 финала: Tien\, Learner vs Tirante\, Thiago Agustin
@@ -836,8 +836,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/8 финала\
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:86@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:86@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260809T120000Z
 DTEND:20260809T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/8 финала: Merida\, Daniel vs Griekspoor\, Tallon
@@ -845,8 +845,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/8 финала\
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:87@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:87@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260809T120000Z
 DTEND:20260809T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/8 финала: Shelton\, Ben vs Fonseca\, Joao
@@ -854,8 +854,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/8 финала\
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2026-421:88@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:88@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20260810T120000Z
 DTEND:20260810T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/8 финала: Mensik\, Jakub vs Zandschulp\, Botic van de
@@ -863,8 +863,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/8 финала\
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:91@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:91@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250804T120000Z
 DTEND:20250804T150000Z
 SUMMARY:Toronto / Montreal 2026 — Четвертьфинал: Zverev\, Alexander vs Popyrin\, Alexei
@@ -872,8 +872,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: Четверть�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:89@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:89@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250805T120000Z
 DTEND:20250805T150000Z
 SUMMARY:Toronto / Montreal 2026 — Четвертьфинал: Fritz\, Taylor vs Rublev\, Andrey
@@ -881,8 +881,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: Четверть�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:92@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:92@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250805T120000Z
 DTEND:20250805T150000Z
 SUMMARY:Toronto / Montreal 2026 — Четвертьфинал: Khachanov\, Karen vs Michelsen\, Alex
@@ -890,8 +890,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: Четверть�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:90@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:90@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250806T120000Z
 DTEND:20250806T150000Z
 SUMMARY:Toronto / Montreal 2026 — Четвертьфинал: Shelton\, Ben vs Minaur\, Alex de
@@ -899,8 +899,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: Четверть�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:93@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:93@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250806T120000Z
 DTEND:20250806T150000Z
 SUMMARY:Toronto / Montreal 2026 — Полуфинал: Khachanov\, Karen vs Zverev\, Alexander
@@ -908,8 +908,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: Полуфина�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:94@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:94@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250807T120000Z
 DTEND:20250807T150000Z
 SUMMARY:Toronto / Montreal 2026 — Полуфинал: Shelton\, Ben vs Fritz\, Taylor
@@ -917,8 +917,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: Полуфина�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:95@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:95@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250807T120000Z
 DTEND:20250807T150000Z
 SUMMARY:Toronto / Montreal 2026 — Финал: Shelton\, Ben vs Khachanov\, Karen
@@ -926,8 +926,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: Финал\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:20@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:20@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250727T120000Z
 DTEND:20250727T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Arseneault\, Nicolas vs Royer\, Valentin
@@ -935,8 +935,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:21@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:21@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250727T120000Z
 DTEND:20250727T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Bagnis\, Facundo vs Pospisil\, Vasek
@@ -944,8 +944,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:22@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:22@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250727T120000Z
 DTEND:20250727T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Vera\, Tomas Barrios vs Monfils\, Gael
@@ -953,8 +953,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:24@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:24@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250727T120000Z
 DTEND:20250727T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Etcheverry\, Tomas Martin vs Herbert\, Pierre-Hugues
@@ -962,8 +962,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:25@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:25@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250727T120000Z
 DTEND:20250727T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Ficovich\, Juan Pablo vs Fearnley\, Jacob
@@ -971,8 +971,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:26@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:26@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250727T120000Z
 DTEND:20250727T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Kecmanovic\, Miomir vs Halys\, Quentin
@@ -980,8 +980,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:27@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:27@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250727T120000Z
 DTEND:20250727T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Perricard\, Giovanni Mpetshi vs Mochizuki\, Shintaro
@@ -989,8 +989,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:28@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:28@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250727T120000Z
 DTEND:20250727T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Nava\, Emilio vs Bergs\, Zizou
@@ -998,8 +998,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:29@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:29@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250727T120000Z
 DTEND:20250727T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Opelka\, Reilly vs Ofner\, Sebastian
@@ -1007,8 +1007,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:30@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:30@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250727T120000Z
 DTEND:20250727T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Safiullin\, Roman vs Blanchet\, Ugo
@@ -1016,8 +1016,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:31@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:31@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250727T120000Z
 DTEND:20250727T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Tien\, Learner vs Smith\, Colton
@@ -1025,8 +1025,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:32@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:32@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250727T120000Z
 DTEND:20250727T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Walton\, Adam vs Bonzi\, Benjamin
@@ -1034,8 +1034,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:2@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:2@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250728T120000Z
 DTEND:20250728T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Boyer\, Tristan vs Kovacevic\, Aleksandar
@@ -1043,8 +1043,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:3@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:3@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250728T120000Z
 DTEND:20250728T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Bu\, Yunchaokete vs Kopriva\, Vit
@@ -1052,8 +1052,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:4@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:4@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250728T120000Z
 DTEND:20250728T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Baena\, Roberto Carballes vs Carabelli\, Camilo Ugo
@@ -1061,8 +1061,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:5@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:5@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250728T120000Z
 DTEND:20250728T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Busta\, Pablo Carreno vs Draxl\, Liam
@@ -1070,8 +1070,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:6@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:6@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250728T120000Z
 DTEND:20250728T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Comesana\, Francisco vs Dzumhur\, Damir
@@ -1079,8 +1079,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:8@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:8@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250728T120000Z
 DTEND:20250728T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Gaston\, Hugo vs Bellucci\, Mattia
@@ -1088,8 +1088,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:9@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:9@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250728T120000Z
 DTEND:20250728T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Gigante\, Matteo vs Coric\, Borna
@@ -1097,8 +1097,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:10@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:10@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250728T120000Z
 DTEND:20250728T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Mannarino\, Adrian vs Giron\, Marcos
@@ -1106,8 +1106,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:12@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:12@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250728T120000Z
 DTEND:20250728T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: McDonald\, Mackenzie vs Goffin\, David
@@ -1115,8 +1115,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:13@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:13@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250728T120000Z
 DTEND:20250728T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Munar\, Jaume vs Martin\, Dan
@@ -1124,8 +1124,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:14@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:14@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250728T120000Z
 DTEND:20250728T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: O'Connell\, Christopher vs Tseng\, Chun-Hsin
@@ -1133,8 +1133,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:15@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:15@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250728T120000Z
 DTEND:20250728T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Quinn\, Ethan vs Nishioka\, Yoshihito
@@ -1142,8 +1142,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:16@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:16@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250728T120000Z
 DTEND:20250728T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Schoolkate\, Tristan vs Fonseca\, Joao
@@ -1151,8 +1151,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:17@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:17@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250728T120000Z
 DTEND:20250728T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Svrcina\, Dalibor vs Blockx\, Alexander
@@ -1160,8 +1160,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:18@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:18@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250728T120000Z
 DTEND:20250728T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Vukic\, Aleksandar vs Martinez\, Pedro
@@ -1169,8 +1169,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:19@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:19@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250728T120000Z
 DTEND:20250728T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Watanuki\, Yosuke vs Altmaier\, Daniel
@@ -1178,8 +1178,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:23@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:23@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250728T120000Z
 DTEND:20250728T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Duckworth\, James vs Shang\, Juncheng
@@ -1187,8 +1187,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:1@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:1@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250729T120000Z
 DTEND:20250729T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Moutet\, Corentin vs Brooksby\, Jenson
@@ -1196,8 +1196,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:7@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:7@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250729T120000Z
 DTEND:20250729T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Galarneau\, Alexis vs Rinderknech\, Arthur
@@ -1205,8 +1205,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:11@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:11@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250729T120000Z
 DTEND:20250729T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/64 финала: Marozsan\, Fabian vs Dellien\, Hugo
@@ -1214,8 +1214,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/64 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:50@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:50@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250729T120000Z
 DTEND:20250729T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Musetti\, Lorenzo vs Duckworth\, James
@@ -1223,8 +1223,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:51@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:51@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250729T120000Z
 DTEND:20250729T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Rune\, Holger vs Perricard\, Giovanni Mpetshi
@@ -1232,8 +1232,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:52@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:52@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250729T120000Z
 DTEND:20250729T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Ruud\, Casper vs Safiullin\, Roman
@@ -1241,8 +1241,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:53@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:53@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250729T120000Z
 DTEND:20250729T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Medvedev\, Daniil vs Svrcina\, Dalibor
@@ -1250,8 +1250,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:54@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:54@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250729T120000Z
 DTEND:20250729T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Khachanov\, Karen vs Ficovich\, Juan Pablo
@@ -1259,8 +1259,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:55@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:55@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250729T120000Z
 DTEND:20250729T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Cerundolo\, Francisco vs Munar\, Jaume
@@ -1268,8 +1268,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:56@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:56@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250729T120000Z
 DTEND:20250729T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Opelka\, Reilly vs Machac\, Tomas
@@ -1277,8 +1277,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:57@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:57@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250729T120000Z
 DTEND:20250729T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Popyrin\, Alexei vs Arseneault\, Nicolas
@@ -1286,8 +1286,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:58@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:58@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250729T120000Z
 DTEND:20250729T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Tien\, Learner vs Shapovalov\, Denis
@@ -1295,8 +1295,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:59@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:59@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250729T120000Z
 DTEND:20250729T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Etcheverry\, Tomas Martin vs Griekspoor\, Tallon
@@ -1304,8 +1304,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:60@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:60@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250729T120000Z
 DTEND:20250729T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Michelsen\, Alex vs Vera\, Tomas Barrios
@@ -1313,8 +1313,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:61@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:61@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250729T120000Z
 DTEND:20250729T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Muller\, Alexandre vs Kecmanovic\, Miomir
@@ -1322,8 +1322,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:62@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:62@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250729T120000Z
 DTEND:20250729T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Borges\, Nuno vs Bagnis\, Facundo
@@ -1331,8 +1331,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:64@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:64@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250729T120000Z
 DTEND:20250729T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Nava\, Emilio vs Atmane\, Terence
@@ -1340,8 +1340,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:34@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:34@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250730T120000Z
 DTEND:20250730T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Shelton\, Ben vs Mannarino\, Adrian
@@ -1349,8 +1349,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:35@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:35@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250730T120000Z
 DTEND:20250730T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Rublev\, Andrey vs Gaston\, Hugo
@@ -1358,8 +1358,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:36@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:36@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250730T120000Z
 DTEND:20250730T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Tiafoe\, Frances vs Watanuki\, Yosuke
@@ -1367,8 +1367,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:38@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:38@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250730T120000Z
 DTEND:20250730T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Mensik\, Jakub vs Boyer\, Tristan
@@ -1376,8 +1376,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:39@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:39@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250730T120000Z
 DTEND:20250730T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Cobolli\, Flavio vs Galarneau\, Alexis
@@ -1385,8 +1385,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:40@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:40@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250730T120000Z
 DTEND:20250730T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Fils\, Arthur vs Busta\, Pablo Carreno
@@ -1394,8 +1394,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:41@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:41@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250730T120000Z
 DTEND:20250730T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Lehecka\, Jiri vs McDonald\, Mackenzie
@@ -1403,8 +1403,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:42@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:42@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250730T120000Z
 DTEND:20250730T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Fokina\, Alejandro Davidovich vs Moutet\, Corentin
@@ -1412,8 +1412,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:43@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:43@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250730T120000Z
 DTEND:20250730T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Marozsan\, Fabian vs Auger-Aliassime\, Felix
@@ -1421,8 +1421,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:44@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:44@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250730T120000Z
 DTEND:20250730T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: O'Connell\, Christopher vs Tsitsipas\, Stefanos
@@ -1430,8 +1430,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:45@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:45@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250730T120000Z
 DTEND:20250730T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Nakashima\, Brandon vs Quinn\, Ethan
@@ -1439,8 +1439,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:46@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:46@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250730T120000Z
 DTEND:20250730T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Diallo\, Gabriel vs Gigante\, Matteo
@@ -1448,8 +1448,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:47@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:47@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250730T120000Z
 DTEND:20250730T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Sonego\, Lorenzo vs Bu\, Yunchaokete
@@ -1457,8 +1457,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:48@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:48@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250730T120000Z
 DTEND:20250730T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Vukic\, Aleksandar vs Norrie\, Cameron
@@ -1466,8 +1466,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:49@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:49@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250730T120000Z
 DTEND:20250730T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Zverev\, Alexander vs Walton\, Adam
@@ -1475,8 +1475,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:63@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:63@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250730T120000Z
 DTEND:20250730T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Arnaldi\, Matteo vs Schoolkate\, Tristan
@@ -1484,8 +1484,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:33@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:33@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250731T120000Z
 DTEND:20250731T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Fritz\, Taylor vs Baena\, Roberto Carballes
@@ -1493,8 +1493,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:37@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:37@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250731T120000Z
 DTEND:20250731T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Minaur\, Alex de vs Comesana\, Francisco
@@ -1502,8 +1502,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:72@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:72@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250731T120000Z
 DTEND:20250731T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/16 финала: Zverev\, Alexander vs Arnaldi\, Matteo
@@ -1511,8 +1511,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/16 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:73@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:73@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250731T120000Z
 DTEND:20250731T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/16 финала: Michelsen\, Alex vs Musetti\, Lorenzo
@@ -1520,8 +1520,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/16 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:74@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:74@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250731T120000Z
 DTEND:20250731T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/16 финала: Rune\, Holger vs Muller\, Alexandre
@@ -1529,8 +1529,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/16 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:75@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:75@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250731T120000Z
 DTEND:20250731T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/16 финала: Ruud\, Casper vs Borges\, Nuno
@@ -1538,8 +1538,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/16 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:77@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:77@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250731T120000Z
 DTEND:20250731T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/16 финала: Khachanov\, Karen vs Nava\, Emilio
@@ -1547,8 +1547,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/16 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:78@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:78@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250731T120000Z
 DTEND:20250731T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/16 финала: Cerundolo\, Francisco vs Etcheverry\, Tomas Martin
@@ -1556,8 +1556,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/16 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:80@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:80@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250731T120000Z
 DTEND:20250731T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/16 финала: Tien\, Learner vs Opelka\, Reilly
@@ -1565,8 +1565,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/16 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:65@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:65@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250801T120000Z
 DTEND:20250801T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/16 финала: Fritz\, Taylor vs Diallo\, Gabriel
@@ -1574,8 +1574,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/16 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:67@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:67@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250801T120000Z
 DTEND:20250801T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/16 финала: Rublev\, Andrey vs Sonego\, Lorenzo
@@ -1583,8 +1583,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/16 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:68@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:68@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250801T120000Z
 DTEND:20250801T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/16 финала: Tiafoe\, Frances vs Vukic\, Aleksandar
@@ -1592,8 +1592,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/16 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:69@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:69@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250801T120000Z
 DTEND:20250801T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/16 финала: Fokina\, Alejandro Davidovich vs Mensik\, Jakub
@@ -1601,8 +1601,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/16 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:70@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:70@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250801T120000Z
 DTEND:20250801T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/16 финала: Cobolli\, Flavio vs Marozsan\, Fabian
@@ -1610,8 +1610,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/16 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:71@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:71@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250801T120000Z
 DTEND:20250801T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/16 финала: Lehecka\, Jiri vs Fils\, Arthur
@@ -1619,8 +1619,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/16 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:76@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:76@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250801T120000Z
 DTEND:20250801T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/16 финала: Popyrin\, Alexei vs Medvedev\, Daniil
@@ -1628,8 +1628,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/16 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:66@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:66@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250802T120000Z
 DTEND:20250802T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/16 финала: Shelton\, Ben vs Nakashima\, Brandon
@@ -1637,8 +1637,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/16 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:79@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:79@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250802T120000Z
 DTEND:20250802T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/16 финала: Minaur\, Alex de vs O'Connell\, Christopher
@@ -1646,8 +1646,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/16 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:86@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:86@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250802T120000Z
 DTEND:20250802T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/8 финала: Popyrin\, Alexei vs Rune\, Holger
@@ -1655,8 +1655,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/8 финала\
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:87@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:87@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250802T120000Z
 DTEND:20250802T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/8 финала: Khachanov\, Karen vs Ruud\, Casper
@@ -1664,8 +1664,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/8 финала\
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:88@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:88@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250802T120000Z
 DTEND:20250802T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/8 финала: Michelsen\, Alex vs Tien\, Learner
@@ -1673,8 +1673,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/8 финала\
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:82@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:82@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250803T120000Z
 DTEND:20250803T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/8 финала: Shelton\, Ben vs Cobolli\, Flavio
@@ -1682,8 +1682,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/8 финала\
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:83@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:83@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250803T120000Z
 DTEND:20250803T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/8 финала: Rublev\, Andrey vs Fokina\, Alejandro Davidovich
@@ -1691,8 +1691,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/8 финала\
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:84@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:84@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250803T120000Z
 DTEND:20250803T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/8 финала: Minaur\, Alex de vs Tiafoe\, Frances
@@ -1700,8 +1700,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/8 финала\
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:85@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:85@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250803T120000Z
 DTEND:20250803T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/8 финала: Zverev\, Alexander vs Cerundolo\, Francisco
@@ -1709,8 +1709,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/8 финала\
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2025-421:81@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:81@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20250804T120000Z
 DTEND:20250804T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/8 финала: Fritz\, Taylor vs Lehecka\, Jiri
@@ -1718,8 +1718,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/8 финала\
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:49@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:49@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240811T120000Z
 DTEND:20240811T150000Z
 SUMMARY:Toronto / Montreal 2026 — Четвертьфинал: Rublev\, Andrey vs Sinner\, Jannik
@@ -1727,8 +1727,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: Четверть�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:50@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:50@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240811T120000Z
 DTEND:20240811T150000Z
 SUMMARY:Toronto / Montreal 2026 — Четвертьфинал: Arnaldi\, Matteo vs Nishikori\, Kei
@@ -1736,8 +1736,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: Четверть�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:51@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:51@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240811T120000Z
 DTEND:20240811T150000Z
 SUMMARY:Toronto / Montreal 2026 — Четвертьфинал: Popyrin\, Alexei vs Hurkacz\, Hubert
@@ -1745,8 +1745,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: Четверть�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:52@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:52@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240811T120000Z
 DTEND:20240811T150000Z
 SUMMARY:Toronto / Montreal 2026 — Четвертьфинал: Korda\, Sebastian vs Zverev\, Alexander
@@ -1754,8 +1754,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: Четверть�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:53@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:53@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240811T120000Z
 DTEND:20240811T150000Z
 SUMMARY:Toronto / Montreal 2026 — Полуфинал: Rublev\, Andrey vs Arnaldi\, Matteo
@@ -1763,8 +1763,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: Полуфина�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:54@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:54@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240812T120000Z
 DTEND:20240812T150000Z
 SUMMARY:Toronto / Montreal 2026 — Полуфинал: Popyrin\, Alexei vs Korda\, Sebastian
@@ -1772,8 +1772,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: Полуфина�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:55@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:55@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240812T120000Z
 DTEND:20240812T150000Z
 SUMMARY:Toronto / Montreal 2026 — Финал: Popyrin\, Alexei vs Rublev\, Andrey
@@ -1781,8 +1781,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: Финал\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:1@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:1@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240806T120000Z
 DTEND:20240806T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Sonego\, Lorenzo vs Griekspoor\, Tallon
@@ -1790,8 +1790,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:2@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:2@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240806T120000Z
 DTEND:20240806T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Nishikori\, Kei vs Michelsen\, Alex
@@ -1799,8 +1799,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:3@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:3@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240806T120000Z
 DTEND:20240806T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Etcheverry\, Tomas Martin vs Jarry\, Nicolas
@@ -1808,8 +1808,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:4@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:4@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240806T120000Z
 DTEND:20240806T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Borges\, Nuno vs Kecmanovic\, Miomir
@@ -1817,8 +1817,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:5@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:5@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240806T120000Z
 DTEND:20240806T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Khachanov\, Karen vs Diallo\, Gabriel
@@ -1826,8 +1826,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:6@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:6@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240806T120000Z
 DTEND:20240806T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Busta\, Pablo Carreno vs Marozsan\, Fabian
@@ -1835,8 +1835,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:7@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:7@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240806T120000Z
 DTEND:20240806T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Rune\, Holger vs Agut\, Roberto Bautista
@@ -1844,8 +1844,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:8@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:8@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240807T120000Z
 DTEND:20240807T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Tabilo\, Alejandro vs Tiafoe\, Frances
@@ -1853,8 +1853,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:9@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:9@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240807T120000Z
 DTEND:20240807T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Thompson\, Jordan vs Draper\, Jack
@@ -1862,8 +1862,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:10@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:10@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240807T120000Z
 DTEND:20240807T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Paul\, Tommy vs Darderi\, Luciano
@@ -1871,8 +1871,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:11@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:11@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240807T120000Z
 DTEND:20240807T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Hijikata\, Rinky vs Daniel\, Taro
@@ -1880,8 +1880,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:12@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:12@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240807T120000Z
 DTEND:20240807T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Arnaldi\, Matteo vs McDonald\, Mackenzie
@@ -1889,8 +1889,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:13@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:13@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240807T120000Z
 DTEND:20240807T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Shelton\, Ben vs Bublik\, Alexander
@@ -1898,8 +1898,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:14@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:14@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240807T120000Z
 DTEND:20240807T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Fokina\, Alejandro Davidovich vs Safiullin\, Roman
@@ -1907,8 +1907,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:15@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:15@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240807T120000Z
 DTEND:20240807T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Humbert\, Ugo vs Fils\, Arthur
@@ -1916,8 +1916,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:16@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:16@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240807T120000Z
 DTEND:20240807T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Coric\, Borna vs Martinez\, Pedro
@@ -1925,8 +1925,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:17@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:17@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240807T120000Z
 DTEND:20240807T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Nakashima\, Brandon vs Shapovalov\, Denis
@@ -1934,8 +1934,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:18@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:18@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240807T120000Z
 DTEND:20240807T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Duckworth\, James vs Giron\, Marcos
@@ -1943,8 +1943,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:19@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:19@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240807T120000Z
 DTEND:20240807T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Popyrin\, Alexei vs Machac\, Tomas
@@ -1952,8 +1952,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:20@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:20@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240807T120000Z
 DTEND:20240807T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Fritz\, Taylor vs Navone\, Mariano
@@ -1961,8 +1961,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:21@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:21@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240807T120000Z
 DTEND:20240807T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Rinderknech\, Arthur vs Mannarino\, Adrian
@@ -1970,8 +1970,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:22@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:22@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240807T120000Z
 DTEND:20240807T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Korda\, Sebastian vs Pospisil\, Vasek
@@ -1979,8 +1979,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:23@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:23@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240807T120000Z
 DTEND:20240807T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Cobolli\, Flavio vs Auger-Aliassime\, Felix
@@ -1988,8 +1988,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:24@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:24@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240808T120000Z
 DTEND:20240808T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/32 финала: Kokkinakis\, Thanasi vs Monfils\, Gael
@@ -1997,8 +1997,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/32 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:25@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:25@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240808T120000Z
 DTEND:20240808T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/16 финала: Borges\, Nuno vs Humbert\, Ugo
@@ -2006,8 +2006,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/16 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:26@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:26@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240808T120000Z
 DTEND:20240808T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/16 финала: Fokina\, Alejandro Davidovich vs Medvedev\, Daniil
@@ -2015,8 +2015,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/16 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:27@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:27@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240808T120000Z
 DTEND:20240808T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/16 финала: Nakashima\, Brandon vs Paul\, Tommy
@@ -2024,8 +2024,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/16 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:28@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:28@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240808T120000Z
 DTEND:20240808T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/16 финала: Nishikori\, Kei vs Tsitsipas\, Stefanos
@@ -2033,8 +2033,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/16 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:29@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:29@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240808T120000Z
 DTEND:20240808T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/16 финала: Rublev\, Andrey vs Etcheverry\, Tomas Martin
@@ -2042,8 +2042,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/16 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:30@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:30@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240808T120000Z
 DTEND:20240808T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/16 финала: Zverev\, Alexander vs Thompson\, Jordan
@@ -2051,8 +2051,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/16 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:31@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:31@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240808T120000Z
 DTEND:20240808T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/16 финала: Dimitrov\, Grigor vs Hijikata\, Rinky
@@ -2060,8 +2060,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/16 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:32@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:32@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240808T120000Z
 DTEND:20240808T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/16 финала: Arnaldi\, Matteo vs Khachanov\, Karen
@@ -2069,8 +2069,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/16 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:33@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:33@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240808T120000Z
 DTEND:20240808T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/16 финала: Ruud\, Casper vs Duckworth\, James
@@ -2078,8 +2078,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/16 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:34@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:34@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240808T120000Z
 DTEND:20240808T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/16 финала: Sinner\, Jannik vs Coric\, Borna
@@ -2087,8 +2087,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/16 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:35@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:35@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240808T120000Z
 DTEND:20240808T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/16 финала: Rune\, Holger vs Busta\, Pablo Carreno
@@ -2096,8 +2096,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/16 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:36@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:36@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240808T120000Z
 DTEND:20240808T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/16 финала: Popyrin\, Alexei vs Shelton\, Ben
@@ -2105,8 +2105,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/16 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:37@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:37@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240808T120000Z
 DTEND:20240808T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/16 финала: Tabilo\, Alejandro vs Sonego\, Lorenzo
@@ -2114,8 +2114,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/16 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:38@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:38@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240810T120000Z
 DTEND:20240810T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/16 финала: Korda\, Sebastian vs Fritz\, Taylor
@@ -2123,8 +2123,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/16 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:39@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:39@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240810T120000Z
 DTEND:20240810T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/16 финала: Hurkacz\, Hubert vs Kokkinakis\, Thanasi
@@ -2132,8 +2132,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/16 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:40@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:40@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240810T120000Z
 DTEND:20240810T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/16 финала: Rinderknech\, Arthur vs Cobolli\, Flavio
@@ -2141,8 +2141,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/16 финала
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:41@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:41@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240810T120000Z
 DTEND:20240810T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/8 финала: Arnaldi\, Matteo vs Fokina\, Alejandro Davidovich
@@ -2150,8 +2150,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/8 финала\
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:42@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:42@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240810T120000Z
 DTEND:20240810T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/8 финала: Rublev\, Andrey vs Nakashima\, Brandon
@@ -2159,8 +2159,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/8 финала\
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:43@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:43@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240810T120000Z
 DTEND:20240810T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/8 финала: Nishikori\, Kei vs Borges\, Nuno
@@ -2168,8 +2168,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/8 финала\
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:44@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:44@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240810T120000Z
 DTEND:20240810T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/8 финала: Popyrin\, Alexei vs Dimitrov\, Grigor
@@ -2177,8 +2177,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/8 финала\
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:45@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:45@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240810T120000Z
 DTEND:20240810T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/8 финала: Sinner\, Jannik vs Tabilo\, Alejandro
@@ -2186,8 +2186,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/8 финала\
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:46@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:46@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240810T120000Z
 DTEND:20240810T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/8 финала: Zverev\, Alexander vs Rune\, Holger
@@ -2195,8 +2195,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/8 финала\
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:47@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:47@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240810T120000Z
 DTEND:20240810T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/8 финала: Korda\, Sebastian vs Ruud\, Casper
@@ -2204,8 +2204,8 @@ DESCRIPTION:Турнир: Toronto / Montreal (2026)\nЭтап: 1/8 финала\
 URL:https://nikstopka.github.io/grand-slam-calendar/#/toronto-montreal
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:2024-421:48@grand-slam-calendar
-DTSTAMP:20261229T024803Z
+UID:tml:atp:None:48@grand-slam-calendar
+DTSTAMP:20261229T103104Z
 DTSTART:20240810T120000Z
 DTEND:20240810T150000Z
 SUMMARY:Toronto / Montreal 2026 — 1/8 финала: Hurkacz\, Hubert vs Rinderknech\, Arthur
