@@ -8,8 +8,8 @@ X-WR-TIMEZONE:UTC
 REFRESH-INTERVAL;VALUE=DURATION:PT30M
 X-PUBLISHED-TTL:PT30M
 BEGIN:VEVENT
-UID:tml:atp:None:89@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:89@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260429T120000Z
 DTEND:20260429T150000Z
 SUMMARY:Madrid Open 2026 — Четвертьфинал: Sinner\, Jannik vs Jodar\, Rafael
@@ -17,8 +17,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: Четвертьфина
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:90@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:90@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260429T120000Z
 DTEND:20260429T150000Z
 SUMMARY:Madrid Open 2026 — Четвертьфинал: Fils\, Arthur vs Lehecka\, Jiri
@@ -26,8 +26,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: Четвертьфина
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:91@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:91@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260430T120000Z
 DTEND:20260430T150000Z
 SUMMARY:Madrid Open 2026 — Четвертьфинал: Blockx\, Alexander vs Ruud\, Casper
@@ -35,8 +35,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: Четвертьфина
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:92@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:92@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260430T120000Z
 DTEND:20260430T150000Z
 SUMMARY:Madrid Open 2026 — Четвертьфинал: Zverev\, Alexander vs Cobolli\, Flavio
@@ -44,8 +44,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: Четвертьфина
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:93@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:93@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260501T120000Z
 DTEND:20260501T150000Z
 SUMMARY:Madrid Open 2026 — Полуфинал: Sinner\, Jannik vs Fils\, Arthur
@@ -53,8 +53,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: Полуфинал\nМа
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:94@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:94@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260501T120000Z
 DTEND:20260501T150000Z
 SUMMARY:Madrid Open 2026 — Полуфинал: Zverev\, Alexander vs Blockx\, Alexander
@@ -62,8 +62,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: Полуфинал\nМа
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:95@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:95@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260503T120000Z
 DTEND:20260503T150000Z
 SUMMARY:Madrid Open 2026 — Финал: Sinner\, Jannik vs Zverev\, Alexander
@@ -71,8 +71,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: Финал\nМатч: Si
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:1@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:1@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260422T120000Z
 DTEND:20260422T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Ofner\, Sebastian vs Basilashvili\, Nikoloz
@@ -80,8 +80,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:2@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:2@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260422T120000Z
 DTEND:20260422T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Buse\, Ignacio vs Mannarino\, Adrian
@@ -89,8 +89,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:3@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:3@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260422T120000Z
 DTEND:20260422T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Cilic\, Marin vs Bergs\, Zizou
@@ -98,8 +98,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:4@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:4@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260422T120000Z
 DTEND:20260422T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Dzumhur\, Damir vs Bellucci\, Mattia
@@ -107,8 +107,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:5@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:5@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260422T120000Z
 DTEND:20260422T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Kopriva\, Vit vs Zhang\, Zhizhen
@@ -116,8 +116,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:6@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:6@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260422T120000Z
 DTEND:20260422T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Lajovic\, Dusan vs Sonego\, Lorenzo
@@ -125,8 +125,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:7@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:7@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260422T120000Z
 DTEND:20260422T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Nava\, Emilio vs Brooksby\, Jenson
@@ -134,8 +134,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:8@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:8@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260422T120000Z
 DTEND:20260422T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Prizmic\, Dino vs Berrettini\, Matteo
@@ -143,8 +143,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:9@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:9@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260422T120000Z
 DTEND:20260422T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Struff\, Jan-Lennard vs Muller\, Alexandre
@@ -152,8 +152,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:10@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:10@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260422T120000Z
 DTEND:20260422T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Tirante\, Thiago Agustin vs Agut\, Roberto Bautista
@@ -161,8 +161,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:11@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:11@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260422T120000Z
 DTEND:20260422T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Hurkacz\, Hubert vs Faria\, Jaime
@@ -170,8 +170,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:12@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:12@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260422T120000Z
 DTEND:20260422T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Moller\, Elmer vs Cina\, Federico
@@ -179,8 +179,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:13@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:13@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260422T120000Z
 DTEND:20260422T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Jodar\, Rafael vs Jong\, Jesper de
@@ -188,8 +188,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:14@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:14@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260422T120000Z
 DTEND:20260422T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Bonzi\, Benjamin vs Droguet\, Titouan
@@ -197,8 +197,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:15@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:15@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260422T120000Z
 DTEND:20260422T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Machac\, Tomas vs Comesana\, Francisco
@@ -206,8 +206,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:16@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:16@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260422T120000Z
 DTEND:20260422T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Tabilo\, Alejandro vs Royer\, Valentin
@@ -215,8 +215,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:17@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:17@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260423T120000Z
 DTEND:20260423T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Vallejo\, Adolfo Daniel vs Dimitrov\, Grigor
@@ -224,8 +224,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:18@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:18@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260423T120000Z
 DTEND:20260423T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Atmane\, Terence vs Kecmanovic\, Miomir
@@ -233,8 +233,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:19@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:19@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260423T120000Z
 DTEND:20260423T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Blockx\, Alexander vs Garin\, Cristian
@@ -242,8 +242,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:20@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:20@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260423T120000Z
 DTEND:20260423T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Busta\, Pablo Carreno vs Fucsovics\, Marton
@@ -251,8 +251,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:21@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:21@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260423T120000Z
 DTEND:20260423T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Damm\, Martin vs Popyrin\, Alexei
@@ -260,8 +260,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:22@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:22@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260423T120000Z
 DTEND:20260423T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Hanfmann\, Yannick vs Giron\, Marcos
@@ -269,8 +269,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:23@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:23@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260423T120000Z
 DTEND:20260423T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Marozsan\, Fabian vs Quinn\, Ethan
@@ -278,8 +278,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:24@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:24@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260423T120000Z
 DTEND:20260423T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Munar\, Jaume vs Shevchenko\, Alexander
@@ -287,8 +287,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:25@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:25@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260423T120000Z
 DTEND:20260423T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Navone\, Mariano vs Borges\, Nuno
@@ -296,8 +296,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:26@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:26@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260423T120000Z
 DTEND:20260423T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Cerundolo\, Juan Manuel vs Altmaier\, Daniel
@@ -305,8 +305,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:27@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:27@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260423T120000Z
 DTEND:20260423T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Gaubas\, Vilius vs Baez\, Sebastian
@@ -314,8 +314,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:28@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:28@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260423T120000Z
 DTEND:20260423T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Tsitsipas\, Stefanos vs Kypson\, Patrick
@@ -323,8 +323,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:29@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:29@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260423T120000Z
 DTEND:20260423T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Carabelli\, Camilo Ugo vs Monfils\, Gael
@@ -332,8 +332,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:30@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:30@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260423T120000Z
 DTEND:20260423T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Kjaer\, Nicolai Budkov vs Opelka\, Reilly
@@ -341,8 +341,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:31@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:31@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260423T120000Z
 DTEND:20260423T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Merida\, Daniel vs Trungelliti\, Marco
@@ -350,8 +350,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:32@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:32@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260423T120000Z
 DTEND:20260423T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Walton\, Adam vs Landaluce\, Martin
@@ -359,8 +359,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:33@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:33@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260424T120000Z
 DTEND:20260424T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Moller\, Elmer vs Diallo\, Gabriel
@@ -368,8 +368,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:34@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:34@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260424T120000Z
 DTEND:20260424T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Musetti\, Lorenzo vs Hurkacz\, Hubert
@@ -377,8 +377,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:35@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:35@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260424T120000Z
 DTEND:20260424T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Nava\, Emilio vs Vacherot\, Valentin
@@ -386,8 +386,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:36@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:36@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260424T120000Z
 DTEND:20260424T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Rinderknech\, Arthur vs Lajovic\, Dusan
@@ -395,8 +395,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:37@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:37@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260424T120000Z
 DTEND:20260424T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Griekspoor\, Tallon vs Dzumhur\, Damir
@@ -404,8 +404,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:38@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:38@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260424T120000Z
 DTEND:20260424T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Michelsen\, Alex vs Struff\, Jan-Lennard
@@ -413,8 +413,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:39@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:39@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260424T120000Z
 DTEND:20260424T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Fonseca\, Joao vs Cilic\, Marin
@@ -422,8 +422,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:40@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:40@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260424T120000Z
 DTEND:20260424T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Sinner\, Jannik vs Bonzi\, Benjamin
@@ -431,8 +431,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:41@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:41@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260424T120000Z
 DTEND:20260424T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Prizmic\, Dino vs Shelton\, Ben
@@ -440,8 +440,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:42@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:42@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260424T120000Z
 DTEND:20260424T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Lehecka\, Jiri vs Tabilo\, Alejandro
@@ -449,8 +449,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:43@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:43@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260424T120000Z
 DTEND:20260424T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Fils\, Arthur vs Buse\, Ignacio
@@ -458,8 +458,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:44@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:44@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260424T120000Z
 DTEND:20260424T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Etcheverry\, Tomas Martin vs Ofner\, Sebastian
@@ -467,8 +467,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:45@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:45@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260424T120000Z
 DTEND:20260424T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Norrie\, Cameron vs Machac\, Tomas
@@ -476,8 +476,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:46@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:46@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260424T120000Z
 DTEND:20260424T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Jodar\, Rafael vs Minaur\, Alex de
@@ -485,8 +485,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:47@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:47@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260424T120000Z
 DTEND:20260424T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Kopriva\, Vit vs Rublev\, Andrey
@@ -494,8 +494,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:48@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:48@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260424T120000Z
 DTEND:20260424T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Tirante\, Thiago Agustin vs Paul\, Tommy
@@ -503,8 +503,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:49@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:49@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260425T120000Z
 DTEND:20260425T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Cerundolo\, Francisco vs Hanfmann\, Yannick
@@ -512,8 +512,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:50@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:50@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260425T120000Z
 DTEND:20260425T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Khachanov\, Karen vs Walton\, Adam
@@ -521,8 +521,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:51@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:51@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260425T120000Z
 DTEND:20260425T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Fokina\, Alejandro Davidovich vs Busta\, Pablo Carreno
@@ -530,8 +530,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:52@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:52@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260425T120000Z
 DTEND:20260425T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Atmane\, Terence vs Humbert\, Ugo
@@ -539,8 +539,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:53@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:53@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260425T120000Z
 DTEND:20260425T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Auger-Aliassime\, Felix vs Gaubas\, Vilius
@@ -548,8 +548,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:54@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:54@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260425T120000Z
 DTEND:20260425T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Ruud\, Casper vs Munar\, Jaume
@@ -557,8 +557,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:55@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:55@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260425T120000Z
 DTEND:20260425T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Darderi\, Luciano vs Cerundolo\, Juan Manuel
@@ -566,8 +566,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:56@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:56@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260425T120000Z
 DTEND:20260425T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Mensik\, Jakub vs Damm\, Martin
@@ -575,8 +575,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:57@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:57@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260425T120000Z
 DTEND:20260425T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Blockx\, Alexander vs Nakashima\, Brandon
@@ -584,8 +584,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:58@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:58@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260425T120000Z
 DTEND:20260425T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Cobolli\, Flavio vs Carabelli\, Camilo Ugo
@@ -593,8 +593,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:59@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:59@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260425T120000Z
 DTEND:20260425T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Zverev\, Alexander vs Navone\, Mariano
@@ -602,8 +602,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:60@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:60@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260425T120000Z
 DTEND:20260425T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Vallejo\, Adolfo Daniel vs Tien\, Learner
@@ -611,8 +611,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:61@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:61@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260425T120000Z
 DTEND:20260425T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Tsitsipas\, Stefanos vs Bublik\, Alexander
@@ -620,8 +620,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:62@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:62@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260425T120000Z
 DTEND:20260425T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Medvedev\, Daniil vs Marozsan\, Fabian
@@ -629,8 +629,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:63@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:63@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260425T120000Z
 DTEND:20260425T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Merida\, Daniel vs Moutet\, Corentin
@@ -638,8 +638,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:64@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:64@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260425T120000Z
 DTEND:20260425T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Kjaer\, Nicolai Budkov vs Shapovalov\, Denis
@@ -647,8 +647,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:65@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:65@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260426T120000Z
 DTEND:20260426T150000Z
 SUMMARY:Madrid Open 2026 — 1/16 финала: Musetti\, Lorenzo vs Griekspoor\, Tallon
@@ -656,8 +656,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/16 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:66@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:66@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260426T120000Z
 DTEND:20260426T150000Z
 SUMMARY:Madrid Open 2026 — 1/16 финала: Lehecka\, Jiri vs Michelsen\, Alex
@@ -665,8 +665,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/16 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:67@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:67@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260426T120000Z
 DTEND:20260426T150000Z
 SUMMARY:Madrid Open 2026 — 1/16 финала: Sinner\, Jannik vs Moller\, Elmer
@@ -674,8 +674,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/16 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:68@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:68@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260426T120000Z
 DTEND:20260426T150000Z
 SUMMARY:Madrid Open 2026 — 1/16 финала: Etcheverry\, Tomas Martin vs Prizmic\, Dino
@@ -683,8 +683,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/16 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:69@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:69@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260426T120000Z
 DTEND:20260426T150000Z
 SUMMARY:Madrid Open 2026 — 1/16 финала: Norrie\, Cameron vs Tirante\, Thiago Agustin
@@ -692,8 +692,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/16 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:70@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:70@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260426T120000Z
 DTEND:20260426T150000Z
 SUMMARY:Madrid Open 2026 — 1/16 финала: Fils\, Arthur vs Nava\, Emilio
@@ -701,8 +701,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/16 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:71@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:71@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260426T120000Z
 DTEND:20260426T150000Z
 SUMMARY:Madrid Open 2026 — 1/16 финала: Kopriva\, Vit vs Rinderknech\, Arthur
@@ -710,8 +710,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/16 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:72@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:72@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260426T120000Z
 DTEND:20260426T150000Z
 SUMMARY:Madrid Open 2026 — 1/16 финала: Jodar\, Rafael vs Fonseca\, Joao
@@ -719,8 +719,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/16 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:73@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:73@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260427T120000Z
 DTEND:20260427T150000Z
 SUMMARY:Madrid Open 2026 — 1/16 финала: Ruud\, Casper vs Fokina\, Alejandro Davidovich
@@ -728,8 +728,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/16 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:74@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:74@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260427T120000Z
 DTEND:20260427T150000Z
 SUMMARY:Madrid Open 2026 — 1/16 финала: Medvedev\, Daniil vs Kjaer\, Nicolai Budkov
@@ -737,8 +737,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/16 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:75@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:75@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260427T120000Z
 DTEND:20260427T150000Z
 SUMMARY:Madrid Open 2026 — 1/16 финала: Tsitsipas\, Stefanos vs Merida\, Daniel
@@ -746,8 +746,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/16 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:76@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:76@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260427T120000Z
 DTEND:20260427T150000Z
 SUMMARY:Madrid Open 2026 — 1/16 финала: Cobolli\, Flavio vs Vallejo\, Adolfo Daniel
@@ -755,8 +755,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/16 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:77@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:77@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260427T120000Z
 DTEND:20260427T150000Z
 SUMMARY:Madrid Open 2026 — 1/16 финала: Blockx\, Alexander vs Auger-Aliassime\, Felix
@@ -764,8 +764,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/16 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:78@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:78@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260427T120000Z
 DTEND:20260427T150000Z
 SUMMARY:Madrid Open 2026 — 1/16 финала: Zverev\, Alexander vs Atmane\, Terence
@@ -773,8 +773,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/16 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:79@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:79@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260427T120000Z
 DTEND:20260427T150000Z
 SUMMARY:Madrid Open 2026 — 1/16 финала: Mensik\, Jakub vs Khachanov\, Karen
@@ -782,8 +782,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/16 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:80@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:80@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260427T120000Z
 DTEND:20260427T150000Z
 SUMMARY:Madrid Open 2026 — 1/16 финала: Cerundolo\, Francisco vs Darderi\, Luciano
@@ -791,8 +791,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/16 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:81@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:81@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260428T120000Z
 DTEND:20260428T150000Z
 SUMMARY:Madrid Open 2026 — 1/8 финала: Sinner\, Jannik vs Norrie\, Cameron
@@ -800,8 +800,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/8 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:82@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:82@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260428T120000Z
 DTEND:20260428T150000Z
 SUMMARY:Madrid Open 2026 — 1/8 финала: Fils\, Arthur vs Etcheverry\, Tomas Martin
@@ -809,8 +809,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/8 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:83@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:83@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260428T120000Z
 DTEND:20260428T150000Z
 SUMMARY:Madrid Open 2026 — 1/8 финала: Ruud\, Casper vs Tsitsipas\, Stefanos
@@ -818,8 +818,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/8 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:84@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:84@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260428T120000Z
 DTEND:20260428T150000Z
 SUMMARY:Madrid Open 2026 — 1/8 финала: Lehecka\, Jiri vs Musetti\, Lorenzo
@@ -827,8 +827,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/8 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:85@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:85@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260428T120000Z
 DTEND:20260428T150000Z
 SUMMARY:Madrid Open 2026 — 1/8 финала: Jodar\, Rafael vs Kopriva\, Vit
@@ -836,8 +836,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/8 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:86@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:86@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260428T120000Z
 DTEND:20260428T150000Z
 SUMMARY:Madrid Open 2026 — 1/8 финала: Blockx\, Alexander vs Cerundolo\, Francisco
@@ -845,8 +845,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/8 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:87@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:87@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260428T120000Z
 DTEND:20260428T150000Z
 SUMMARY:Madrid Open 2026 — 1/8 финала: Zverev\, Alexander vs Mensik\, Jakub
@@ -854,8 +854,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/8 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:88@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-1536:88@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260428T120000Z
 DTEND:20260428T150000Z
 SUMMARY:Madrid Open 2026 — 1/8 финала: Cobolli\, Flavio vs Medvedev\, Daniil
@@ -863,8 +863,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/8 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:89@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:89@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250501T120000Z
 DTEND:20250501T150000Z
 SUMMARY:Madrid Open 2026 — Четвертьфинал: Draper\, Jack vs Arnaldi\, Matteo
@@ -872,8 +872,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: Четвертьфина
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:90@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:90@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250501T120000Z
 DTEND:20250501T150000Z
 SUMMARY:Madrid Open 2026 — Четвертьфинал: Ruud\, Casper vs Medvedev\, Daniil
@@ -881,8 +881,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: Четвертьфина
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:91@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:91@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250501T120000Z
 DTEND:20250501T150000Z
 SUMMARY:Madrid Open 2026 — Четвертьфинал: Musetti\, Lorenzo vs Diallo\, Gabriel
@@ -890,8 +890,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: Четвертьфина
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:92@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:92@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250501T120000Z
 DTEND:20250501T150000Z
 SUMMARY:Madrid Open 2026 — Четвертьфинал: Cerundolo\, Francisco vs Mensik\, Jakub
@@ -899,8 +899,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: Четвертьфина
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:93@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:93@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250502T120000Z
 DTEND:20250502T150000Z
 SUMMARY:Madrid Open 2026 — Полуфинал: Draper\, Jack vs Musetti\, Lorenzo
@@ -908,8 +908,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: Полуфинал\nМа
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:94@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:94@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250502T120000Z
 DTEND:20250502T150000Z
 SUMMARY:Madrid Open 2026 — Полуфинал: Ruud\, Casper vs Cerundolo\, Francisco
@@ -917,8 +917,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: Полуфинал\nМа
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:95@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:95@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250504T120000Z
 DTEND:20250504T150000Z
 SUMMARY:Madrid Open 2026 — Финал: Ruud\, Casper vs Draper\, Jack
@@ -926,8 +926,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: Финал\nМатч: Ru
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:17@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:17@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250423T120000Z
 DTEND:20250423T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Agut\, Roberto Bautista vs Munar\, Jaume
@@ -935,8 +935,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:18@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:18@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250423T120000Z
 DTEND:20250423T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Bonzi\, Benjamin vs Cilic\, Marin
@@ -944,8 +944,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:19@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:19@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250423T120000Z
 DTEND:20250423T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Borges\, Nuno vs Busta\, Pablo Carreno
@@ -953,8 +953,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:20@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:20@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250423T120000Z
 DTEND:20250423T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Bublik\, Alexander vs Michelsen\, Alex
@@ -962,8 +962,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:21@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:21@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250423T120000Z
 DTEND:20250423T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Cerundolo\, Juan Manuel vs Kovacevic\, Aleksandar
@@ -971,8 +971,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:22@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:22@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250423T120000Z
 DTEND:20250423T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Cina\, Federico vs Wong\, Coleman
@@ -980,8 +980,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:23@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:23@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250423T120000Z
 DTEND:20250423T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Cobolli\, Flavio vs Marozsan\, Fabian
@@ -989,8 +989,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:24@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:24@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250423T120000Z
 DTEND:20250423T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Comesana\, Francisco vs Martinez\, Pedro
@@ -998,8 +998,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:25@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:25@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250423T120000Z
 DTEND:20250423T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Djere\, Laslo vs Fognini\, Fabio
@@ -1007,8 +1007,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:26@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:26@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250423T120000Z
 DTEND:20250423T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Mayot\, Harold vs Moutet\, Corentin
@@ -1016,8 +1016,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:27@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:27@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250423T120000Z
 DTEND:20250423T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Monfils\, Gael vs Gojo\, Borna
@@ -1025,8 +1025,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:28@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:28@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250423T120000Z
 DTEND:20250423T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Navone\, Mariano vs Perricard\, Giovanni Mpetshi
@@ -1034,8 +1034,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:29@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:29@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250423T120000Z
 DTEND:20250423T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: O'Connell\, Christopher vs Carabelli\, Camilo Ugo
@@ -1043,8 +1043,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:30@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:30@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250423T120000Z
 DTEND:20250423T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Ofner\, Sebastian vs Gaston\, Hugo
@@ -1052,8 +1052,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:31@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:31@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250423T120000Z
 DTEND:20250423T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Quinn\, Ethan vs Lajovic\, Dusan
@@ -1061,8 +1061,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:32@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:32@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250423T120000Z
 DTEND:20250423T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Rinderknech\, Arthur vs Safiullin\, Roman
@@ -1070,8 +1070,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:1@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:1@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250424T120000Z
 DTEND:20250424T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Arnaldi\, Matteo vs Coric\, Borna
@@ -1079,8 +1079,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:2@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:2@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250424T120000Z
 DTEND:20250424T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Darderi\, Luciano vs Halys\, Quentin
@@ -1088,8 +1088,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:3@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:3@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250424T120000Z
 DTEND:20250424T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Diallo\, Gabriel vs Bergs\, Zizou
@@ -1097,8 +1097,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:4@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:4@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250424T120000Z
 DTEND:20250424T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Dzumhur\, Damir vs Bellucci\, Mattia
@@ -1106,8 +1106,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:5@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:5@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250424T120000Z
 DTEND:20250424T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Etcheverry\, Tomas Martin vs Medjedovic\, Hamad
@@ -1115,8 +1115,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:6@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:6@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250424T120000Z
 DTEND:20250424T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Fearnley\, Jacob vs Bu\, Yunchaokete
@@ -1124,8 +1124,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:7@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:7@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250424T120000Z
 DTEND:20250424T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Fonseca\, Joao vs Moller\, Elmer
@@ -1133,8 +1133,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:8@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:8@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250424T120000Z
 DTEND:20250424T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Giron\, Marcos vs Tien\, Learner
@@ -1142,8 +1142,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:9@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:9@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250424T120000Z
 DTEND:20250424T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Griekspoor\, Tallon vs Kopriva\, Vit
@@ -1151,8 +1151,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:10@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:10@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250424T120000Z
 DTEND:20250424T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Jarry\, Nicolas vs Altmaier\, Daniel
@@ -1160,8 +1160,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:11@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:11@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250424T120000Z
 DTEND:20250424T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Muller\, Alexandre vs Goffin\, David
@@ -1169,8 +1169,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:12@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:12@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250424T120000Z
 DTEND:20250424T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Nishikori\, Kei vs Vukic\, Aleksandar
@@ -1178,8 +1178,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:13@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:13@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250424T120000Z
 DTEND:20250424T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Norrie\, Cameron vs Landaluce\, Martin
@@ -1187,8 +1187,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:14@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:14@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250424T120000Z
 DTEND:20250424T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Opelka\, Reilly vs Hijikata\, Rinky
@@ -1196,8 +1196,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:15@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:15@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250424T120000Z
 DTEND:20250424T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Sonego\, Lorenzo vs Kecmanovic\, Miomir
@@ -1205,8 +1205,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:16@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:16@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250424T120000Z
 DTEND:20250424T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Struff\, Jan-Lennard vs Zandschulp\, Botic van de
@@ -1214,8 +1214,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:49@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:49@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250425T120000Z
 DTEND:20250425T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Zverev\, Alexander vs Agut\, Roberto Bautista
@@ -1223,8 +1223,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:50@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:50@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250425T120000Z
 DTEND:20250425T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Fritz\, Taylor vs O'Connell\, Christopher
@@ -1232,8 +1232,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:51@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:51@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250425T120000Z
 DTEND:20250425T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Rublev\, Andrey vs Monfils\, Gael
@@ -1241,8 +1241,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:52@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:52@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250425T120000Z
 DTEND:20250425T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Cobolli\, Flavio vs Rune\, Holger
@@ -1250,8 +1250,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:53@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:53@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250425T120000Z
 DTEND:20250425T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Medvedev\, Daniil vs Djere\, Laslo
@@ -1259,8 +1259,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:54@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:54@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250425T120000Z
 DTEND:20250425T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Shelton\, Ben vs Navone\, Mariano
@@ -1268,8 +1268,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:55@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:55@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250425T120000Z
 DTEND:20250425T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Comesana\, Francisco vs Fils\, Arthur
@@ -1277,8 +1277,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:56@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:56@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250425T120000Z
 DTEND:20250425T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Ruud\, Casper vs Rinderknech\, Arthur
@@ -1286,8 +1286,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:57@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:57@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250425T120000Z
 DTEND:20250425T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Cerundolo\, Juan Manuel vs Auger-Aliassime\, Felix
@@ -1295,8 +1295,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:58@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:58@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250425T120000Z
 DTEND:20250425T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Cerundolo\, Francisco vs Mayot\, Harold
@@ -1304,8 +1304,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:59@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:59@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250425T120000Z
 DTEND:20250425T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Mensik\, Jakub vs Quinn\, Ethan
@@ -1313,8 +1313,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:60@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:60@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250425T120000Z
 DTEND:20250425T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Korda\, Sebastian vs Cina\, Federico
@@ -1322,8 +1322,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:61@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:61@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250425T120000Z
 DTEND:20250425T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Bublik\, Alexander vs Popyrin\, Alexei
@@ -1331,8 +1331,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:62@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:62@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250425T120000Z
 DTEND:20250425T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Bonzi\, Benjamin vs Hurkacz\, Hubert
@@ -1340,8 +1340,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:63@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:63@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250425T120000Z
 DTEND:20250425T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Fokina\, Alejandro Davidovich vs Borges\, Nuno
@@ -1349,8 +1349,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:64@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:64@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250425T120000Z
 DTEND:20250425T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Nakashima\, Brandon vs Ofner\, Sebastian
@@ -1358,8 +1358,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:33@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:33@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250426T120000Z
 DTEND:20250426T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Arnaldi\, Matteo vs Djokovic\, Novak
@@ -1367,8 +1367,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:34@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:34@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250426T120000Z
 DTEND:20250426T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Draper\, Jack vs Griekspoor\, Tallon
@@ -1376,8 +1376,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:35@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:35@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250426T120000Z
 DTEND:20250426T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Minaur\, Alex de vs Sonego\, Lorenzo
@@ -1385,8 +1385,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:36@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:36@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250426T120000Z
 DTEND:20250426T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Musetti\, Lorenzo vs Etcheverry\, Tomas Martin
@@ -1394,8 +1394,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:37@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:37@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250426T120000Z
 DTEND:20250426T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Paul\, Tommy vs Fonseca\, Joao
@@ -1403,8 +1403,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:38@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:38@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250426T120000Z
 DTEND:20250426T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Dimitrov\, Grigor vs Jarry\, Nicolas
@@ -1412,8 +1412,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:39@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:39@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250426T120000Z
 DTEND:20250426T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Tiafoe\, Frances vs Darderi\, Luciano
@@ -1421,8 +1421,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:40@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:40@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250426T120000Z
 DTEND:20250426T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Tsitsipas\, Stefanos vs Struff\, Jan-Lennard
@@ -1430,8 +1430,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:41@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:41@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250426T120000Z
 DTEND:20250426T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Fearnley\, Jacob vs Machac\, Tomas
@@ -1439,8 +1439,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:42@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:42@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250426T120000Z
 DTEND:20250426T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Muller\, Alexandre vs Humbert\, Ugo
@@ -1448,8 +1448,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:43@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:43@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250426T120000Z
 DTEND:20250426T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Khachanov\, Karen vs Opelka\, Reilly
@@ -1457,8 +1457,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:44@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:44@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250426T120000Z
 DTEND:20250426T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Norrie\, Cameron vs Lehecka\, Jiri
@@ -1466,8 +1466,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:45@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:45@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250426T120000Z
 DTEND:20250426T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Shapovalov\, Denis vs Nishikori\, Kei
@@ -1475,8 +1475,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:46@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:46@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250426T120000Z
 DTEND:20250426T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Berrettini\, Matteo vs Giron\, Marcos
@@ -1484,8 +1484,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:47@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:47@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250426T120000Z
 DTEND:20250426T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Dzumhur\, Damir vs Baez\, Sebastian
@@ -1493,8 +1493,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:48@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:48@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250426T120000Z
 DTEND:20250426T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Diallo\, Gabriel vs Majchrzak\, Kamil
@@ -1502,8 +1502,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:73@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:73@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250427T120000Z
 DTEND:20250427T150000Z
 SUMMARY:Madrid Open 2026 — 1/16 финала: Zverev\, Alexander vs Fokina\, Alejandro Davidovich
@@ -1511,8 +1511,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/16 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:74@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:74@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250427T120000Z
 DTEND:20250427T150000Z
 SUMMARY:Madrid Open 2026 — 1/16 финала: Fritz\, Taylor vs Bonzi\, Benjamin
@@ -1520,8 +1520,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/16 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:75@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:75@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250427T120000Z
 DTEND:20250427T150000Z
 SUMMARY:Madrid Open 2026 — 1/16 финала: Bublik\, Alexander vs Rublev\, Andrey
@@ -1529,8 +1529,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/16 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:76@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:76@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250427T120000Z
 DTEND:20250427T150000Z
 SUMMARY:Madrid Open 2026 — 1/16 финала: Medvedev\, Daniil vs Cerundolo\, Juan Manuel
@@ -1538,8 +1538,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/16 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:77@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:77@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250427T120000Z
 DTEND:20250427T150000Z
 SUMMARY:Madrid Open 2026 — 1/16 финала: Mensik\, Jakub vs Shelton\, Ben
@@ -1547,8 +1547,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/16 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:78@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:78@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250427T120000Z
 DTEND:20250427T150000Z
 SUMMARY:Madrid Open 2026 — 1/16 финала: Ruud\, Casper vs Korda\, Sebastian
@@ -1556,8 +1556,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/16 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:79@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:79@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250427T120000Z
 DTEND:20250427T150000Z
 SUMMARY:Madrid Open 2026 — 1/16 финала: Cerundolo\, Francisco vs Comesana\, Francisco
@@ -1565,8 +1565,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/16 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:80@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:80@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250427T120000Z
 DTEND:20250427T150000Z
 SUMMARY:Madrid Open 2026 — 1/16 финала: Nakashima\, Brandon vs Cobolli\, Flavio
@@ -1574,8 +1574,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/16 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:72@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:72@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250428T120000Z
 DTEND:20250428T150000Z
 SUMMARY:Madrid Open 2026 — 1/16 финала: Arnaldi\, Matteo vs Dzumhur\, Damir
@@ -1583,8 +1583,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/16 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:65@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:65@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250429T120000Z
 DTEND:20250429T150000Z
 SUMMARY:Madrid Open 2026 — 1/16 финала: Draper\, Jack vs Berrettini\, Matteo
@@ -1592,8 +1592,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/16 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:66@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:66@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250429T120000Z
 DTEND:20250429T150000Z
 SUMMARY:Madrid Open 2026 — 1/16 финала: Minaur\, Alex de vs Shapovalov\, Denis
@@ -1601,8 +1601,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/16 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:67@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:67@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250429T120000Z
 DTEND:20250429T150000Z
 SUMMARY:Madrid Open 2026 — 1/16 финала: Musetti\, Lorenzo vs Tsitsipas\, Stefanos
@@ -1610,8 +1610,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/16 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:68@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:68@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250429T120000Z
 DTEND:20250429T150000Z
 SUMMARY:Madrid Open 2026 — 1/16 финала: Paul\, Tommy vs Khachanov\, Karen
@@ -1619,8 +1619,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/16 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:69@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:69@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250429T120000Z
 DTEND:20250429T150000Z
 SUMMARY:Madrid Open 2026 — 1/16 финала: Tiafoe\, Frances vs Muller\, Alexandre
@@ -1628,8 +1628,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/16 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:70@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:70@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250429T120000Z
 DTEND:20250429T150000Z
 SUMMARY:Madrid Open 2026 — 1/16 финала: Diallo\, Gabriel vs Norrie\, Cameron
@@ -1637,8 +1637,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/16 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:71@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:71@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250429T120000Z
 DTEND:20250429T150000Z
 SUMMARY:Madrid Open 2026 — 1/16 финала: Dimitrov\, Grigor vs Fearnley\, Jacob
@@ -1646,8 +1646,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/16 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:85@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:85@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250429T120000Z
 DTEND:20250429T150000Z
 SUMMARY:Madrid Open 2026 — 1/8 финала: Cerundolo\, Francisco vs Zverev\, Alexander
@@ -1655,8 +1655,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/8 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:86@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:86@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250429T120000Z
 DTEND:20250429T150000Z
 SUMMARY:Madrid Open 2026 — 1/8 финала: Ruud\, Casper vs Fritz\, Taylor
@@ -1664,8 +1664,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/8 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:87@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:87@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250429T120000Z
 DTEND:20250429T150000Z
 SUMMARY:Madrid Open 2026 — 1/8 финала: Medvedev\, Daniil vs Nakashima\, Brandon
@@ -1673,8 +1673,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/8 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:88@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:88@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250429T120000Z
 DTEND:20250429T150000Z
 SUMMARY:Madrid Open 2026 — 1/8 финала: Mensik\, Jakub vs Bublik\, Alexander
@@ -1682,8 +1682,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/8 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:81@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:81@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250430T120000Z
 DTEND:20250430T150000Z
 SUMMARY:Madrid Open 2026 — 1/8 финала: Draper\, Jack vs Paul\, Tommy
@@ -1691,8 +1691,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/8 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:82@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:82@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250430T120000Z
 DTEND:20250430T150000Z
 SUMMARY:Madrid Open 2026 — 1/8 финала: Musetti\, Lorenzo vs Minaur\, Alex de
@@ -1700,8 +1700,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/8 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:83@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:83@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250430T120000Z
 DTEND:20250430T150000Z
 SUMMARY:Madrid Open 2026 — 1/8 финала: Diallo\, Gabriel vs Dimitrov\, Grigor
@@ -1709,8 +1709,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/8 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:84@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-1536:84@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250430T120000Z
 DTEND:20250430T150000Z
 SUMMARY:Madrid Open 2026 — 1/8 финала: Arnaldi\, Matteo vs Tiafoe\, Frances
@@ -1718,8 +1718,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/8 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:89@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:89@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240501T120000Z
 DTEND:20240501T150000Z
 SUMMARY:Madrid Open 2026 — Четвертьфинал: Rublev\, Andrey vs Alcaraz\, Carlos
@@ -1727,8 +1727,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: Четвертьфина
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:90@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:90@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240501T120000Z
 DTEND:20240501T150000Z
 SUMMARY:Madrid Open 2026 — Четвертьфинал: Fritz\, Taylor vs Cerundolo\, Francisco
@@ -1736,8 +1736,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: Четвертьфина
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:91@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:91@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240502T120000Z
 DTEND:20240502T150000Z
 SUMMARY:Madrid Open 2026 — Четвертьфинал: Lehecka\, Jiri vs Medvedev\, Daniil
@@ -1745,8 +1745,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: Четвертьфина
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:92@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:92@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240502T120000Z
 DTEND:20240502T150000Z
 SUMMARY:Madrid Open 2026 — Четвертьфинал: Auger-Aliassime\, Felix vs Sinner\, Jannik
@@ -1754,8 +1754,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: Четвертьфина
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:93@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:93@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240503T120000Z
 DTEND:20240503T150000Z
 SUMMARY:Madrid Open 2026 — Полуфинал: Rublev\, Andrey vs Fritz\, Taylor
@@ -1763,8 +1763,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: Полуфинал\nМа
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:94@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:94@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240503T120000Z
 DTEND:20240503T150000Z
 SUMMARY:Madrid Open 2026 — Полуфинал: Auger-Aliassime\, Felix vs Lehecka\, Jiri
@@ -1772,8 +1772,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: Полуфинал\nМа
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:95@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:95@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240505T120000Z
 DTEND:20240505T150000Z
 SUMMARY:Madrid Open 2026 — Финал: Rublev\, Andrey vs Auger-Aliassime\, Felix
@@ -1781,8 +1781,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: Финал\nМатч: Ru
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:1@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:1@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240424T120000Z
 DTEND:20240424T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Shevchenko\, Alexander vs Rinderknech\, Arthur
@@ -1790,8 +1790,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:2@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:2@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240424T120000Z
 DTEND:20240424T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Wild\, Thiago Seyboth vs Safiullin\, Roman
@@ -1799,8 +1799,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:3@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:3@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240424T120000Z
 DTEND:20240424T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Munar\, Jaume vs Borges\, Nuno
@@ -1808,8 +1808,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:4@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:4@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240424T120000Z
 DTEND:20240424T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Zandschulp\, Botic van de vs Eubanks\, Christopher
@@ -1817,8 +1817,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:5@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:5@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240424T120000Z
 DTEND:20240424T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Navone\, Mariano vs Popyrin\, Alexei
@@ -1826,8 +1826,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:6@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:6@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240424T120000Z
 DTEND:20240424T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Daniel\, Taro vs Vukic\, Aleksandar
@@ -1835,8 +1835,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:7@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:7@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240424T120000Z
 DTEND:20240424T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Shang\, Juncheng vs Moutet\, Corentin
@@ -1844,8 +1844,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:8@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:8@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240424T120000Z
 DTEND:20240424T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Bagnis\, Facundo vs Nakashima\, Brandon
@@ -1853,8 +1853,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:9@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:9@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240424T120000Z
 DTEND:20240424T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Coric\, Borna vs Hassan\, Benjamin
@@ -1862,8 +1862,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:10@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:10@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240424T120000Z
 DTEND:20240424T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Shapovalov\, Denis vs Acosta\, Facundo Diaz
@@ -1871,8 +1871,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:11@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:11@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240424T120000Z
 DTEND:20240424T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Marozsan\, Fabian vs Karatsev\, Aslan
@@ -1880,8 +1880,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:12@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:12@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240424T120000Z
 DTEND:20240424T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Klein\, Lukas vs Ruiz\, Pablo Llamas
@@ -1889,8 +1889,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:13@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:13@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240424T120000Z
 DTEND:20240424T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Darderi\, Luciano vs Monfils\, Gael
@@ -1898,8 +1898,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:14@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:14@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240424T120000Z
 DTEND:20240424T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Assche\, Luca Van vs Bergs\, Zizou
@@ -1907,8 +1907,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:15@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:15@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240424T120000Z
 DTEND:20240424T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Altmaier\, Daniel vs Landaluce\, Martin
@@ -1916,8 +1916,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:16@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:16@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240424T120000Z
 DTEND:20240424T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Draper\, Jack vs Kokkinakis\, Thanasi
@@ -1925,8 +1925,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:17@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:17@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240425T120000Z
 DTEND:20240425T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Monteiro\, Thiago vs Lajovic\, Dusan
@@ -1934,8 +1934,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:18@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:18@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240425T120000Z
 DTEND:20240425T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Medjedovic\, Hamad vs Kovacevic\, Aleksandar
@@ -1943,8 +1943,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:19@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:19@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240425T120000Z
 DTEND:20240425T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Cachin\, Pedro vs Ofner\, Sebastian
@@ -1952,8 +1952,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:20@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:20@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240425T120000Z
 DTEND:20240425T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Nadal\, Rafael vs Blanch\, Darwin
@@ -1961,8 +1961,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:21@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:21@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240425T120000Z
 DTEND:20240425T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Machac\, Tomas vs Ruusuvuori\, Emil
@@ -1970,8 +1970,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:22@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:22@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240425T120000Z
 DTEND:20240425T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Baena\, Roberto Carballes vs Koepfer\, Dominik
@@ -1979,8 +1979,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:23@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:23@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240425T120000Z
 DTEND:20240425T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Purcell\, Max vs Giron\, Marcos
@@ -1988,8 +1988,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:24@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:24@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240425T120000Z
 DTEND:20240425T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Arnaldi\, Matteo vs O'Connell\, Christopher
@@ -1997,8 +1997,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:25@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:25@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240425T120000Z
 DTEND:20240425T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Kecmanovic\, Miomir vs Zhang\, Zhizhen
@@ -2006,8 +2006,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:26@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:26@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240425T120000Z
 DTEND:20240425T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Fonseca\, Joao vs Michelsen\, Alex
@@ -2015,8 +2015,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:27@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:27@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240425T120000Z
 DTEND:20240425T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Auger-Aliassime\, Felix vs Nishioka\, Yoshihito
@@ -2024,8 +2024,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:28@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:28@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240425T120000Z
 DTEND:20240425T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Mensik\, Jakub vs Hanfmann\, Yannick
@@ -2033,8 +2033,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:29@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:29@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240425T120000Z
 DTEND:20240425T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Agut\, Roberto Bautista vs Galan\, Daniel Elahi
@@ -2042,8 +2042,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:30@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:30@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240425T120000Z
 DTEND:20240425T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Cobolli\, Flavio vs Tabilo\, Alejandro
@@ -2051,8 +2051,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:31@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:31@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240425T120000Z
 DTEND:20240425T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Kotov\, Pavel vs Ramos-Vinolas\, Albert
@@ -2060,8 +2060,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:32@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:32@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240425T120000Z
 DTEND:20240425T150000Z
 SUMMARY:Madrid Open 2026 — 1/64 финала: Sonego\, Lorenzo vs Gasquet\, Richard
@@ -2069,8 +2069,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/64 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:33@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:33@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240426T120000Z
 DTEND:20240426T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Alcaraz\, Carlos vs Shevchenko\, Alexander
@@ -2078,8 +2078,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:34@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:34@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240426T120000Z
 DTEND:20240426T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Wild\, Thiago Seyboth vs Musetti\, Lorenzo
@@ -2087,8 +2087,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:35@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:35@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240426T120000Z
 DTEND:20240426T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Struff\, Jan-Lennard vs Munar\, Jaume
@@ -2096,8 +2096,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:36@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:36@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240426T120000Z
 DTEND:20240426T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Humbert\, Ugo vs Zandschulp\, Botic van de
@@ -2105,8 +2105,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:37@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:37@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240426T120000Z
 DTEND:20240426T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Rune\, Holger vs Navone\, Mariano
@@ -2114,8 +2114,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:38@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:38@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240426T120000Z
 DTEND:20240426T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Griekspoor\, Tallon vs Daniel\, Taro
@@ -2123,8 +2123,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:39@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:39@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240426T120000Z
 DTEND:20240426T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Fokina\, Alejandro Davidovich vs Shang\, Juncheng
@@ -2132,8 +2132,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:40@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:40@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240426T120000Z
 DTEND:20240426T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Rublev\, Andrey vs Bagnis\, Facundo
@@ -2141,8 +2141,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:41@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:41@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240426T120000Z
 DTEND:20240426T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Zverev\, Alexander vs Coric\, Borna
@@ -2150,8 +2150,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:42@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:42@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240426T120000Z
 DTEND:20240426T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Shapovalov\, Denis vs Etcheverry\, Tomas Martin
@@ -2159,8 +2159,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:43@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:43@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240426T120000Z
 DTEND:20240426T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Cerundolo\, Francisco vs Marozsan\, Fabian
@@ -2168,8 +2168,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:44@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:44@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240426T120000Z
 DTEND:20240426T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Paul\, Tommy vs Klein\, Lukas
@@ -2177,8 +2177,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:45@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:45@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240426T120000Z
 DTEND:20240426T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Fritz\, Taylor vs Darderi\, Luciano
@@ -2186,8 +2186,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:46@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:46@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240426T120000Z
 DTEND:20240426T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Baez\, Sebastian vs Assche\, Luca Van
@@ -2195,8 +2195,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:47@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:47@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240426T120000Z
 DTEND:20240426T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Altmaier\, Daniel vs Fils\, Arthur
@@ -2204,8 +2204,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:48@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:48@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240426T120000Z
 DTEND:20240426T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Hurkacz\, Hubert vs Draper\, Jack
@@ -2213,8 +2213,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:49@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:49@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240427T120000Z
 DTEND:20240427T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Monteiro\, Thiago vs Tsitsipas\, Stefanos
@@ -2222,8 +2222,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:50@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:50@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240427T120000Z
 DTEND:20240427T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Lehecka\, Jiri vs Medjedovic\, Hamad
@@ -2231,8 +2231,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:51@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:51@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240427T120000Z
 DTEND:20240427T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Cachin\, Pedro vs Tiafoe\, Frances
@@ -2240,8 +2240,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:52@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:52@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240427T120000Z
 DTEND:20240427T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Nadal\, Rafael vs Minaur\, Alex de
@@ -2249,8 +2249,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:53@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:53@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240427T120000Z
 DTEND:20240427T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Shelton\, Ben vs Machac\, Tomas
@@ -2258,8 +2258,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:54@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:54@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240427T120000Z
 DTEND:20240427T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Bublik\, Alexander vs Baena\, Roberto Carballes
@@ -2267,8 +2267,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:55@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:55@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240427T120000Z
 DTEND:20240427T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Korda\, Sebastian vs Purcell\, Max
@@ -2276,8 +2276,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:56@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:56@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240427T120000Z
 DTEND:20240427T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Medvedev\, Daniil vs Arnaldi\, Matteo
@@ -2285,8 +2285,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:57@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:57@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240427T120000Z
 DTEND:20240427T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Ruud\, Casper vs Kecmanovic\, Miomir
@@ -2294,8 +2294,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:58@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:58@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240427T120000Z
 DTEND:20240427T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Norrie\, Cameron vs Fonseca\, Joao
@@ -2303,8 +2303,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:59@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:59@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240427T120000Z
 DTEND:20240427T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Auger-Aliassime\, Felix vs Mannarino\, Adrian
@@ -2312,8 +2312,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:60@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:60@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240427T120000Z
 DTEND:20240427T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Mensik\, Jakub vs Dimitrov\, Grigor
@@ -2321,8 +2321,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:61@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:61@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240427T120000Z
 DTEND:20240427T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Khachanov\, Karen vs Agut\, Roberto Bautista
@@ -2330,8 +2330,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:62@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:62@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240427T120000Z
 DTEND:20240427T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Cobolli\, Flavio vs Jarry\, Nicolas
@@ -2339,8 +2339,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:63@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:63@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240427T120000Z
 DTEND:20240427T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Kotov\, Pavel vs Thompson\, Jordan
@@ -2348,8 +2348,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:64@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:64@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240427T120000Z
 DTEND:20240427T150000Z
 SUMMARY:Madrid Open 2026 — 1/32 финала: Sinner\, Jannik vs Sonego\, Lorenzo
@@ -2357,8 +2357,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/32 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:65@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:65@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240428T120000Z
 DTEND:20240428T150000Z
 SUMMARY:Madrid Open 2026 — 1/16 финала: Alcaraz\, Carlos vs Wild\, Thiago Seyboth
@@ -2366,8 +2366,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/16 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:66@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:66@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240428T120000Z
 DTEND:20240428T150000Z
 SUMMARY:Madrid Open 2026 — 1/16 финала: Struff\, Jan-Lennard vs Humbert\, Ugo
@@ -2375,8 +2375,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/16 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:67@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:67@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240428T120000Z
 DTEND:20240428T150000Z
 SUMMARY:Madrid Open 2026 — 1/16 финала: Griekspoor\, Tallon vs Rune\, Holger
@@ -2384,8 +2384,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/16 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:68@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:68@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240428T120000Z
 DTEND:20240428T150000Z
 SUMMARY:Madrid Open 2026 — 1/16 финала: Rublev\, Andrey vs Fokina\, Alejandro Davidovich
@@ -2393,8 +2393,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/16 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:69@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:69@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240428T120000Z
 DTEND:20240428T150000Z
 SUMMARY:Madrid Open 2026 — 1/16 финала: Zverev\, Alexander vs Shapovalov\, Denis
@@ -2402,8 +2402,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/16 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:70@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:70@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240428T120000Z
 DTEND:20240428T150000Z
 SUMMARY:Madrid Open 2026 — 1/16 финала: Cerundolo\, Francisco vs Paul\, Tommy
@@ -2411,8 +2411,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/16 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:71@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:71@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240428T120000Z
 DTEND:20240428T150000Z
 SUMMARY:Madrid Open 2026 — 1/16 финала: Fritz\, Taylor vs Baez\, Sebastian
@@ -2420,8 +2420,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/16 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:72@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:72@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240428T120000Z
 DTEND:20240428T150000Z
 SUMMARY:Madrid Open 2026 — 1/16 финала: Hurkacz\, Hubert vs Altmaier\, Daniel
@@ -2429,8 +2429,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/16 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:73@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:73@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240429T120000Z
 DTEND:20240429T150000Z
 SUMMARY:Madrid Open 2026 — 1/16 финала: Lehecka\, Jiri vs Monteiro\, Thiago
@@ -2438,8 +2438,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/16 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:74@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:74@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240429T120000Z
 DTEND:20240429T150000Z
 SUMMARY:Madrid Open 2026 — 1/16 финала: Nadal\, Rafael vs Cachin\, Pedro
@@ -2447,8 +2447,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/16 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:75@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:75@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240429T120000Z
 DTEND:20240429T150000Z
 SUMMARY:Madrid Open 2026 — 1/16 финала: Bublik\, Alexander vs Shelton\, Ben
@@ -2456,8 +2456,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/16 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:76@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:76@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240429T120000Z
 DTEND:20240429T150000Z
 SUMMARY:Madrid Open 2026 — 1/16 финала: Medvedev\, Daniil vs Korda\, Sebastian
@@ -2465,8 +2465,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/16 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:77@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:77@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240429T120000Z
 DTEND:20240429T150000Z
 SUMMARY:Madrid Open 2026 — 1/16 финала: Ruud\, Casper vs Norrie\, Cameron
@@ -2474,8 +2474,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/16 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:78@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:78@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240429T120000Z
 DTEND:20240429T150000Z
 SUMMARY:Madrid Open 2026 — 1/16 финала: Auger-Aliassime\, Felix vs Mensik\, Jakub
@@ -2483,8 +2483,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/16 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:79@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:79@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240429T120000Z
 DTEND:20240429T150000Z
 SUMMARY:Madrid Open 2026 — 1/16 финала: Khachanov\, Karen vs Cobolli\, Flavio
@@ -2492,8 +2492,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/16 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:80@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:80@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240429T120000Z
 DTEND:20240429T150000Z
 SUMMARY:Madrid Open 2026 — 1/16 финала: Sinner\, Jannik vs Kotov\, Pavel
@@ -2501,8 +2501,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/16 финала\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:81@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:81@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240430T120000Z
 DTEND:20240430T150000Z
 SUMMARY:Madrid Open 2026 — 1/8 финала: Alcaraz\, Carlos vs Struff\, Jan-Lennard
@@ -2510,8 +2510,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/8 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:82@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:82@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240430T120000Z
 DTEND:20240430T150000Z
 SUMMARY:Madrid Open 2026 — 1/8 финала: Rublev\, Andrey vs Griekspoor\, Tallon
@@ -2519,8 +2519,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/8 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:83@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:83@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240430T120000Z
 DTEND:20240430T150000Z
 SUMMARY:Madrid Open 2026 — 1/8 финала: Cerundolo\, Francisco vs Zverev\, Alexander
@@ -2528,8 +2528,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/8 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:84@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:84@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240430T120000Z
 DTEND:20240430T150000Z
 SUMMARY:Madrid Open 2026 — 1/8 финала: Fritz\, Taylor vs Hurkacz\, Hubert
@@ -2537,8 +2537,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/8 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:85@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:85@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240430T120000Z
 DTEND:20240430T150000Z
 SUMMARY:Madrid Open 2026 — 1/8 финала: Lehecka\, Jiri vs Nadal\, Rafael
@@ -2546,8 +2546,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/8 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:86@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:86@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240430T120000Z
 DTEND:20240430T150000Z
 SUMMARY:Madrid Open 2026 — 1/8 финала: Medvedev\, Daniil vs Bublik\, Alexander
@@ -2555,8 +2555,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/8 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:87@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:87@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240430T120000Z
 DTEND:20240430T150000Z
 SUMMARY:Madrid Open 2026 — 1/8 финала: Auger-Aliassime\, Felix vs Ruud\, Casper
@@ -2564,8 +2564,8 @@ DESCRIPTION:Турнир: Madrid Open (2026)\nЭтап: 1/8 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/madrid-open
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:88@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-1536:88@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240430T120000Z
 DTEND:20240430T150000Z
 SUMMARY:Madrid Open 2026 — 1/8 финала: Sinner\, Jannik vs Khachanov\, Karen

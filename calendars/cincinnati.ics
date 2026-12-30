@@ -8,8 +8,8 @@ X-WR-TIMEZONE:UTC
 REFRESH-INTERVAL;VALUE=DURATION:PT30M
 X-PUBLISHED-TTL:PT30M
 BEGIN:VEVENT
-UID:tml:atp:None:89@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:89@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260820T120000Z
 DTEND:20260820T150000Z
 SUMMARY:Cincinnati 2026 — Четвертьфинал: Cobolli\, Flavio vs Paul\, Tommy
@@ -17,8 +17,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: Четвертьфина�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:90@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:90@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260821T120000Z
 DTEND:20260821T150000Z
 SUMMARY:Cincinnati 2026 — Четвертьфинал: Fils\, Arthur vs Tirante\, Thiago Agustin
@@ -26,8 +26,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: Четвертьфина�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:91@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:91@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260821T120000Z
 DTEND:20260821T150000Z
 SUMMARY:Cincinnati 2026 — Четвертьфинал: Nakashima\, Brandon vs Fritz\, Taylor
@@ -35,8 +35,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: Четвертьфина�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:92@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:92@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260821T120000Z
 DTEND:20260821T150000Z
 SUMMARY:Cincinnati 2026 — Четвертьфинал: Tiafoe\, Frances vs Musetti\, Lorenzo
@@ -44,8 +44,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: Четвертьфина�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:93@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:93@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260822T120000Z
 DTEND:20260822T150000Z
 SUMMARY:Cincinnati 2026 — Полуфинал: Fils\, Arthur vs Cobolli\, Flavio
@@ -53,8 +53,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: Полуфинал\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:94@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:94@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260822T120000Z
 DTEND:20260822T150000Z
 SUMMARY:Cincinnati 2026 — Полуфинал: Tiafoe\, Frances vs Nakashima\, Brandon
@@ -62,8 +62,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: Полуфинал\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:95@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:95@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260823T120000Z
 DTEND:20260823T150000Z
 SUMMARY:Cincinnati 2026 — Финал: Fils\, Arthur vs Tiafoe\, Frances
@@ -71,8 +71,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: Финал\nМатч: Fil
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:1@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:1@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260813T120000Z
 DTEND:20260813T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Navone\, Mariano vs Collignon\, Raphael
@@ -80,8 +80,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:2@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:2@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260813T120000Z
 DTEND:20260813T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Kecmanovic\, Miomir vs Carabelli\, Camilo Ugo
@@ -89,8 +89,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:3@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:3@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260813T120000Z
 DTEND:20260813T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Landaluce\, Martin vs Draper\, Jack
@@ -98,8 +98,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:4@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:4@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260813T120000Z
 DTEND:20260813T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Norrie\, Cameron vs Prizmic\, Dino
@@ -107,8 +107,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:5@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:5@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260813T120000Z
 DTEND:20260813T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Shapovalov\, Denis vs Mannarino\, Adrian
@@ -116,8 +116,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:6@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:6@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260813T120000Z
 DTEND:20260813T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Struff\, Jan-Lennard vs Burruchaga\, Roman Andres
@@ -125,8 +125,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:7@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:7@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260813T120000Z
 DTEND:20260813T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Tirante\, Thiago Agustin vs Choinski\, Jan
@@ -134,8 +134,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:8@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:8@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260813T120000Z
 DTEND:20260813T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Hijikata\, Rinky vs Monfils\, Gael
@@ -143,8 +143,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:9@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:9@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260813T120000Z
 DTEND:20260813T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Atmane\, Terence vs Fucsovics\, Marton
@@ -152,8 +152,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:10@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:10@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260814T120000Z
 DTEND:20260814T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Bellucci\, Mattia vs Svajda\, Zachary
@@ -161,8 +161,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:11@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:11@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260814T120000Z
 DTEND:20260814T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Hurkacz\, Hubert vs Shimabukuro\, Sho
@@ -170,8 +170,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:12@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:12@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260814T120000Z
 DTEND:20260814T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Vallejo\, Adolfo Daniel vs Jacquet\, Kyrian
@@ -179,8 +179,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:13@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:13@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260814T120000Z
 DTEND:20260814T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Altmaier\, Daniel vs Wong\, Coleman
@@ -188,8 +188,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:14@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:14@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260814T120000Z
 DTEND:20260814T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Halys\, Quentin vs Kopriva\, Vit
@@ -197,8 +197,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:15@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:15@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260814T120000Z
 DTEND:20260814T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Tsitsipas\, Stefanos vs Royer\, Valentin
@@ -206,8 +206,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:16@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:16@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260814T120000Z
 DTEND:20260814T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Baez\, Sebastian vs Dimitrov\, Grigor
@@ -215,8 +215,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:17@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:17@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260814T120000Z
 DTEND:20260814T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Hanfmann\, Yannick vs Assche\, Luca Van
@@ -224,8 +224,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:18@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:18@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260814T120000Z
 DTEND:20260814T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Michelsen\, Alex vs Jong\, Jesper de
@@ -233,8 +233,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:19@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:19@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260814T120000Z
 DTEND:20260814T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Berrettini\, Matteo vs Droguet\, Titouan
@@ -242,8 +242,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:20@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:20@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260814T120000Z
 DTEND:20260814T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Busta\, Pablo Carreno vs Machac\, Tomas
@@ -251,8 +251,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:21@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:21@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260814T120000Z
 DTEND:20260814T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Zandschulp\, Botic van de vs Shevchenko\, Alexander
@@ -260,8 +260,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:22@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:22@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260814T120000Z
 DTEND:20260814T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Cerundolo\, Juan Manuel vs Lajal\, Mark
@@ -269,8 +269,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:23@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:23@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260814T120000Z
 DTEND:20260814T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Duckworth\, James vs Wolf\, J.J.
@@ -278,8 +278,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:24@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:24@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260814T120000Z
 DTEND:20260814T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: O'Connell\, Christopher vs Majchrzak\, Kamil
@@ -287,8 +287,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:25@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:25@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260814T120000Z
 DTEND:20260814T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Borges\, Nuno vs Kokkinakis\, Thanasi
@@ -296,8 +296,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:26@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:26@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260814T120000Z
 DTEND:20260814T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Sonego\, Lorenzo vs Shang\, Juncheng
@@ -305,8 +305,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:27@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:27@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260814T120000Z
 DTEND:20260814T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Walton\, Adam vs Mejia\, Nicolas
@@ -314,8 +314,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:28@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:28@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260814T120000Z
 DTEND:20260814T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Faria\, Jaime vs Brooksby\, Jenson
@@ -323,8 +323,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:29@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:29@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260814T120000Z
 DTEND:20260814T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Merida\, Daniel vs Cilic\, Marin
@@ -332,8 +332,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:30@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:30@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260814T120000Z
 DTEND:20260814T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Trungelliti\, Marco vs Medjedovic\, Hamad
@@ -341,8 +341,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:31@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:31@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260814T120000Z
 DTEND:20260814T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Zheng\, Michael vs Marozsan\, Fabian
@@ -350,8 +350,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:32@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:32@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260815T120000Z
 DTEND:20260815T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Kovacevic\, Aleksandar vs Khachanov\, Karen
@@ -359,8 +359,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:33@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:33@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260815T120000Z
 DTEND:20260815T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Cobolli\, Flavio vs Kecmanovic\, Miomir
@@ -368,8 +368,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:34@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:34@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260815T120000Z
 DTEND:20260815T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Atmane\, Terence vs Etcheverry\, Tomas Martin
@@ -377,8 +377,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:35@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:35@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260815T120000Z
 DTEND:20260815T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Tirante\, Thiago Agustin vs Djokovic\, Novak
@@ -386,8 +386,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:36@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:36@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260815T120000Z
 DTEND:20260815T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Minaur\, Alex de vs Halys\, Quentin
@@ -395,8 +395,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:37@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:37@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260815T120000Z
 DTEND:20260815T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Mensik\, Jakub vs Bellucci\, Mattia
@@ -404,8 +404,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:38@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:38@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260815T120000Z
 DTEND:20260815T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Vallejo\, Adolfo Daniel vs Vacherot\, Valentin
@@ -413,8 +413,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:39@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:39@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260815T120000Z
 DTEND:20260815T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Hijikata\, Rinky vs Darderi\, Luciano
@@ -422,8 +422,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:40@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:40@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260815T120000Z
 DTEND:20260815T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Tabilo\, Alejandro vs Struff\, Jan-Lennard
@@ -431,8 +431,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:41@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:41@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260815T120000Z
 DTEND:20260815T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Blockx\, Alexander vs Navone\, Mariano
@@ -440,8 +440,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:42@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:42@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260815T120000Z
 DTEND:20260815T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Landaluce\, Martin vs Arnaldi\, Matteo
@@ -449,8 +449,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:43@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:43@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260815T120000Z
 DTEND:20260815T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Fery\, Arthur vs Duckworth\, James
@@ -458,8 +458,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:44@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:44@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260815T120000Z
 DTEND:20260815T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Paul\, Tommy vs Hurkacz\, Hubert
@@ -467,8 +467,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:45@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:45@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260815T120000Z
 DTEND:20260815T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Lehecka\, Jiri vs Berrettini\, Matteo
@@ -476,8 +476,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:46@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:46@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260815T120000Z
 DTEND:20260815T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Jodar\, Rafael vs Shapovalov\, Denis
@@ -485,8 +485,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:47@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:47@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260816T120000Z
 DTEND:20260816T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Fils\, Arthur vs Hanfmann\, Yannick
@@ -494,8 +494,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:48@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:48@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260816T120000Z
 DTEND:20260816T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Zverev\, Alexander vs Norrie\, Cameron
@@ -503,8 +503,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:49@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:49@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260816T120000Z
 DTEND:20260816T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: O'Connell\, Christopher vs Ruud\, Casper
@@ -512,8 +512,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:50@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:50@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260816T120000Z
 DTEND:20260816T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Medvedev\, Daniil vs Trungelliti\, Marco
@@ -521,8 +521,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:51@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:51@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260816T120000Z
 DTEND:20260816T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Zheng\, Michael vs Humbert\, Ugo
@@ -530,8 +530,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:52@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:52@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260816T120000Z
 DTEND:20260816T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Auger-Aliassime\, Felix vs Tsitsipas\, Stefanos
@@ -539,8 +539,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:53@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:53@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260816T120000Z
 DTEND:20260816T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Fonseca\, Joao vs Zandschulp\, Botic van de
@@ -548,8 +548,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:54@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:54@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260816T120000Z
 DTEND:20260816T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Borges\, Nuno vs Cerundolo\, Francisco
@@ -557,8 +557,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:55@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:55@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260816T120000Z
 DTEND:20260816T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Fritz\, Taylor vs Michelsen\, Alex
@@ -566,8 +566,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:56@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:56@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260816T120000Z
 DTEND:20260816T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Musetti\, Lorenzo vs Altmaier\, Daniel
@@ -575,8 +575,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:57@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:57@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260816T120000Z
 DTEND:20260816T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Cerundolo\, Juan Manuel vs Rinderknech\, Arthur
@@ -584,8 +584,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:58@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:58@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260816T120000Z
 DTEND:20260816T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Rublev\, Andrey vs Busta\, Pablo Carreno
@@ -593,8 +593,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:59@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:59@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260816T120000Z
 DTEND:20260816T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Tien\, Learner vs Baez\, Sebastian
@@ -602,8 +602,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:60@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:60@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260816T120000Z
 DTEND:20260816T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Nakashima\, Brandon vs Kovacevic\, Aleksandar
@@ -611,8 +611,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:61@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:61@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260816T120000Z
 DTEND:20260816T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Walton\, Adam vs Buse\, Ignacio
@@ -620,8 +620,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:62@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:62@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260816T120000Z
 DTEND:20260816T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Merida\, Daniel vs Bergs\, Zizou
@@ -629,8 +629,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:63@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:63@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260816T120000Z
 DTEND:20260816T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Faria\, Jaime vs Shelton\, Ben
@@ -638,8 +638,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:64@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:64@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260817T120000Z
 DTEND:20260817T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Tiafoe\, Frances vs Sonego\, Lorenzo
@@ -647,8 +647,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:65@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:65@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260817T120000Z
 DTEND:20260817T150000Z
 SUMMARY:Cincinnati 2026 — 1/16 финала: Tirante\, Thiago Agustin vs Landaluce\, Martin
@@ -656,8 +656,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/16 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:66@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:66@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260817T120000Z
 DTEND:20260817T150000Z
 SUMMARY:Cincinnati 2026 — 1/16 финала: Cobolli\, Flavio vs Blockx\, Alexander
@@ -665,8 +665,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/16 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:67@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:67@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260817T120000Z
 DTEND:20260817T150000Z
 SUMMARY:Cincinnati 2026 — 1/16 финала: Minaur\, Alex de vs Fery\, Arthur
@@ -674,8 +674,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/16 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:68@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:68@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260817T120000Z
 DTEND:20260817T150000Z
 SUMMARY:Cincinnati 2026 — 1/16 финала: Jodar\, Rafael vs Tabilo\, Alejandro
@@ -683,8 +683,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/16 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:69@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:69@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260817T120000Z
 DTEND:20260817T150000Z
 SUMMARY:Cincinnati 2026 — 1/16 финала: Zverev\, Alexander vs Atmane\, Terence
@@ -692,8 +692,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/16 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:70@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:70@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260817T120000Z
 DTEND:20260817T150000Z
 SUMMARY:Cincinnati 2026 — 1/16 финала: Mensik\, Jakub vs Hijikata\, Rinky
@@ -701,8 +701,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/16 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:71@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:71@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260818T120000Z
 DTEND:20260818T150000Z
 SUMMARY:Cincinnati 2026 — 1/16 финала: Fils\, Arthur vs Lehecka\, Jiri
@@ -710,8 +710,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/16 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:72@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:72@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260818T120000Z
 DTEND:20260818T150000Z
 SUMMARY:Cincinnati 2026 — 1/16 финала: Paul\, Tommy vs Vallejo\, Adolfo Daniel
@@ -719,8 +719,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/16 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:73@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:73@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260818T120000Z
 DTEND:20260818T150000Z
 SUMMARY:Cincinnati 2026 — 1/16 финала: Borges\, Nuno vs Rublev\, Andrey
@@ -728,8 +728,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/16 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:74@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:74@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260818T120000Z
 DTEND:20260818T150000Z
 SUMMARY:Cincinnati 2026 — 1/16 финала: Fritz\, Taylor vs Merida\, Daniel
@@ -737,8 +737,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/16 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:75@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:75@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260818T120000Z
 DTEND:20260818T150000Z
 SUMMARY:Cincinnati 2026 — 1/16 финала: Musetti\, Lorenzo vs Zheng\, Michael
@@ -746,8 +746,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/16 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:76@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:76@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260818T120000Z
 DTEND:20260818T150000Z
 SUMMARY:Cincinnati 2026 — 1/16 финала: Nakashima\, Brandon vs Medvedev\, Daniil
@@ -755,8 +755,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/16 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:77@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:77@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260818T120000Z
 DTEND:20260818T150000Z
 SUMMARY:Cincinnati 2026 — 1/16 финала: Faria\, Jaime vs Walton\, Adam
@@ -764,8 +764,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/16 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:78@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:78@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260818T120000Z
 DTEND:20260818T150000Z
 SUMMARY:Cincinnati 2026 — 1/16 финала: Auger-Aliassime\, Felix vs Cerundolo\, Juan Manuel
@@ -773,8 +773,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/16 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:79@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:79@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260818T120000Z
 DTEND:20260818T150000Z
 SUMMARY:Cincinnati 2026 — 1/16 финала: O'Connell\, Christopher vs Fonseca\, Joao
@@ -782,8 +782,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/16 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:79@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:79@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260819T120000Z
 DTEND:20260819T150000Z
 SUMMARY:Cincinnati 2026 — 1/16 финала: Tiafoe\, Frances vs Tien\, Learner
@@ -791,8 +791,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/16 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:81@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:81@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260819T120000Z
 DTEND:20260819T150000Z
 SUMMARY:Cincinnati 2026 — 1/8 финала: Cobolli\, Flavio vs Jodar\, Rafael
@@ -800,8 +800,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/8 финала\nМат�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:82@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:82@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260819T120000Z
 DTEND:20260819T150000Z
 SUMMARY:Cincinnati 2026 — 1/8 финала: Tirante\, Thiago Agustin vs Mensik\, Jakub
@@ -809,8 +809,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/8 финала\nМат�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:83@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:83@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260819T120000Z
 DTEND:20260819T150000Z
 SUMMARY:Cincinnati 2026 — 1/8 финала: Paul\, Tommy vs Zverev\, Alexander
@@ -818,8 +818,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/8 финала\nМат�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:84@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:84@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260819T120000Z
 DTEND:20260819T150000Z
 SUMMARY:Cincinnati 2026 — 1/8 финала: Fils\, Arthur vs Minaur\, Alex de
@@ -827,8 +827,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/8 финала\nМат�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:85@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:85@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260819T120000Z
 DTEND:20260819T150000Z
 SUMMARY:Cincinnati 2026 — 1/8 финала: Nakashima\, Brandon vs Borges\, Nuno
@@ -836,8 +836,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/8 финала\nМат�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:86@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:86@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260820T120000Z
 DTEND:20260820T150000Z
 SUMMARY:Cincinnati 2026 — 1/8 финала: Musetti\, Lorenzo vs Faria\, Jaime
@@ -845,8 +845,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/8 финала\nМат�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:87@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:87@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260820T120000Z
 DTEND:20260820T150000Z
 SUMMARY:Cincinnati 2026 — 1/8 финала: Tiafoe\, Frances vs Auger-Aliassime\, Felix
@@ -854,8 +854,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/8 финала\nМат�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:88@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2026-422:88@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20260820T120000Z
 DTEND:20260820T150000Z
 SUMMARY:Cincinnati 2026 — 1/8 финала: Fritz\, Taylor vs O'Connell\, Christopher
@@ -863,8 +863,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/8 финала\nМат�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:89@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250814T120000Z
 DTEND:20250814T150000Z
 SUMMARY:Cincinnati 2026 — Четвертьфинал: Sinner\, Jannik vs Auger-Aliassime\, Felix
@@ -872,8 +872,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: Четвертьфина�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:90@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250815T120000Z
 DTEND:20250815T150000Z
 SUMMARY:Cincinnati 2026 — Четвертьфинал: Atmane\, Terence vs Rune\, Holger
@@ -881,8 +881,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: Четвертьфина�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:92@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250815T120000Z
 DTEND:20250815T150000Z
 SUMMARY:Cincinnati 2026 — Четвертьфинал: Alcaraz\, Carlos vs Rublev\, Andrey
@@ -890,8 +890,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: Четвертьфина�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:91@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250815T120000Z
 DTEND:20250815T150000Z
 SUMMARY:Cincinnati 2026 — Четвертьфинал: Zverev\, Alexander vs Shelton\, Ben
@@ -899,8 +899,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: Четвертьфина�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:93@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250816T120000Z
 DTEND:20250816T150000Z
 SUMMARY:Cincinnati 2026 — Полуфинал: Sinner\, Jannik vs Atmane\, Terence
@@ -908,8 +908,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: Полуфинал\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:94@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250816T120000Z
 DTEND:20250816T150000Z
 SUMMARY:Cincinnati 2026 — Полуфинал: Alcaraz\, Carlos vs Zverev\, Alexander
@@ -917,8 +917,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: Полуфинал\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:95@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250818T120000Z
 DTEND:20250818T150000Z
 SUMMARY:Cincinnati 2026 — Финал: Alcaraz\, Carlos vs Sinner\, Jannik
@@ -926,8 +926,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: Финал\nМатч: Alc
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:12@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250807T120000Z
 DTEND:20250807T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Atmane\, Terence vs Nishioka\, Yoshihito
@@ -935,8 +935,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:10@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250807T120000Z
 DTEND:20250807T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Bergs\, Zizou vs Fearnley\, Jacob
@@ -944,8 +944,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:8@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250807T120000Z
 DTEND:20250807T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Bonzi\, Benjamin vs Arnaldi\, Matteo
@@ -953,8 +953,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:13@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250807T120000Z
 DTEND:20250807T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Baena\, Roberto Carballes vs Gaston\, Hugo
@@ -962,8 +962,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:6@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250807T120000Z
 DTEND:20250807T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Etcheverry\, Tomas Martin vs Shang\, Juncheng
@@ -971,8 +971,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:11@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250807T120000Z
 DTEND:20250807T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Fonseca\, Joao vs Bu\, Yunchaokete
@@ -980,8 +980,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:1@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250807T120000Z
 DTEND:20250807T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Galan\, Daniel Elahi vs Kopriva\, Vit
@@ -989,8 +989,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:3@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250807T120000Z
 DTEND:20250807T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Mannarino\, Adrian vs Thompson\, Jordan
@@ -998,8 +998,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:4@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250807T120000Z
 DTEND:20250807T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Martinez\, Pedro vs Jarry\, Nicolas
@@ -1007,8 +1007,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:15@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250807T120000Z
 DTEND:20250807T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Moutet\, Corentin vs McDonald\, Mackenzie
@@ -1016,8 +1016,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:5@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250807T120000Z
 DTEND:20250807T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Rinderknech\, Arthur vs Borges\, Nuno
@@ -1025,8 +1025,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:16@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250807T120000Z
 DTEND:20250807T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Safiullin\, Roman vs Tabilo\, Alejandro
@@ -1034,8 +1034,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:14@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250807T120000Z
 DTEND:20250807T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Wong\, Coleman vs Perricard\, Giovanni Mpetshi
@@ -1043,8 +1043,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:18@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250808T120000Z
 DTEND:20250808T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Agut\, Roberto Bautista vs Altmaier\, Daniel
@@ -1052,8 +1052,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:23@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250808T120000Z
 DTEND:20250808T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Blockx\, Alexander vs Giron\, Marcos
@@ -1061,8 +1061,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:19@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250808T120000Z
 DTEND:20250808T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Boyer\, Tristan vs Holt\, Brandon
@@ -1070,8 +1070,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:22@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250808T120000Z
 DTEND:20250808T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Brooksby\, Jenson vs Muller\, Alexandre
@@ -1079,8 +1079,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:26@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250808T120000Z
 DTEND:20250808T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Comesana\, Francisco vs Munar\, Jaume
@@ -1088,8 +1088,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:32@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250808T120000Z
 DTEND:20250808T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Dzumhur\, Damir vs Bellucci\, Mattia
@@ -1097,8 +1097,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:27@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250808T120000Z
 DTEND:20250808T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Landaluce\, Martin vs Kypson\, Patrick
@@ -1106,8 +1106,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:31@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250808T120000Z
 DTEND:20250808T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Medjedovic\, Hamad vs Kovacevic\, Aleksandar
@@ -1115,8 +1115,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:30@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250808T120000Z
 DTEND:20250808T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Nardi\, Luca vs Tirante\, Thiago Agustin
@@ -1124,8 +1124,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:9@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250808T120000Z
 DTEND:20250808T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Nava\, Emilio vs Coric\, Borna
@@ -1133,8 +1133,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:25@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250808T120000Z
 DTEND:20250808T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Opelka\, Reilly vs Dellien\, Hugo
@@ -1142,8 +1142,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:29@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250808T120000Z
 DTEND:20250808T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Quinn\, Ethan vs Kecmanovic\, Miomir
@@ -1151,8 +1151,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:21@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250808T120000Z
 DTEND:20250808T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Royer\, Valentin vs Ofner\, Sebastian
@@ -1160,8 +1160,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:28@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250808T120000Z
 DTEND:20250808T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Tien\, Learner vs Riedi\, Leandro
@@ -1169,8 +1169,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:17@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250808T120000Z
 DTEND:20250808T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Carabelli\, Camilo Ugo vs Nishikori\, Kei
@@ -1178,8 +1178,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:20@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250808T120000Z
 DTEND:20250808T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Walton\, Adam vs Navone\, Mariano
@@ -1187,8 +1187,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:2@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250808T120000Z
 DTEND:20250808T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Baez\, Sebastian vs Goffin\, David
@@ -1196,8 +1196,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:7@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250808T120000Z
 DTEND:20250808T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Marozsan\, Fabian vs Smith\, Colton
@@ -1205,8 +1205,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:24@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250809T120000Z
 DTEND:20250809T150000Z
 SUMMARY:Cincinnati 2026 — 1/64 финала: Basavareddy\, Nishesh vs Vukic\, Aleksandar
@@ -1214,8 +1214,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/64 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:33@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250809T120000Z
 DTEND:20250809T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Sinner\, Jannik vs Galan\, Daniel Elahi
@@ -1223,8 +1223,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:48@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250809T120000Z
 DTEND:20250809T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Rune\, Holger vs Safiullin\, Roman
@@ -1232,8 +1232,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:40@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250809T120000Z
 DTEND:20250809T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Bonzi\, Benjamin vs Musetti\, Lorenzo
@@ -1241,8 +1241,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:45@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250809T120000Z
 DTEND:20250809T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Tiafoe\, Frances vs Baena\, Roberto Carballes
@@ -1250,8 +1250,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:37@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250809T120000Z
 DTEND:20250809T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Rinderknech\, Arthur vs Ruud\, Casper
@@ -1259,8 +1259,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:36@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250809T120000Z
 DTEND:20250809T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Paul\, Tommy vs Martinez\, Pedro
@@ -1268,8 +1268,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:44@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250809T120000Z
 DTEND:20250809T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Atmane\, Terence vs Cobolli\, Flavio
@@ -1277,8 +1277,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:43@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250809T120000Z
 DTEND:20250809T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Fonseca\, Joao vs Fokina\, Alejandro Davidovich
@@ -1286,8 +1286,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:35@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250809T120000Z
 DTEND:20250809T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Mannarino\, Adrian vs Machac\, Tomas
@@ -1295,8 +1295,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:46@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250809T120000Z
 DTEND:20250809T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Humbert\, Ugo vs Wong\, Coleman
@@ -1304,8 +1304,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:38@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250809T120000Z
 DTEND:20250809T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Auger-Aliassime\, Felix vs Etcheverry\, Tomas Martin
@@ -1313,8 +1313,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:39@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250809T120000Z
 DTEND:20250809T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Tsitsipas\, Stefanos vs Marozsan\, Fabian
@@ -1322,8 +1322,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:47@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250809T120000Z
 DTEND:20250809T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Michelsen\, Alex vs Moutet\, Corentin
@@ -1331,8 +1331,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:34@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250809T120000Z
 DTEND:20250809T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Diallo\, Gabriel vs Baez\, Sebastian
@@ -1340,8 +1340,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:42@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250809T120000Z
 DTEND:20250809T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Sonego\, Lorenzo vs Bergs\, Zizou
@@ -1349,8 +1349,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:64@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250810T120000Z
 DTEND:20250810T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Alcaraz\, Carlos vs Dzumhur\, Damir
@@ -1358,8 +1358,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:49@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250810T120000Z
 DTEND:20250810T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Shelton\, Ben vs Carabelli\, Camilo Ugo
@@ -1367,8 +1367,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:57@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250810T120000Z
 DTEND:20250810T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Opelka\, Reilly vs Minaur\, Alex de
@@ -1376,8 +1376,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:60@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250810T120000Z
 DTEND:20250810T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Rublev\, Andrey vs Tien\, Learner
@@ -1385,8 +1385,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:52@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250810T120000Z
 DTEND:20250810T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Walton\, Adam vs Medvedev\, Daniil
@@ -1394,8 +1394,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:53@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250810T120000Z
 DTEND:20250810T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Khachanov\, Karen vs Royer\, Valentin
@@ -1403,8 +1403,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:61@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250810T120000Z
 DTEND:20250810T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Mensik\, Jakub vs Quinn\, Ethan
@@ -1412,8 +1412,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:59@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250810T120000Z
 DTEND:20250810T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Popyrin\, Alexei vs Landaluce\, Martin
@@ -1421,8 +1421,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:51@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250810T120000Z
 DTEND:20250810T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Lehecka\, Jiri vs Boyer\, Tristan
@@ -1430,8 +1430,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:62@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250810T120000Z
 DTEND:20250810T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Nardi\, Luca vs Shapovalov\, Denis
@@ -1439,8 +1439,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:63@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250810T120000Z
 DTEND:20250810T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Medjedovic\, Hamad vs Griekspoor\, Tallon
@@ -1448,8 +1448,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:55@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250810T120000Z
 DTEND:20250810T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Nakashima\, Brandon vs Blockx\, Alexander
@@ -1457,8 +1457,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:58@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250810T120000Z
 DTEND:20250810T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Comesana\, Francisco vs Darderi\, Luciano
@@ -1466,8 +1466,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:50@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250810T120000Z
 DTEND:20250810T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Agut\, Roberto Bautista vs Norrie\, Cameron
@@ -1475,8 +1475,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:54@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250810T120000Z
 DTEND:20250810T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Brooksby\, Jenson vs Cazaux\, Arthur
@@ -1484,8 +1484,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:41@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250810T120000Z
 DTEND:20250810T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Fritz\, Taylor vs Nava\, Emilio
@@ -1493,8 +1493,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:56@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250811T120000Z
 DTEND:20250811T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Zverev\, Alexander vs Basavareddy\, Nishesh
@@ -1502,8 +1502,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:65@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250811T120000Z
 DTEND:20250811T150000Z
 SUMMARY:Cincinnati 2026 — 1/16 финала: Sinner\, Jannik vs Diallo\, Gabriel
@@ -1511,8 +1511,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/16 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:69@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250811T120000Z
 DTEND:20250811T150000Z
 SUMMARY:Cincinnati 2026 — 1/16 финала: Fritz\, Taylor vs Sonego\, Lorenzo
@@ -1520,8 +1520,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/16 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:72@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250811T120000Z
 DTEND:20250811T150000Z
 SUMMARY:Cincinnati 2026 — 1/16 финала: Rune\, Holger vs Michelsen\, Alex
@@ -1529,8 +1529,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/16 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:71@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250811T120000Z
 DTEND:20250811T150000Z
 SUMMARY:Cincinnati 2026 — 1/16 финала: Tiafoe\, Frances vs Humbert\, Ugo
@@ -1538,8 +1538,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/16 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:67@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250811T120000Z
 DTEND:20250811T150000Z
 SUMMARY:Cincinnati 2026 — 1/16 финала: Auger-Aliassime\, Felix vs Rinderknech\, Arthur
@@ -1547,8 +1547,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/16 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:68@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250811T120000Z
 DTEND:20250811T150000Z
 SUMMARY:Cincinnati 2026 — 1/16 финала: Bonzi\, Benjamin vs Tsitsipas\, Stefanos
@@ -1556,8 +1556,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/16 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:70@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250811T120000Z
 DTEND:20250811T150000Z
 SUMMARY:Cincinnati 2026 — 1/16 финала: Atmane\, Terence vs Fonseca\, Joao
@@ -1565,8 +1565,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/16 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:80@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250812T120000Z
 DTEND:20250812T150000Z
 SUMMARY:Cincinnati 2026 — 1/16 финала: Alcaraz\, Carlos vs Medjedovic\, Hamad
@@ -1574,8 +1574,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/16 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:78@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250812T120000Z
 DTEND:20250812T150000Z
 SUMMARY:Cincinnati 2026 — 1/16 финала: Rublev\, Andrey vs Popyrin\, Alexei
@@ -1583,8 +1583,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/16 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:75@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250812T120000Z
 DTEND:20250812T150000Z
 SUMMARY:Cincinnati 2026 — 1/16 финала: Khachanov\, Karen vs Brooksby\, Jenson
@@ -1592,8 +1592,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/16 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:79@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250812T120000Z
 DTEND:20250812T150000Z
 SUMMARY:Cincinnati 2026 — 1/16 финала: Nardi\, Luca vs Mensik\, Jakub
@@ -1601,8 +1601,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/16 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:74@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250812T120000Z
 DTEND:20250812T150000Z
 SUMMARY:Cincinnati 2026 — 1/16 финала: Lehecka\, Jiri vs Walton\, Adam
@@ -1610,8 +1610,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/16 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:77@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250812T120000Z
 DTEND:20250812T150000Z
 SUMMARY:Cincinnati 2026 — 1/16 финала: Comesana\, Francisco vs Opelka\, Reilly
@@ -1619,8 +1619,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/16 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:66@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250812T120000Z
 DTEND:20250812T150000Z
 SUMMARY:Cincinnati 2026 — 1/16 финала: Mannarino\, Adrian vs Paul\, Tommy
@@ -1628,8 +1628,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/16 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:76@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250813T120000Z
 DTEND:20250813T150000Z
 SUMMARY:Cincinnati 2026 — 1/16 финала: Zverev\, Alexander vs Nakashima\, Brandon
@@ -1637,8 +1637,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/16 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:73@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250813T120000Z
 DTEND:20250813T150000Z
 SUMMARY:Cincinnati 2026 — 1/16 финала: Shelton\, Ben vs Agut\, Roberto Bautista
@@ -1646,8 +1646,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/16 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:81@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250813T120000Z
 DTEND:20250813T150000Z
 SUMMARY:Cincinnati 2026 — 1/8 финала: Sinner\, Jannik vs Mannarino\, Adrian
@@ -1655,8 +1655,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/8 финала\nМат�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:83@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250813T120000Z
 DTEND:20250813T150000Z
 SUMMARY:Cincinnati 2026 — 1/8 финала: Atmane\, Terence vs Fritz\, Taylor
@@ -1664,8 +1664,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/8 финала\nМат�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:84@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250813T120000Z
 DTEND:20250813T150000Z
 SUMMARY:Cincinnati 2026 — 1/8 финала: Rune\, Holger vs Tiafoe\, Frances
@@ -1673,8 +1673,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/8 финала\nМат�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:82@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250813T120000Z
 DTEND:20250813T150000Z
 SUMMARY:Cincinnati 2026 — 1/8 финала: Auger-Aliassime\, Felix vs Bonzi\, Benjamin
@@ -1682,8 +1682,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/8 финала\nМат�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:88@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250814T120000Z
 DTEND:20250814T150000Z
 SUMMARY:Cincinnati 2026 — 1/8 финала: Alcaraz\, Carlos vs Nardi\, Luca
@@ -1691,8 +1691,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/8 финала\nМат�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:86@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250814T120000Z
 DTEND:20250814T150000Z
 SUMMARY:Cincinnati 2026 — 1/8 финала: Zverev\, Alexander vs Khachanov\, Karen
@@ -1700,8 +1700,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/8 финала\nМат�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:87@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250814T120000Z
 DTEND:20250814T150000Z
 SUMMARY:Cincinnati 2026 — 1/8 финала: Rublev\, Andrey vs Comesana\, Francisco
@@ -1709,8 +1709,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/8 финала\nМат�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2025-422:85@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20250814T120000Z
 DTEND:20250814T150000Z
 SUMMARY:Cincinnati 2026 — 1/8 финала: Shelton\, Ben vs Lehecka\, Jiri
@@ -1718,8 +1718,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/8 финала\nМат�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:49@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:49@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240817T120000Z
 DTEND:20240817T150000Z
 SUMMARY:Cincinnati 2026 — Четвертьфинал: Sinner\, Jannik vs Rublev\, Andrey
@@ -1727,8 +1727,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: Четвертьфина�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:50@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:50@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240817T120000Z
 DTEND:20240817T150000Z
 SUMMARY:Cincinnati 2026 — Четвертьфинал: Zverev\, Alexander vs Shelton\, Ben
@@ -1736,8 +1736,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: Четвертьфина�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:51@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:51@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240817T120000Z
 DTEND:20240817T150000Z
 SUMMARY:Cincinnati 2026 — Четвертьфинал: Tiafoe\, Frances vs Hurkacz\, Hubert
@@ -1745,8 +1745,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: Четвертьфина�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:52@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:52@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240818T120000Z
 DTEND:20240818T150000Z
 SUMMARY:Cincinnati 2026 — Четвертьфинал: Rune\, Holger vs Draper\, Jack
@@ -1754,8 +1754,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: Четвертьфина�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:53@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:53@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240818T120000Z
 DTEND:20240818T150000Z
 SUMMARY:Cincinnati 2026 — Полуфинал: Sinner\, Jannik vs Zverev\, Alexander
@@ -1763,8 +1763,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: Полуфинал\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:54@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:54@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240819T120000Z
 DTEND:20240819T150000Z
 SUMMARY:Cincinnati 2026 — Полуфинал: Tiafoe\, Frances vs Rune\, Holger
@@ -1772,8 +1772,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: Полуфинал\nМа�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:55@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:55@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240819T120000Z
 DTEND:20240819T150000Z
 SUMMARY:Cincinnati 2026 — Финал: Sinner\, Jannik vs Tiafoe\, Frances
@@ -1781,8 +1781,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: Финал\nМатч: Sin
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:1@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:1@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240812T120000Z
 DTEND:20240812T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Cobolli\, Flavio vs Paul\, Tommy
@@ -1790,8 +1790,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:2@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:2@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240812T120000Z
 DTEND:20240812T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Khachanov\, Karen vs Cerundolo\, Francisco
@@ -1799,8 +1799,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:3@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:3@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240813T120000Z
 DTEND:20240813T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Zhang\, Zhizhen vs Perricard\, Giovanni Mpetshi
@@ -1808,8 +1808,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:4@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:4@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240813T120000Z
 DTEND:20240813T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Darderi\, Luciano vs Tabilo\, Alejandro
@@ -1817,8 +1817,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:5@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:5@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240813T120000Z
 DTEND:20240813T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Baez\, Sebastian vs Giron\, Marcos
@@ -1826,8 +1826,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:6@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:6@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240813T120000Z
 DTEND:20240813T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Tiafoe\, Frances vs Fokina\, Alejandro Davidovich
@@ -1835,8 +1835,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:7@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:7@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240813T120000Z
 DTEND:20240813T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Lehecka\, Jiri vs Navone\, Mariano
@@ -1844,8 +1844,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:8@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:8@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240813T120000Z
 DTEND:20240813T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Michelsen\, Alex vs Griekspoor\, Tallon
@@ -1853,8 +1853,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:9@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:9@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240813T120000Z
 DTEND:20240813T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Thompson\, Jordan vs Humbert\, Ugo
@@ -1862,8 +1862,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:10@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:10@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240813T120000Z
 DTEND:20240813T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Shelton\, Ben vs Opelka\, Reilly
@@ -1871,8 +1871,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:11@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:11@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240813T120000Z
 DTEND:20240813T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Musetti\, Lorenzo vs Jarry\, Nicolas
@@ -1880,8 +1880,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:12@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:12@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240813T120000Z
 DTEND:20240813T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Nishioka\, Yoshihito vs Kecmanovic\, Miomir
@@ -1889,8 +1889,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:13@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:13@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240813T120000Z
 DTEND:20240813T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Nakashima\, Brandon vs Fritz\, Taylor
@@ -1898,8 +1898,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:14@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:14@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240814T120000Z
 DTEND:20240814T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Fils\, Arthur vs Holt\, Brandon
@@ -1907,8 +1907,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:15@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:15@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240814T120000Z
 DTEND:20240814T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Borges\, Nuno vs Mannarino\, Adrian
@@ -1916,8 +1916,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:16@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:16@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240814T120000Z
 DTEND:20240814T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Marozsan\, Fabian vs Moutet\, Corentin
@@ -1925,8 +1925,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:17@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:17@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240814T120000Z
 DTEND:20240814T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Auger-Aliassime\, Felix vs Kovacevic\, Aleksandar
@@ -1934,8 +1934,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:18@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:18@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240814T120000Z
 DTEND:20240814T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Tsitsipas\, Stefanos vs Struff\, Jan-Lennard
@@ -1943,8 +1943,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:19@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:19@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240814T120000Z
 DTEND:20240814T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Rune\, Holger vs Berrettini\, Matteo
@@ -1952,8 +1952,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:20@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:20@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240814T120000Z
 DTEND:20240814T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Purcell\, Max vs Machac\, Tomas
@@ -1961,8 +1961,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:21@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:21@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240814T120000Z
 DTEND:20240814T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Draper\, Jack vs Munar\, Jaume
@@ -1970,8 +1970,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:22@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:22@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240814T120000Z
 DTEND:20240814T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Monfils\, Gael vs Popyrin\, Alexei
@@ -1979,8 +1979,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:23@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:23@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240814T120000Z
 DTEND:20240814T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Busta\, Pablo Carreno vs Korda\, Sebastian
@@ -1988,8 +1988,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:24@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:24@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240814T120000Z
 DTEND:20240814T150000Z
 SUMMARY:Cincinnati 2026 — 1/32 финала: Etcheverry\, Tomas Martin vs Arnaldi\, Matteo
@@ -1997,8 +1997,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/32 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:25@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:25@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240814T120000Z
 DTEND:20240814T150000Z
 SUMMARY:Cincinnati 2026 — 1/16 финала: Sinner\, Jannik vs Michelsen\, Alex
@@ -2006,8 +2006,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/16 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:26@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:26@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240814T120000Z
 DTEND:20240814T150000Z
 SUMMARY:Cincinnati 2026 — 1/16 финала: Tiafoe\, Frances vs Musetti\, Lorenzo
@@ -2015,8 +2015,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/16 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:27@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:27@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240814T120000Z
 DTEND:20240814T150000Z
 SUMMARY:Cincinnati 2026 — 1/16 финала: Thompson\, Jordan vs Baez\, Sebastian
@@ -2024,8 +2024,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/16 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:28@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:28@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240815T120000Z
 DTEND:20240815T150000Z
 SUMMARY:Cincinnati 2026 — 1/16 финала: Lehecka\, Jiri vs Medvedev\, Daniil
@@ -2033,8 +2033,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/16 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:29@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:29@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240815T120000Z
 DTEND:20240815T150000Z
 SUMMARY:Cincinnati 2026 — 1/16 финала: Hurkacz\, Hubert vs Nishioka\, Yoshihito
@@ -2042,8 +2042,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/16 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:30@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:30@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240815T120000Z
 DTEND:20240815T150000Z
 SUMMARY:Cincinnati 2026 — 1/16 финала: Cobolli\, Flavio vs Darderi\, Luciano
@@ -2051,8 +2051,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/16 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:31@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:31@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240815T120000Z
 DTEND:20240815T150000Z
 SUMMARY:Cincinnati 2026 — 1/16 финала: Zverev\, Alexander vs Khachanov\, Karen
@@ -2060,8 +2060,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/16 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:32@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:32@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240815T120000Z
 DTEND:20240815T150000Z
 SUMMARY:Cincinnati 2026 — 1/16 финала: Busta\, Pablo Carreno vs Purcell\, Max
@@ -2069,8 +2069,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/16 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:33@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:33@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240815T120000Z
 DTEND:20240815T150000Z
 SUMMARY:Cincinnati 2026 — 1/16 финала: Marozsan\, Fabian vs Dimitrov\, Grigor
@@ -2078,8 +2078,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/16 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:34@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:34@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240815T120000Z
 DTEND:20240815T150000Z
 SUMMARY:Cincinnati 2026 — 1/16 финала: Rublev\, Andrey vs Zhang\, Zhizhen
@@ -2087,8 +2087,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/16 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:35@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:35@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240815T120000Z
 DTEND:20240815T150000Z
 SUMMARY:Cincinnati 2026 — 1/16 финала: Nakashima\, Brandon vs Fils\, Arthur
@@ -2096,8 +2096,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/16 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:36@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:36@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240815T120000Z
 DTEND:20240815T150000Z
 SUMMARY:Cincinnati 2026 — 1/16 финала: Shelton\, Ben vs Etcheverry\, Tomas Martin
@@ -2105,8 +2105,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/16 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:37@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:37@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240815T120000Z
 DTEND:20240815T150000Z
 SUMMARY:Cincinnati 2026 — 1/16 финала: Draper\, Jack vs Tsitsipas\, Stefanos
@@ -2114,8 +2114,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/16 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:38@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:38@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240815T120000Z
 DTEND:20240815T150000Z
 SUMMARY:Cincinnati 2026 — 1/16 финала: Rune\, Holger vs Borges\, Nuno
@@ -2123,8 +2123,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/16 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:39@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:39@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240816T120000Z
 DTEND:20240816T150000Z
 SUMMARY:Cincinnati 2026 — 1/16 финала: Monfils\, Gael vs Alcaraz\, Carlos
@@ -2132,8 +2132,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/16 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:40@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:40@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240816T120000Z
 DTEND:20240816T150000Z
 SUMMARY:Cincinnati 2026 — 1/16 финала: Auger-Aliassime\, Felix vs Ruud\, Casper
@@ -2141,8 +2141,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/16 финала\nМат
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:41@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:41@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240816T120000Z
 DTEND:20240816T150000Z
 SUMMARY:Cincinnati 2026 — 1/8 финала: Zverev\, Alexander vs Busta\, Pablo Carreno
@@ -2150,8 +2150,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/8 финала\nМат�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:42@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:42@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240816T120000Z
 DTEND:20240816T150000Z
 SUMMARY:Cincinnati 2026 — 1/8 финала: Rublev\, Andrey vs Nakashima\, Brandon
@@ -2159,8 +2159,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/8 финала\nМат�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:43@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:43@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240816T120000Z
 DTEND:20240816T150000Z
 SUMMARY:Cincinnati 2026 — 1/8 финала: Sinner\, Jannik vs Thompson\, Jordan
@@ -2168,8 +2168,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/8 финала\nМат�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:44@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:44@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240816T120000Z
 DTEND:20240816T150000Z
 SUMMARY:Cincinnati 2026 — 1/8 финала: Shelton\, Ben vs Marozsan\, Fabian
@@ -2177,8 +2177,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/8 финала\nМат�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:45@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:45@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240816T120000Z
 DTEND:20240816T150000Z
 SUMMARY:Cincinnati 2026 — 1/8 финала: Hurkacz\, Hubert vs Cobolli\, Flavio
@@ -2186,8 +2186,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/8 финала\nМат�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:46@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:46@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240816T120000Z
 DTEND:20240816T150000Z
 SUMMARY:Cincinnati 2026 — 1/8 финала: Rune\, Holger vs Monfils\, Gael
@@ -2195,8 +2195,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/8 финала\nМат�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:47@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:47@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240816T120000Z
 DTEND:20240816T150000Z
 SUMMARY:Cincinnati 2026 — 1/8 финала: Draper\, Jack vs Auger-Aliassime\, Felix
@@ -2204,8 +2204,8 @@ DESCRIPTION:Турнир: Cincinnati (2026)\nЭтап: 1/8 финала\nМат�
 URL:https://nikstopka.github.io/grand-slam-calendar/#/cincinnati
 END:VEVENT
 BEGIN:VEVENT
-UID:tml:atp:None:48@grand-slam-calendar
-DTSTAMP:20261230T051536Z
+UID:tml:atp:2024-422:48@grand-slam-calendar
+DTSTAMP:20261230T130407Z
 DTSTART:20240817T120000Z
 DTEND:20240817T150000Z
 SUMMARY:Cincinnati 2026 — 1/8 финала: Tiafoe\, Frances vs Lehecka\, Jiri
